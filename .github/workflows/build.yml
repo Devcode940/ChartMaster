@@ -10,9 +10,6 @@ jobs:
   build:
     name: Lint, assemble, unit tests
     runs-on: ubuntu-latest
-    env:
-      ANDROID_HOME: /home/runner/android-sdk
-      ANDROID_SDK_ROOT: /home/runner/android-sdk
     steps:
       - uses: actions/checkout@v4
 
@@ -21,24 +18,19 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
+      - name: Accept Android SDK licenses
         run: |
-          set -euo pipefail
-          SDK_ROOT="$ANDROID_HOME"
-          mkdir -p "$SDK_ROOT/cmdline-tools"
-          # Official Android command-line tools (stable, well-known build).
-          CMDLINE_URL="https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip"
-          curl -fsSL "$CMDLINE_URL" -o /tmp/cmdline-tools.zip
-          unzip -q /tmp/cmdline-tools.zip -d /tmp/cmdline-tools
-          mv /tmp/cmdline-tools/cmdline-tools "$SDK_ROOT/cmdline-tools/latest"
-          export PATH="$SDK_ROOT/cmdline-tools/latest/bin:$PATH"
-          # Accept all SDK licenses so AGP can auto-fetch any missing component.
-          # 'yes' exits with SIGPIPE(141) once sdkmanager finishes; under pipefail
-          # that would fail the step, so tolerate it explicitly.
-          yes | sdkmanager --licenses > /dev/null || true
-          # Install platform-tools + the compileSdk platform. AGP auto-downloads
-          # the exact build-tools it needs during the build (licenses accepted).
-          sdkmanager "platform-tools" "platforms;android-37"
+          # ubuntu-latest ships the Android SDK with ANDROID_HOME set. Ensure
+          # sdkmanager is on PATH and pre-accept all licenses so AGP can
+          # auto-download any platform/build-tools it needs during the build.
+          if [ -n "${ANDROID_HOME:-}" ]; then
+            export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
+          fi
+          if command -v sdkmanager >/dev/null 2>&1; then
+            yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          else
+            echo "sdkmanager not found; relying on preinstalled SDK + AGP auto-download"
+          fi
 
       - name: Generate debug keystore
         run: |
