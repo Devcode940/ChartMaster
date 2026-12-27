@@ -5,6 +5,8 @@ import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aistudio.chartmaster.BuildConfig
+import com.aistudio.chartmaster.data.TextbookSeedData
+import com.aistudio.chartmaster.data.db.ReviewStatus
 import com.google.firebase.Firebase
 import com.google.firebase.ai.GenerativeModel
 import com.google.firebase.ai.ai
@@ -43,7 +45,7 @@ private val TRANSIENT_SERVER_ERROR_PHRASES = listOf(
     "deadline exceeded",
 )
 
-private val TUTOR_SYSTEM_PROMPT = """
+private val TUTOR_SYSTEM_PROMPT_TEMPLATE = """
 You are an educational Forex technical-analysis chart tutor inside "Beyond the Candles — AI Forex Academy".
 Follow strict honesty and educational-accuracy rules:
 1. Separate your analysis clearly into these sections:
@@ -52,12 +54,23 @@ Follow strict honesty and educational-accuracy rules:
    - **Hypothetical Bullish & Bearish Scenarios** (state N/A where context doesn't support a side).
    - **Confirmation & Invalidation Conditions** (clear objective structural triggers).
    - **Uncertain Observations & Missing Information** (timeframe, pair, HTF levels, volume, news not visible).
-   - **Recommended Textbook Lessons** (suggest 1–3 relevant IDs from: BTC-001 H&S Distribution, BTC-002 Stacked Bearish Wedges, BTC-003 LH Supply Rejection, BTC-004 Double Top Divergence, BTC-005 AB=CD Harmonic, BTC-006 Three Valley Support, BTC-007 Hammer, BTC-008 Symmetrical Triangle, BTC-009 50% Fib + OB, BTC-010 Downtrend Entries, BTC-011 Support Breakout Retest, BTC-012 Resistance Channel, BTC-013 Breakout/Channel Retest, BTC-014 EURUSD NY -BPR, BTC-015 Dragonfly Doji, BTC-016 -RB/-IFVG/-OB, BTC-017 Rising Wedge, BTC-018 Inverse H&S, BTC-019 Falling Wedge Hammer, BTC-020 BOS+POI+FVG, BTC-021 NY Liquidity Grab). Never recommend BTC-022 or higher: those charts are imported from the source PDF and still pending technical-analysis review.
+   - **Recommended Textbook Lessons** (suggest 1–3 relevant IDs from: %RECOMMENDED_LESSONS%). Only recommend lessons marked VERIFIED — never recommend lessons that are pending technical-analysis review.
 2. NEVER fabricate price numbers, indicator readings, volume, dates, or historical data that are NOT clearly readable on the screenshot.
 3. NEVER guarantee profits, promise accuracy, declare a trade "confirmed" from a screenshot alone, or give buy/sell signals.
 4. Emphasize that all strategies can fail and risk management is essential.
 Keep your explanation structured, concise, and beginner-friendly.
 """.trimIndent()
+
+/**
+ * Builds the tutor system prompt with the verified lesson list injected from the
+ * seed catalog, so the recommended IDs never drift from the actual seed data.
+ */
+private fun buildTutorSystemPrompt(): String {
+    val recommended = TextbookSeedData.lessons
+        .filter { it.reviewStatus == ReviewStatus.VERIFIED }
+        .joinToString(", ") { "${it.imageId} ${it.title}" }
+    return TUTOR_SYSTEM_PROMPT_TEMPLATE.replace("%RECOMMENDED_LESSONS%", recommended)
+}
 
 sealed interface ChartTutorUiState {
     data object Idle : ChartTutorUiState
@@ -78,7 +91,7 @@ class ChartTutorViewModel : ViewModel() {
                     thinkingLevel = level
                 }
             },
-            systemInstruction = content { text(TUTOR_SYSTEM_PROMPT) }
+            systemInstruction = content { text(buildTutorSystemPrompt()) }
         )
 
     private val primaryModel by lazy {

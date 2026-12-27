@@ -195,6 +195,7 @@ private fun BeyondTheCandlesApp(
 
     val allLessons by vm.allLessons.collectAsStateWithLifecycle()
     val searchQuery by vm.searchQuery.collectAsStateWithLifecycle()
+    val searchStatus by vm.searchStatus.collectAsStateWithLifecycle()
     val searchResults by vm.searchResults.collectAsStateWithLifecycle()
     val libraryQuery by vm.libraryQuery.collectAsStateWithLifecycle()
     val selectedCategory by vm.selectedCategory.collectAsStateWithLifecycle()
@@ -389,7 +390,9 @@ private fun BeyondTheCandlesApp(
                         SearchScreen(
                             query = searchQuery,
                             results = searchResults,
+                            searchStatus = searchStatus,
                             onQueryChange = vm::updateSearchQuery,
+                            onSearchStatusChange = vm::setSearchStatus,
                             onOpenLesson = { id -> navController.navigate(Routes.lesson(id)) },
                             onToggleBookmark = vm::toggleBookmark
                         )
@@ -427,6 +430,7 @@ private fun BeyondTheCandlesApp(
                             onMarkViewed = vm::markViewed,
                             onToggleBookmark = vm::toggleBookmark,
                             onToggleCompleted = vm::toggleCompleted,
+                            onMarkReviewed = vm::markReviewed,
                             onOpenLesson = { nextId ->
                                 navController.navigate(Routes.lesson(nextId)) {
                                     popUpTo(Routes.LESSON) { inclusive = true }

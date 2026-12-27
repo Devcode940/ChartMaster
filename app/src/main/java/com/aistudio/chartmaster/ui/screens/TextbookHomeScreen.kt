@@ -278,7 +278,7 @@ fun TextbookHomeScreen(
                             strokeCap = StrokeCap.Round
                         )
                         Text(
-                            text = "${lessons.size} uploaded charts processed (0 duplicates, $needsReviewCount flagged for review). ${TextbookCategories.TARGET_IMAGE_ESTIMATE - lessons.size} awaiting upload.",
+                            text = "${lessons.size} charts processed (${TextbookCategories.DUPLICATE_COUNT} duplicates removed, $needsReviewCount flagged for review). ${TextbookCategories.REMAINING_AWAITING_UPLOAD} awaiting upload.",
                             style = MaterialTheme.typography.bodySmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )

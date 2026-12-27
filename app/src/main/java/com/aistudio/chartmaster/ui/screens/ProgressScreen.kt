@@ -154,13 +154,13 @@ fun ProgressScreen(
                         val completePatterns = remember(lessons) { PatternDeepDiveCatalog.completeCount(lessons) }
                         val pendingPatterns = remember(lessons) { PatternDeepDiveCatalog.pendingQualityCount(lessons) }
                         AuditRow("Target collection estimate", "~${TextbookCategories.TARGET_IMAGE_ESTIMATE} images")
-                        AuditRow("Uploaded & processed", "$total images (13 JPG, 6 WEBP, 2 MP4)")
-                        AuditRow("Duplicates detected", "0")
+                        AuditRow("Uploaded & processed", "$total images (${TextbookCategories.JPG_COUNT} JPG, ${TextbookCategories.WEBP_COUNT} WEBP, ${TextbookCategories.MP4_COUNT} MP4)")
+                        AuditRow("Duplicates detected", "${TextbookCategories.DUPLICATE_COUNT}")
                         AuditRow("4 Approaches + 4 Examples", "$completePatterns/$total fully verified")
                         AuditRow("Pending quality review", "$pendingPatterns (BTC-020 source)")
                         AuditRow("Verified lessons", "$verified")
                         AuditRow("Awaiting review", "${flagged.size}")
-                        AuditRow("Awaiting future upload", "${TextbookCategories.TARGET_IMAGE_ESTIMATE - total}")
+                        AuditRow("Awaiting future upload", "${TextbookCategories.REMAINING_AWAITING_UPLOAD}")
                         if (flagged.isNotEmpty()) {
                             Spacer(modifier = Modifier.height(4.dp))
                             flagged.forEach { item ->

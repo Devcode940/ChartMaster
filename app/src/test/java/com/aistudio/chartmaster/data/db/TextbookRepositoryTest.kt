@@ -135,4 +135,35 @@ class TextbookRepositoryTest {
         val fvg = repository.byCategory(TextbookCategories.FVG).first()
         assertEquals(listOf("T-2"), fvg.map { it.lesson.imageId })
     }
+
+    @Test
+    fun `markReviewed flips a pending lesson to verified`() = runTest {
+        db.textbookDao().insertLessons(
+            listOf(lesson("T-1", "Alpha").copy(reviewStatus = ReviewStatus.NEEDS_REVIEW))
+        )
+
+        repository.markReviewed("T-1")
+
+        val updated = repository.observeLesson("T-1").first().lesson
+        assertEquals(ReviewStatus.VERIFIED, updated.reviewStatus)
+    }
+
+    @Test
+    fun `search can filter by review status`() = runTest {
+        db.textbookDao().insertLessons(
+            listOf(
+                lesson("T-1", "Alpha chart").copy(reviewStatus = ReviewStatus.VERIFIED),
+                lesson("T-2", "Alpha chart").copy(reviewStatus = ReviewStatus.NEEDS_REVIEW)
+            )
+        )
+
+        val verified = repository.search("Alpha", ReviewStatus.VERIFIED).first()
+        assertEquals(listOf("T-1"), verified.map { it.lesson.imageId })
+
+        val pending = repository.search("Alpha", ReviewStatus.NEEDS_REVIEW).first()
+        assertEquals(listOf("T-2"), pending.map { it.lesson.imageId })
+
+        val all = repository.search("Alpha").first()
+        assertEquals(2, all.size)
+    }
 }

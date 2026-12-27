@@ -14,7 +14,7 @@ object TextbookSeedBatch3 {
     val items: List<TextbookLessonEntity> = listOf(
         TextbookLessonEntity(
             imageId = "BTC-022",
-            title = "Chart from beyondthecandles",
+            title = "Chart · beyondthecandles · 4058571270163595043",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "beyondthecandles__4058571270163595043.jpg",
@@ -42,7 +42,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-023",
-            title = "Chart from brainyictrader",
+            title = "Chart · brainyictrader · 4056405137205722721",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "brainyictrader_4056405137205722721.jpg",
@@ -70,7 +70,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-024",
-            title = "Chart from brainyictrader_4056405137205722721 (1)",
+            title = "Chart · brainyictrader_4056405137205722721 (1) · brainyictrader_4056405137205722721 (1)",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "brainyictrader_4056405137205722721 (1).jpg",
@@ -98,7 +98,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-025",
-            title = "Chart from brainyictrader",
+            title = "Chart · brainyictrader · 4061512113783428046",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "brainyictrader_4061512113783428046.jpg",
@@ -126,7 +126,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-026",
-            title = "Chart from brightradingclub.pro",
+            title = "Chart · brightradingclub.pro · 4061297472594869888",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "brightradingclub.pro_4061297472594869888.jpg",
@@ -154,7 +154,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-027",
-            title = "Chart from brightradingclub.pro",
+            title = "Chart · brightradingclub.pro · 4059200541265585098",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "brightradingclub.pro_4059200541265585098.jpg",
@@ -182,7 +182,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-028",
-            title = "Chart from brightradingclub.pro",
+            title = "Chart · brightradingclub.pro · 4052733417118683480",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "brightradingclub.pro_4052733417118683480.jpg",
@@ -210,7 +210,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-029",
-            title = "Chart from bullspherestock.education",
+            title = "Chart · bullspherestock.education · 4045566805906256922",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "bullspherestock.education_4045566805906256922.jpg",
@@ -238,7 +238,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-030",
-            title = "Chart from candlehax",
+            title = "Chart · candlehax · 4044344351612891285",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "candlehax_4044344351612891285.jpg",
@@ -266,7 +266,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-031",
-            title = "Chart from crezystockss",
+            title = "Chart · crezystockss · 4053114869916287301",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "crezystockss_4053114869916287301.webp",
@@ -294,7 +294,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-032",
-            title = "Chart from dominickmendano",
+            title = "Chart · dominickmendano · 4060974458348401812",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "dominickmendano_4060974458348401812.jpg",
@@ -322,7 +322,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-033",
-            title = "Chart from dominickmendano",
+            title = "Chart · dominickmendano · 4060974460042981273",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "dominickmendano_4060974460042981273.jpg",
@@ -350,7 +350,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-034",
-            title = "Chart from flipping_markets",
+            title = "Chart · flipping_markets · 4054817724263825871",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "flipping_markets_4054817724263825871.jpg",
@@ -378,7 +378,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-035",
-            title = "Chart from flipping_markets",
+            title = "Chart · flipping_markets · 4054817726134561961",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "flipping_markets_4054817726134561961.jpg",
@@ -406,7 +406,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-036",
-            title = "Chart from flipping_markets",
+            title = "Chart · flipping_markets · 4054817726377994322",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "flipping_markets_4054817726377994322.jpg",
@@ -434,7 +434,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-037",
-            title = "Chart from flipping_markets",
+            title = "Chart · flipping_markets · 4054817727308951125",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "flipping_markets_4054817727308951125.jpg",
@@ -462,7 +462,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-038",
-            title = "Chart from flipping_markets",
+            title = "Chart · flipping_markets · 4054817730051979803",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "flipping_markets_4054817730051979803.jpg",
@@ -490,7 +490,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-039",
-            title = "Chart from flipping_markets",
+            title = "Chart · flipping_markets · 4054817729607428577",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "flipping_markets_4054817729607428577.jpg",
@@ -518,7 +518,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-040",
-            title = "Chart from flipping_markets",
+            title = "Chart · flipping_markets · 4054817731075442925",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "flipping_markets_4054817731075442925.jpg",
@@ -546,7 +546,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-041",
-            title = "Chart from flipping_markets",
+            title = "Chart · flipping_markets · 4054817732300277059",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "flipping_markets_4054817732300277059.jpg",
@@ -574,7 +574,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-042",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050057326257891798",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050057326257891798.jpg",
@@ -602,7 +602,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-043",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050056736781985705",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050056736781985705.jpg",
@@ -630,7 +630,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-044",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050056328474879173",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050056328474879173.jpg",
@@ -658,7 +658,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-045",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047902964462996406",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047902964462996406.jpg",
@@ -686,7 +686,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-046",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047902964488205700",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047902964488205700.jpg",
@@ -714,7 +714,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-047",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047902964404272842",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047902964404272842.jpg",
@@ -742,7 +742,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-048",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047902964488173100",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047902964488173100.jpg",
@@ -770,7 +770,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-049",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047902964504930701",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047902964504930701.jpg",
@@ -798,7 +798,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-050",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047902964446201684",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047902964446201684.jpg",
@@ -826,7 +826,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-051",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595449353558820",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595449353558820.jpg",
@@ -854,7 +854,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-052",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595449655570586",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595449655570586.jpg",
@@ -882,7 +882,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-053",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595449663950562",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595449663950562.jpg",
@@ -910,7 +910,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-054",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595449663966445",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595449663966445.jpg",
@@ -938,7 +938,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-055",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595449353557946",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595449353557946.jpg",
@@ -966,7 +966,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-056",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595449655562429",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595449655562429.jpg",
@@ -994,7 +994,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-057",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595449336810552",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595449336810552.jpg",
@@ -1022,7 +1022,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-058",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054453851461327288",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054453851461327288.jpg",
@@ -1050,7 +1050,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-059",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054453851478135182",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054453851478135182.jpg",
@@ -1078,7 +1078,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-060",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054453851461354742",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054453851461354742.jpg",
@@ -1106,7 +1106,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-061",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054453851553652062",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054453851553652062.jpg",
@@ -1134,7 +1134,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-062",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054453851436167608",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054453851436167608.jpg",
@@ -1162,7 +1162,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-063",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054453851469723143",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054453851469723143.jpg",
@@ -1190,7 +1190,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-064",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054453851486521599",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054453851486521599.jpg",
@@ -1218,7 +1218,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-065",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054453851444547267",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054453851444547267.jpg",
@@ -1246,7 +1246,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-066",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054453851511685623",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054453851511685623.jpg",
@@ -1274,7 +1274,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-067",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060970144956008752",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060970144956008752.jpg",
@@ -1302,7 +1302,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-068",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054452249606325729",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054452249606325729.jpg",
@@ -1330,7 +1330,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-069",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054452249690231853",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054452249690231853.jpg",
@@ -1358,7 +1358,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-070",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054452249639879886",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054452249639879886.jpg",
@@ -1386,7 +1386,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-071",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054452249547597062",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054452249547597062.jpg",
@@ -1414,7 +1414,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-072",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054452249555978750",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054452249555978750.jpg",
@@ -1442,7 +1442,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-073",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054452249547613511",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054452249547613511.jpg",
@@ -1470,7 +1470,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-074",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054452249530814308",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054452249530814308.jpg",
@@ -1498,7 +1498,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-075",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060970144964381490",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060970144964381490.jpg",
@@ -1526,7 +1526,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-076",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053718845554255837",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053718845554255837.jpg",
@@ -1554,7 +1554,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-077",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053718828584132513",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053718828584132513.jpg",
@@ -1582,7 +1582,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-078",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052983538512942906",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052983538512942906.jpg",
@@ -1610,7 +1610,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-079",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980915261006905",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980915261006905.jpg",
@@ -1638,7 +1638,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-080",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980915294547942",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980915294547942.jpg",
@@ -1666,7 +1666,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-081",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980915177127391",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980915177127391.jpg",
@@ -1694,7 +1694,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-082",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980915277755275",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980915277755275.jpg",
@@ -1722,7 +1722,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-083",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980915252614986",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980915252614986.jpg",
@@ -1750,7 +1750,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-084",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980915235844691",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980915235844691.jpg",
@@ -1778,7 +1778,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-085",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980915269384616",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980915269384616.jpg",
@@ -1806,7 +1806,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-086",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060970144947574534",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060970144947574534.jpg",
@@ -1834,7 +1834,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-087",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980496249999865",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980496249999865.jpg",
@@ -1862,7 +1862,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-088",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980496233214941",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980496233214941.jpg",
@@ -1890,7 +1890,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-089",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980496325537995",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980496325537995.jpg",
@@ -1918,7 +1918,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-090",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980496241602421",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980496241602421.jpg",
@@ -1946,7 +1946,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-091",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980496241598500",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980496241598500.jpg",
@@ -1974,7 +1974,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-092",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980496241608166",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980496241608166.jpg",
@@ -2002,7 +2002,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-093",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980496308747697",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980496308747697.jpg",
@@ -2030,7 +2030,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-094",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052980496233201717",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052980496233201717.jpg",
@@ -2058,7 +2058,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-095",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052262085693909104",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052262085693909104.jpg",
@@ -2086,7 +2086,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-096",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052262085811317459",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052262085811317459.jpg",
@@ -2114,7 +2114,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-097",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052262085576448492",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052262085576448492.jpg",
@@ -2142,7 +2142,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-098",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052262085593252043",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052262085593252043.jpg",
@@ -2170,7 +2170,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-099",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052262085601626081",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052262085601626081.jpg",
@@ -2198,7 +2198,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-100",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052262085610025392",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052262085610025392.jpg",
@@ -2226,7 +2226,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-101",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052262085593233917",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052262085593233917.jpg",
@@ -2254,7 +2254,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-102",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052262085593251648",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052262085593251648.jpg",
@@ -2282,7 +2282,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-103",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052262085593257130",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052262085593257130.jpg",
@@ -2310,7 +2310,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-104",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260813569856350",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260813569856350.jpg",
@@ -2338,7 +2338,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-105",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260813544710116",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260813544710116.jpg",
@@ -2366,7 +2366,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-106",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260813536360567",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260813536360567.jpg",
@@ -2394,7 +2394,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-107",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260813553107237",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260813553107237.jpg",
@@ -2422,7 +2422,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-108",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260813536326894",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260813536326894.jpg",
@@ -2450,7 +2450,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-109",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260813536349979",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260813536349979.jpg",
@@ -2478,7 +2478,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-110",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260813544742480",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260813544742480.jpg",
@@ -2506,7 +2506,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-111",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260813544717417",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260813544717417.jpg",
@@ -2534,7 +2534,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-112",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260813553089597",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260813553089597.jpg",
@@ -2562,7 +2562,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-113",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260813569912239",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260813569912239.jpg",
@@ -2590,7 +2590,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-114",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260260794179175",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260260794179175.jpg",
@@ -2618,7 +2618,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-115",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260260643177960",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260260643177960.jpg",
@@ -2646,7 +2646,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-116",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260260668325048",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260260668325048.jpg",
@@ -2674,7 +2674,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-117",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260260701911447",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260260701911447.jpg",
@@ -2702,7 +2702,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-118",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051440507741644566",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051440507741644566.jpg",
@@ -2730,7 +2730,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-119",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260260643174557",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260260643174557.jpg",
@@ -2758,7 +2758,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-120",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260260676740634",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260260676740634.jpg",
@@ -2786,7 +2786,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-121",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260260701919539",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260260701919539.jpg",
@@ -2814,7 +2814,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-122",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052260260634784742",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052260260634784742.jpg",
@@ -2842,7 +2842,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-123",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051439740687295957",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051439740687295957.jpg",
@@ -2870,7 +2870,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-124",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051439740678937412",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051439740678937412.jpg",
@@ -2898,7 +2898,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-125",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051439740695694253",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051439740695694253.jpg",
@@ -2926,7 +2926,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-126",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051439740678953813",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051439740678953813.jpg",
@@ -2954,7 +2954,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-127",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051439740678960025",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051439740678960025.jpg",
@@ -2982,7 +2982,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-128",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051439740678915210",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051439740678915210.jpg",
@@ -3010,7 +3010,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-129",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051439740645363025",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051439740645363025.jpg",
@@ -3038,7 +3038,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-130",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051439740687339617",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051439740687339617.jpg",
@@ -3066,7 +3066,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-131",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051788758411337803",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051788758411337803.jpg",
@@ -3094,7 +3094,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-132",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051788766464387134",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051788766464387134.jpg",
@@ -3122,7 +3122,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-133",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051788774743876987",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051788774743876987.jpg",
@@ -3150,7 +3150,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-134",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051788781639189435",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051788781639189435.jpg",
@@ -3178,7 +3178,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-135",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051788788727686864",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051788788727686864.jpg",
@@ -3206,7 +3206,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-136",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051788795883163369",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051788795883163369.jpg",
@@ -3234,7 +3234,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-137",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051788802552225517",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051788802552225517.jpg",
@@ -3262,7 +3262,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-138",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051788810236049857",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051788810236049857.jpg",
@@ -3290,7 +3290,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-139",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051788817668362633",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051788817668362633.jpg",
@@ -3318,7 +3318,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-140",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051788822013757154",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051788822013757154.jpg",
@@ -3346,7 +3346,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-141",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051238933459211989",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051238933459211989.jpg",
@@ -3374,7 +3374,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-142",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051238933459196404",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051238933459196404.jpg",
@@ -3402,7 +3402,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-143",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051238933610190612",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051238933610190612.jpg",
@@ -3430,7 +3430,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-144",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051238933459178491",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051238933459178491.jpg",
@@ -3458,7 +3458,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-145",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051238933626950749",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051238933626950749.jpg",
@@ -3486,7 +3486,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-146",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051238933467626937",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051238933467626937.jpg",
@@ -3514,7 +3514,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-147",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595058738018410",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595058738018410.jpg",
@@ -3542,7 +3542,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-148",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050057325997800601",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050057325997800601.jpg",
@@ -3570,7 +3570,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-149",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050057326165573083",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050057326165573083.jpg",
@@ -3598,7 +3598,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-150",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050057326022952686",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050057326022952686.jpg",
@@ -3626,7 +3626,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-151",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049322970157527708",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049322970157527708.jpg",
@@ -3654,7 +3654,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-152",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049322970283368433",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049322970283368433.jpg",
@@ -3682,7 +3682,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-153",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049322970224596574",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049322970224596574.jpg",
@@ -3710,7 +3710,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-154",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049320269067693968",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049320269067693968.jpg",
@@ -3738,7 +3738,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-155",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049320268983813412",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049320268983813412.jpg",
@@ -3766,7 +3766,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-156",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048568691608075736",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048568691608075736.jpg",
@@ -3794,7 +3794,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-157",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048568691499030258",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048568691499030258.jpg",
@@ -3822,7 +3822,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-158",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048568691499067327",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048568691499067327.jpg",
@@ -3850,7 +3850,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-159",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048565911036199533",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048565911036199533.jpg",
@@ -3878,7 +3878,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-160",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048565911027800589",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048565911027800589.jpg",
@@ -3906,7 +3906,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-161",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048565911027795456",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048565911027795456.jpg",
@@ -3934,7 +3934,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-162",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048565911019410920",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048565911019410920.jpg",
@@ -3962,7 +3962,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-163",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060970145115406030",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060970145115406030.jpg",
@@ -3990,7 +3990,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-164",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048567320347526996",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048567320347526996.jpg",
@@ -4018,7 +4018,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-165",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048567320339145507",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048567320339145507.jpg",
@@ -4046,7 +4046,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-166",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047903778812280791",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047903778812280791.jpg",
@@ -4074,7 +4074,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-167",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047903778787156037",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047903778787156037.jpg",
@@ -4102,7 +4102,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-168",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047102868460762585",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047102868460762585.jpg",
@@ -4130,7 +4130,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-169",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047102868435622344",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047102868435622344.jpg",
@@ -4158,7 +4158,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-170",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047102868460792948",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047102868460792948.jpg",
@@ -4186,7 +4186,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-171",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101788091939580",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101788091939580.jpg",
@@ -4214,7 +4214,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-172",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101788083542793",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101788083542793.jpg",
@@ -4242,7 +4242,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-173",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101788066784043",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101788066784043.jpg",
@@ -4270,7 +4270,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-174",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101788083532789",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101788083532789.jpg",
@@ -4298,7 +4298,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-175",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101788058393486",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101788058393486.jpg",
@@ -4326,7 +4326,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-176",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101788091911336",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101788091911336.jpg",
@@ -4354,7 +4354,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-177",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101417768439016",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101417768439016.jpg",
@@ -4382,7 +4382,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-178",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993402651323459",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993402651323459.jpg",
@@ -4410,7 +4410,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-179",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993402642911030",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993402642911030.jpg",
@@ -4438,7 +4438,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-180",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993402651306457",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993402651306457.jpg",
@@ -4466,7 +4466,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-181",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993402642905126",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993402642905126.jpg",
@@ -4494,7 +4494,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-182",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993402701667675",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993402701667675.jpg",
@@ -4522,7 +4522,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-183",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993402634512881",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993402634512881.jpg",
@@ -4550,7 +4550,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-184",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993095577947218",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993095577947218.jpg",
@@ -4578,7 +4578,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-185",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032570379302176714",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032570379302176714.jpg",
@@ -4606,7 +4606,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-186",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032570379167936023",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032570379167936023.jpg",
@@ -4634,7 +4634,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-187",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032570379126017718",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032570379126017718.jpg",
@@ -4662,7 +4662,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-188",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569772327679568",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569772327679568.jpg",
@@ -4690,7 +4690,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-189",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569772176682837",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569772176682837.jpg",
@@ -4718,7 +4718,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-190",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569772143098864",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569772143098864.jpg",
@@ -4746,7 +4746,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-191",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569772159916828",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569772159916828.jpg",
@@ -4774,7 +4774,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-192",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569295695343696",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569295695343696.jpg",
@@ -4802,7 +4802,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-193",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569295871483168",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569295871483168.jpg",
@@ -4830,7 +4830,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-194",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031857088749983760",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031857088749983760.jpg",
@@ -4858,7 +4858,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-195",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031857088741588981",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031857088741588981.jpg",
@@ -4886,7 +4886,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-196",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031857088884203286",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031857088884203286.jpg",
@@ -4914,7 +4914,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-197",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031857088766740186",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031857088766740186.jpg",
@@ -4942,7 +4942,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-198",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031857088808697801",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031857088808697801.jpg",
@@ -4970,7 +4970,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-199",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031857088817114595",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031857088817114595.jpg",
@@ -4998,7 +4998,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-200",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058686776822548910",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058686776822548910.jpg",
@@ -5026,7 +5026,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-201",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058686776822570443",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058686776822570443.jpg",
@@ -5054,7 +5054,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-202",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058686776822577575",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058686776822577575.jpg",
@@ -5082,7 +5082,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-203",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058686776822550420",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058686776822550420.jpg",
@@ -5110,7 +5110,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-204",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058686776948383456",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058686776948383456.jpg",
@@ -5138,7 +5138,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-205",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060970144964364949",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060970144964364949.jpg",
@@ -5166,7 +5166,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-206",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060970144964361411",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060970144964361411.jpg",
@@ -5194,7 +5194,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-207",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060970144955996732",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060970144955996732.jpg",
@@ -5222,7 +5222,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-208",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060970144956012918",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060970144956012918.jpg",
@@ -5250,7 +5250,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-209",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058081456194396615",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058081456194396615.jpg",
@@ -5278,7 +5278,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-210",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060969812230234227",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060969812230234227.jpg",
@@ -5306,7 +5306,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-211",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060972170049851345",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060972170049851345.jpg",
@@ -5334,7 +5334,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-212",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060972170075009710",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060972170075009710.jpg",
@@ -5362,7 +5362,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-213",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060972170075019946",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060972170075019946.jpg",
@@ -5390,7 +5390,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-214",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060972170066596186",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060972170066596186.jpg",
@@ -5418,7 +5418,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-215",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060972170049828703",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060972170049828703.jpg",
@@ -5446,7 +5446,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-216",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060172178418657792",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060172178418657792.jpg",
@@ -5474,7 +5474,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-217",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528837381597460",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528837381597460.jpg",
@@ -5502,7 +5502,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-218",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528837415115884",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528837415115884.jpg",
@@ -5530,7 +5530,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-219",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528837431946267",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528837431946267.jpg",
@@ -5558,7 +5558,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-220",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528419830223077",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528419830223077.jpg",
@@ -5586,7 +5586,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-221",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528419838614193",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528419838614193.jpg",
@@ -5614,7 +5614,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-222",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057212651705838553",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057212651705838553.jpg",
@@ -5642,7 +5642,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-223",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057212651697437568",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057212651697437568.jpg",
@@ -5670,7 +5670,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-224",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057212651714236047",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057212651714236047.jpg",
@@ -5698,7 +5698,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-225",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057213471843281955",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057213471843281955.jpg",
@@ -5726,7 +5726,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-226",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057213471826461799",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057213471826461799.jpg",
@@ -5754,7 +5754,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-227",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057213471851661882",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057213471851661882.jpg",
@@ -5782,7 +5782,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-228",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057213471834891736",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057213471834891736.jpg",
@@ -5810,7 +5810,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-229",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057213471834842630",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057213471834842630.jpg",
@@ -5838,7 +5838,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-230",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057213471901989713",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057213471901989713.jpg",
@@ -5866,7 +5866,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-231",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056561390663834330",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056561390663834330.jpg",
@@ -5894,7 +5894,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-232",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056561390655488560",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056561390655488560.jpg",
@@ -5922,7 +5922,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-233",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056561390680612078",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056561390680612078.jpg",
@@ -5950,7 +5950,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-234",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056561390663888488",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056561390663888488.jpg",
@@ -5978,7 +5978,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-235",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056559595224922716",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056559595224922716.jpg",
@@ -6006,7 +6006,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-236",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056559595233340758",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056559595233340758.jpg",
@@ -6034,7 +6034,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-237",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056558843085570760",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056558843085570760.jpg",
@@ -6062,7 +6062,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-238",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056558843093920361",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056558843093920361.jpg",
@@ -6090,7 +6090,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-239",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056558843119076954",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056558843119076954.jpg",
@@ -6118,7 +6118,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-240",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056271047854522021",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056271047854522021.jpg",
@@ -6146,7 +6146,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-241",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056271047854491585",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056271047854491585.jpg",
@@ -6174,7 +6174,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-242",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056271047795760332",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056271047795760332.jpg",
@@ -6202,7 +6202,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-243",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056271047627975202",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056271047627975202.jpg",
@@ -6230,7 +6230,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-244",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056271047770618397",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056271047770618397.jpg",
@@ -6258,7 +6258,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-245",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055707085530310502",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055707085530310502.jpg",
@@ -6286,7 +6286,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-246",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055707085496720225",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055707085496720225.jpg",
@@ -6314,7 +6314,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-247",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4051238933467562855",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4051238933467562855.jpg",
@@ -6342,7 +6342,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-248",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050057326140448514",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050057326140448514.jpg",
@@ -6370,7 +6370,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-249",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050057326299825407",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050057326299825407.jpg",
@@ -6398,7 +6398,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-250",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050057326048162520",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050057326048162520.jpg",
@@ -6426,7 +6426,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-251",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050057326182368342",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050057326182368342.jpg",
@@ -6454,7 +6454,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-252",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049322970249814561",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049322970249814561.jpg",
@@ -6482,7 +6482,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-253",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049322970241370843",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049322970241370843.jpg",
@@ -6510,7 +6510,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-254",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049322970258178264",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049322970258178264.jpg",
@@ -6538,7 +6538,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-255",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049322970241415386",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049322970241415386.jpg",
@@ -6566,7 +6566,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-256",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049320268983826173",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049320268983826173.jpg",
@@ -6594,7 +6594,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-257",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049320269185136744",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049320269185136744.jpg",
@@ -6622,7 +6622,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-258",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049320269067649541",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049320269067649541.jpg",
@@ -6650,7 +6650,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-259",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049320268992187019",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049320268992187019.jpg",
@@ -6678,7 +6678,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-260",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4049320269176717488",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4049320269176717488.jpg",
@@ -6706,7 +6706,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-261",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048568691490683882",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048568691490683882.jpg",
@@ -6734,7 +6734,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-262",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048568691473876331",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048568691473876331.jpg",
@@ -6762,7 +6762,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-263",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048568691532612420",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048568691532612420.jpg",
@@ -6790,7 +6790,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-264",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048568691540977870",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048568691540977870.jpg",
@@ -6818,7 +6818,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-265",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4048565911036215326",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4048565911036215326.jpg",
@@ -6846,7 +6846,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-266",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047903778803907349",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047903778803907349.jpg",
@@ -6874,7 +6874,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-267",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047903778829050886",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047903778829050886.jpg",
@@ -6902,7 +6902,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-268",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047903778929751711",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047903778929751711.jpg",
@@ -6930,7 +6930,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-269",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047903778829056286",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047903778829056286.jpg",
@@ -6958,7 +6958,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-270",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047903778787161011",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047903778787161011.jpg",
@@ -6986,7 +6986,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-271",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047903778820707896",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047903778820707896.jpg",
@@ -7014,7 +7014,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-272",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047902964404267648",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047902964404267648.jpg",
@@ -7042,7 +7042,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-273",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047102868418809325",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047102868418809325.jpg",
@@ -7070,7 +7070,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-274",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047102868477536222",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047102868477536222.jpg",
@@ -7098,7 +7098,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-275",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047102868435621265",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047102868435621265.jpg",
@@ -7126,7 +7126,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-276",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047102868452352943",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047102868452352943.jpg",
@@ -7154,7 +7154,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-277",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047102868460792138",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047102868460792138.jpg",
@@ -7182,7 +7182,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-278",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101788083540578",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101788083540578.jpg",
@@ -7210,7 +7210,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-279",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101788125499030",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101788125499030.jpg",
@@ -7238,7 +7238,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-280",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101417768484355",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101417768484355.jpg",
@@ -7266,7 +7266,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-281",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101417760064382",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101417760064382.jpg",
@@ -7294,7 +7294,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-282",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101417768437299",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101417768437299.jpg",
@@ -7322,7 +7322,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-283",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101417533572734",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101417533572734.jpg",
@@ -7350,7 +7350,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-284",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101417533572444",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101417533572444.jpg",
@@ -7378,7 +7378,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-285",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4047101417533593993",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4047101417533593993.jpg",
@@ -7406,7 +7406,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-286",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993402710007715",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993402710007715.jpg",
@@ -7434,7 +7434,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-287",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993402726783553",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993402726783553.jpg",
@@ -7462,7 +7462,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-288",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993402710045017",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993402710045017.jpg",
@@ -7490,7 +7490,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-289",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993402718406178",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993402718406178.jpg",
@@ -7518,7 +7518,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-290",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054993095594730058",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054993095594730058.jpg",
@@ -7546,7 +7546,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-291",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032570379302150722",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032570379302150722.jpg",
@@ -7574,7 +7574,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-292",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032570379142817768",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032570379142817768.jpg",
@@ -7602,7 +7602,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-293",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032570379125993866",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032570379125993866.jpg",
@@ -7630,7 +7630,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-294",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032570379109267053",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032570379109267053.jpg",
@@ -7658,7 +7658,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-295",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032570379151174227",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032570379151174227.jpg",
@@ -7686,7 +7686,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-296",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569772327639206",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569772327639206.jpg",
@@ -7714,7 +7714,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-297",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569772369595019",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569772369595019.jpg",
@@ -7742,7 +7742,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-298",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569772151522165",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569772151522165.jpg",
@@ -7770,7 +7770,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-299",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569772176697002",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569772176697002.jpg",
@@ -7798,7 +7798,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-300",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569295703757399",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569295703757399.jpg",
@@ -7826,7 +7826,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-301",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4032569295712152205",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4032569295712152205.jpg",
@@ -7854,7 +7854,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-302",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060970144964389171",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060970144964389171.jpg",
@@ -7882,7 +7882,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-303",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031857088783537386",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031857088783537386.jpg",
@@ -7910,7 +7910,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-304",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031857088775170336",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031857088775170336.jpg",
@@ -7938,7 +7938,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-305",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058686776814160064",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058686776814160064.jpg",
@@ -7966,7 +7966,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-306",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528419821855624",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528419821855624.jpg",
@@ -7994,7 +7994,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-307",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058081456177671596",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058081456177671596.jpg",
@@ -8022,7 +8022,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-308",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058081456194410528",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058081456194410528.jpg",
@@ -8050,7 +8050,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-309",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060972170049877394",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060972170049877394.jpg",
@@ -8078,7 +8078,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-310",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060972170033052406",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060972170033052406.jpg",
@@ -8106,7 +8106,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-311",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060972170066651624",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060972170066651624.jpg",
@@ -8134,7 +8134,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-312",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060972170041472419",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060972170041472419.jpg",
@@ -8162,7 +8162,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-313",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060172178351570294",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060172178351570294.jpg",
@@ -8190,7 +8190,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-314",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528837364822745",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528837364822745.jpg",
@@ -8218,7 +8218,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-315",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528837381569981",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528837381569981.jpg",
@@ -8246,7 +8246,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-316",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528837457076893",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528837457076893.jpg",
@@ -8274,7 +8274,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-317",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528837490634177",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528837490634177.jpg",
@@ -8302,7 +8302,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-318",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528837415140082",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528837415140082.jpg",
@@ -8330,7 +8330,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-319",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528837423515082",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528837423515082.jpg",
@@ -8358,7 +8358,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-320",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528419838604113",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528419838604113.jpg",
@@ -8386,7 +8386,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-321",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528419897318477",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528419897318477.jpg",
@@ -8414,7 +8414,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-322",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528419721201729",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528419721201729.jpg",
@@ -8442,7 +8442,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-323",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528419830212306",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528419830212306.jpg",
@@ -8470,7 +8470,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-324",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528419813455564",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528419813455564.jpg",
@@ -8498,7 +8498,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-325",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528419821867140",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528419821867140.jpg",
@@ -8526,7 +8526,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-326",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528419838594491",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528419838594491.jpg",
@@ -8554,7 +8554,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-327",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057212651672265552",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057212651672265552.jpg",
@@ -8582,7 +8582,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-328",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057212651697435916",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057212651697435916.jpg",
@@ -8610,7 +8610,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-329",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057213471826473438",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057213471826473438.jpg",
@@ -8638,7 +8638,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-330",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057213471851621154",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057213471851621154.jpg",
@@ -8666,7 +8666,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-331",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4057213471834861416",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4057213471834861416.jpg",
@@ -8694,7 +8694,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-332",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056561390655441091",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056561390655441091.jpg",
@@ -8722,7 +8722,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-333",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056561390663878708",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056561390663878708.jpg",
@@ -8750,7 +8750,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-334",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056561390705798133",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056561390705798133.jpg",
@@ -8778,7 +8778,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-335",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056559595199734565",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056559595199734565.jpg",
@@ -8806,7 +8806,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-336",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056559595266859846",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056559595266859846.jpg",
@@ -8834,7 +8834,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-337",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056559595224910770",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056559595224910770.jpg",
@@ -8862,7 +8862,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-338",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056559595208157113",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056559595208157113.jpg",
@@ -8890,7 +8890,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-339",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056559595283674732",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056559595283674732.jpg",
@@ -8918,7 +8918,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-340",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056558843102340312",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056558843102340312.jpg",
@@ -8946,7 +8946,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-341",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056558843102313779",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056558843102313779.jpg",
@@ -8974,7 +8974,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-342",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056558843093959802",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056558843093959802.jpg",
@@ -9002,7 +9002,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-343",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055705612137806404",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055705612137806404.jpg",
@@ -9030,7 +9030,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-344",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055705612137820193",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055705612137820193.jpg",
@@ -9058,7 +9058,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-345",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055705612448222644",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055705612448222644.jpg",
@@ -9086,7 +9086,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-346",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055705612137817581",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055705612137817581.jpg",
@@ -9114,7 +9114,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-347",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055628918778314900",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055628918778314900.jpg",
@@ -9142,7 +9142,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-348",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055628918811869548",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055628918811869548.jpg",
@@ -9170,7 +9170,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-349",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055628918811857740",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055628918811857740.jpg",
@@ -9198,7 +9198,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-350",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053720146409290896",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053720146409290896.jpg",
@@ -9226,7 +9226,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-351",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053720146476353943",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053720146476353943.jpg",
@@ -9254,7 +9254,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-352",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052983538647145205",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052983538647145205.jpg",
@@ -9282,7 +9282,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-353",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052983538538083959",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052983538538083959.jpg",
@@ -9310,7 +9310,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-354",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595058729623650",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595058729623650.jpg",
@@ -9338,7 +9338,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-355",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050056736773633017",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050056736773633017.jpg",
@@ -9366,7 +9366,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-356",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050056736773626349",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050056736773626349.jpg",
@@ -9394,7 +9394,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-357",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046285501589097627",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046285501589097627.jpg",
@@ -9422,7 +9422,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-358",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046285501580709537",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046285501580709537.jpg",
@@ -9450,7 +9450,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-359",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046284062456290852",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046284062456290852.jpg",
@@ -9478,7 +9478,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-360",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046283518396344052",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046283518396344052.jpg",
@@ -9506,7 +9506,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-361",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4045735132585328968",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4045735132585328968.jpg",
@@ -9534,7 +9534,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-362",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4043512887204972372",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4043512887204972372.jpg",
@@ -9562,7 +9562,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-363",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4040534160829072134",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4040534160829072134.jpg",
@@ -9590,7 +9590,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-364",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4040534160711616494",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4040534160711616494.jpg",
@@ -9618,7 +9618,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-365",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039878266827410250",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039878266827410250.jpg",
@@ -9646,7 +9646,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-366",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039030765870225674",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039030765870225674.jpg",
@@ -9674,7 +9674,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-367",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039029650739026322",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039029650739026322.jpg",
@@ -9702,7 +9702,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-368",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039029650646708426",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039029650646708426.jpg",
@@ -9730,7 +9730,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-369",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039029650671889889",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039029650671889889.jpg",
@@ -9758,7 +9758,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-370",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039029650629950789",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039029650629950789.jpg",
@@ -9786,7 +9786,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-371",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4035424998059499217",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4035424998059499217.jpg",
@@ -9814,7 +9814,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-372",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4035424998067918675",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4035424998067918675.jpg",
@@ -9842,7 +9842,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-373",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031097939246020493",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031097939246020493.jpg",
@@ -9870,7 +9870,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-374",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031097939254384381",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031097939254384381.jpg",
@@ -9898,7 +9898,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-375",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4030079751062401248",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4030079751062401248.jpg",
@@ -9926,7 +9926,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-376",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4030079750986869638",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4030079750986869638.jpg",
@@ -9954,7 +9954,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-377",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4030079750995286031",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4030079750995286031.jpg",
@@ -9982,7 +9982,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-378",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4028326065072064780",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4028326065072064780.jpg",
@@ -10010,7 +10010,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-379",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4028326065097223578",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4028326065097223578.jpg",
@@ -10038,7 +10038,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-380",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4027591498870653895",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4027591498870653895.jpg",
@@ -10066,7 +10066,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-381",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4026113125694698166",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4026113125694698166.jpg",
@@ -10094,7 +10094,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-382",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4026113125694697406",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4026113125694697406.jpg",
@@ -10122,7 +10122,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-383",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4024677671715803938",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4024677671715803938.jpg",
@@ -10150,7 +10150,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-384",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4024677671715812876",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4024677671715812876.jpg",
@@ -10178,7 +10178,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-385",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528135238313570",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528135238313570.jpg",
@@ -10206,7 +10206,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-386",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058077526567767558",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058077526567767558.jpg",
@@ -10234,7 +10234,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-387",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058077526584545908",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058077526584545908.jpg",
@@ -10262,7 +10262,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-388",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056558843119116141",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056558843119116141.jpg",
@@ -10290,7 +10290,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-389",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056558843144255483",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056558843144255483.jpg",
@@ -10318,7 +10318,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-390",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055707085496748993",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055707085496748993.jpg",
@@ -10346,7 +10346,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-391",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055705612137855565",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055705612137855565.jpg",
@@ -10374,7 +10374,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-392",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055628918820291776",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055628918820291776.jpg",
@@ -10402,7 +10402,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-393",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053718845512337116",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053718845512337116.jpg",
@@ -10430,7 +10430,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-394",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052983538630348938",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052983538630348938.jpg",
@@ -10458,7 +10458,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-395",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052983538504527313",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052983538504527313.jpg",
@@ -10486,7 +10486,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-396",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595058746439245",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595058746439245.jpg",
@@ -10514,7 +10514,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-397",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050056328248363349",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050056328248363349.jpg",
@@ -10542,7 +10542,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-398",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046284062615711345",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046284062615711345.jpg",
@@ -10570,7 +10570,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-399",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046284062456343579",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046284062456343579.jpg",
@@ -10598,7 +10598,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-400",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046283517758842080",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046283517758842080.jpg",
@@ -10626,7 +10626,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-401",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4044204737032458769",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4044204737032458769.jpg",
@@ -10654,7 +10654,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-402",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4044204766870844248",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4044204766870844248.jpg",
@@ -10682,7 +10682,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-403",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4043512887154675597",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4043512887154675597.jpg",
@@ -10710,7 +10710,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-404",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4043512887129479213",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4043512887129479213.jpg",
@@ -10738,7 +10738,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-405",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4043512887179864163",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4043512887179864163.jpg",
@@ -10766,7 +10766,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-406",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4040534160627754647",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4040534160627754647.jpg",
@@ -10794,7 +10794,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-407",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039878266777076444",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039878266777076444.jpg",
@@ -10822,7 +10822,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-408",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039878266802267967",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039878266802267967.jpg",
@@ -10850,7 +10850,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-409",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039878266818986862",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039878266818986862.jpg",
@@ -10878,7 +10878,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-410",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039878266810628025",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039878266810628025.jpg",
@@ -10906,7 +10906,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-411",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039030765836664417",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039030765836664417.jpg",
@@ -10934,7 +10934,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-412",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039030765836650516",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039030765836650516.jpg",
@@ -10962,7 +10962,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-413",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039030765828268237",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039030765828268237.jpg",
@@ -10990,7 +10990,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-414",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039030765845024186",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039030765845024186.jpg",
@@ -11018,7 +11018,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-415",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039029650571205050",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039029650571205050.jpg",
@@ -11046,7 +11046,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-416",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039029650856421998",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039029650856421998.jpg",
@@ -11074,7 +11074,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-417",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039029650655148929",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039029650655148929.jpg",
@@ -11102,7 +11102,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-418",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4038439568940321039",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4038439568940321039.jpg",
@@ -11130,7 +11130,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-419",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4038439569082894325",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4038439569082894325.jpg",
@@ -11158,7 +11158,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-420",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4035424998244042614",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4035424998244042614.jpg",
@@ -11186,7 +11186,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-421",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4035424998252450710",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4035424998252450710.jpg",
@@ -11214,7 +11214,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-422",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4034069076456337963",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4034069076456337963.jpg",
@@ -11242,7 +11242,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-423",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4033374971002728308",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4033374971002728308.jpg",
@@ -11270,7 +11270,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-424",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4028326065088859018",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4028326065088859018.jpg",
@@ -11298,7 +11298,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-425",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4028326065105612707",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4028326065105612707.jpg",
@@ -11326,7 +11326,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-426",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4026113125686296637",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4026113125686296637.jpg",
@@ -11354,7 +11354,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-427",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4026113125694683355",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4026113125694683355.jpg",
@@ -11382,7 +11382,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-428",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4024677671506113768",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4024677671506113768.jpg",
@@ -11410,7 +11410,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-429",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4024677671522898184",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4024677671522898184.jpg",
@@ -11438,7 +11438,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-430",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528135246711978",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528135246711978.jpg",
@@ -11466,7 +11466,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-431",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058688173945213260",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058688173945213260.jpg",
@@ -11494,7 +11494,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-432",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058077526576141946",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058077526576141946.jpg",
@@ -11522,7 +11522,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-433",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058077526567773863",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058077526567773863.jpg",
@@ -11550,7 +11550,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-434",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055628918811864696",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055628918811864696.jpg",
@@ -11578,7 +11578,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-435",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055628918820303327",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055628918820303327.jpg",
@@ -11606,7 +11606,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-436",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055628918811900297",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055628918811900297.jpg",
@@ -11634,7 +11634,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-437",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053720146442781934",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053720146442781934.jpg",
@@ -11662,7 +11662,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-438",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053720146417664584",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053720146417664584.jpg",
@@ -11690,7 +11690,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-439",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053720146409257039",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053720146409257039.jpg",
@@ -11718,7 +11718,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-440",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053720146417638763",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053720146417638763.jpg",
@@ -11746,7 +11746,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-441",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053718845503900089",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053718845503900089.jpg",
@@ -11774,7 +11774,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-442",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053718845529067198",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053718845529067198.jpg",
@@ -11802,7 +11802,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-443",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053718845529109227",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053718845529109227.jpg",
@@ -11830,7 +11830,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-444",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053718845461981201",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053718845461981201.jpg",
@@ -11858,7 +11858,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-445",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053718845529097683",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053718845529097683.jpg",
@@ -11886,7 +11886,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-446",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595449345212207",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595449345212207.jpg",
@@ -11914,7 +11914,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-447",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050056737008457242",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050056737008457242.jpg",
@@ -11942,7 +11942,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-448",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050056737000119368",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050056737000119368.jpg",
@@ -11970,7 +11970,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-449",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046283517758815671",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046283517758815671.jpg",
@@ -11998,7 +11998,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-450",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046283518077628921",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046283518077628921.jpg",
@@ -12026,7 +12026,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-451",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046283517750447438",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046283517750447438.jpg",
@@ -12054,7 +12054,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-452",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4045735132585375440",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4045735132585375440.jpg",
@@ -12082,7 +12082,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-453",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4045735132442739405",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4045735132442739405.jpg",
@@ -12110,7 +12110,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-454",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4045735132459515975",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4045735132459515975.jpg",
@@ -12138,7 +12138,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-455",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4044204743105737938",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4044204743105737938.jpg",
@@ -12166,7 +12166,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-456",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4040534160627782043",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4040534160627782043.jpg",
@@ -12194,7 +12194,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-457",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4040534160845896470",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4040534160845896470.jpg",
@@ -12222,7 +12222,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-458",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039878266743536724",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039878266743536724.jpg",
@@ -12250,7 +12250,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-459",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039030765878631468",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039030765878631468.jpg",
@@ -12278,7 +12278,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-460",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039029650822921645",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039029650822921645.jpg",
@@ -12306,7 +12306,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-461",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039029650638344308",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039029650638344308.jpg",
@@ -12334,7 +12334,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-462",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4038439569057723480",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4038439569057723480.jpg",
@@ -12362,7 +12362,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-463",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4033374971220830030",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4033374971220830030.jpg",
@@ -12390,7 +12390,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-464",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031097939237628459",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031097939237628459.jpg",
@@ -12418,7 +12418,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-465",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031097939229255434",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031097939229255434.jpg",
@@ -12446,7 +12446,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-466",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4028326065088854490",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4028326065088854490.jpg",
@@ -12474,7 +12474,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-467",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4028326065172728092",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4028326065172728092.jpg",
@@ -12502,7 +12502,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-468",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4027591499097142633",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4027591499097142633.jpg",
@@ -12530,7 +12530,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-469",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4027591499172662033",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4027591499172662033.jpg",
@@ -12558,7 +12558,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-470",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4027591498971304486",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4027591498971304486.jpg",
@@ -12586,7 +12586,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-471",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4027591498962926841",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4027591498962926841.jpg",
@@ -12614,7 +12614,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-472",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4024677671548086790",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4024677671548086790.jpg",
@@ -12642,7 +12642,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-473",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4024677671715854308",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4024677671715854308.jpg",
@@ -12670,7 +12670,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-474",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058688174029133636",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058688174029133636.jpg",
@@ -12698,7 +12698,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-475",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058688173894880520",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058688173894880520.jpg",
@@ -12726,7 +12726,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-476",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058688173911668491",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058688173911668491.jpg",
@@ -12754,7 +12754,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-477",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058077526559387152",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058077526559387152.jpg",
@@ -12782,7 +12782,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-478",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056558843135884389",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056558843135884389.jpg",
@@ -12810,7 +12810,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-479",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056271047854488165",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056271047854488165.jpg",
@@ -12838,7 +12838,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-480",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4056271047762247159",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4056271047762247159.jpg",
@@ -12866,7 +12866,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-481",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055707085496757257",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055707085496757257.jpg",
@@ -12894,7 +12894,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-482",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055707085479965675",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055707085479965675.jpg",
@@ -12922,7 +12922,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-483",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055707085639378710",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055707085639378710.jpg",
@@ -12950,7 +12950,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-484",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055707085647720580",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055707085647720580.jpg",
@@ -12978,7 +12978,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-485",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055707085446438535",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055707085446438535.jpg",
@@ -13006,7 +13006,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-486",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055705612255282320",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055705612255282320.jpg",
@@ -13034,7 +13034,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-487",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055705612137806712",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055705612137806712.jpg",
@@ -13062,7 +13062,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-488",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055705612121032791",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055705612121032791.jpg",
@@ -13090,7 +13090,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-489",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4055628918862230803",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4055628918862230803.jpg",
@@ -13118,7 +13118,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-490",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4054452249757344866",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4054452249757344866.jpg",
@@ -13146,7 +13146,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-491",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053720146467958120",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053720146467958120.jpg",
@@ -13174,7 +13174,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-492",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053718845520714427",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053718845520714427.jpg",
@@ -13202,7 +13202,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-493",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4053718845503946877",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4053718845503946877.jpg",
@@ -13230,7 +13230,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-494",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052983538529688229",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052983538529688229.jpg",
@@ -13258,7 +13258,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-495",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052983538504516109",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052983538504516109.jpg",
@@ -13286,7 +13286,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-496",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4052983538521321620",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4052983538521321620.jpg",
@@ -13314,7 +13314,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-497",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595058729659047",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595058729659047.jpg",
@@ -13342,7 +13342,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-498",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595059048426233",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595059048426233.jpg",
@@ -13370,7 +13370,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-499",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050595058729642736",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050595058729642736.jpg",
@@ -13398,7 +13398,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-500",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050056736765235996",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050056736765235996.jpg",
@@ -13426,7 +13426,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-501",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4050056737033653211",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4050056737033653211.jpg",
@@ -13454,7 +13454,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-502",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046285501907893273",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046285501907893273.jpg",
@@ -13482,7 +13482,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-503",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046285502226653738",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046285502226653738.jpg",
@@ -13510,7 +13510,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-504",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046285501589121229",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046285501589121229.jpg",
@@ -13538,7 +13538,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-505",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046284062456325761",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046284062456325761.jpg",
@@ -13566,7 +13566,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-506",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046284062817018706",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046284062817018706.jpg",
@@ -13594,7 +13594,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-507",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4046283517758802105",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4046283517758802105.jpg",
@@ -13622,7 +13622,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-508",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4045735132602108916",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4045735132602108916.jpg",
@@ -13650,7 +13650,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-509",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4045735132585367129",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4045735132585367129.jpg",
@@ -13678,7 +13678,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-510",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4044204730095207285",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4044204730095207285.jpg",
@@ -13706,7 +13706,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-511",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4043512887137925768",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4043512887137925768.jpg",
@@ -13734,7 +13734,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-512",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4040534160627759086",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4040534160627759086.jpg",
@@ -13762,7 +13762,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-513",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4040534160619355071",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4040534160619355071.jpg",
@@ -13790,7 +13790,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-514",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4039030765845044819",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4039030765845044819.jpg",
@@ -13818,7 +13818,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-515",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4034069076456359147",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4034069076456359147.jpg",
@@ -13846,7 +13846,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-516",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4033374971187296355",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4033374971187296355.jpg",
@@ -13874,7 +13874,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-517",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4033374970994297614",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4033374970994297614.jpg",
@@ -13902,7 +13902,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-518",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4031097939229239048",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4031097939229239048.jpg",
@@ -13930,7 +13930,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-519",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4030079751028858961",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4030079751028858961.jpg",
@@ -13958,7 +13958,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-520",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4030079750995249502",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4030079750995249502.jpg",
@@ -13986,7 +13986,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-521",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4030079751012060837",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4030079751012060837.jpg",
@@ -14014,7 +14014,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-522",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4028326065080499979",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4028326065080499979.jpg",
@@ -14042,7 +14042,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-523",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4028326065080497860",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4028326065080497860.jpg",
@@ -14070,7 +14070,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-524",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4027591498937750533",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4027591498937750533.jpg",
@@ -14098,7 +14098,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-525",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4027591498837080534",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4027591498837080534.jpg",
@@ -14126,7 +14126,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-526",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4026113125677859618",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4026113125677859618.jpg",
@@ -14154,7 +14154,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-527",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4024677671539656602",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4024677671539656602.jpg",
@@ -14182,7 +14182,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-528",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4059528135288666453",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4059528135288666453.jpg",
@@ -14210,7 +14210,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-529",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4060969812473492948",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4060969812473492948.jpg",
@@ -14238,7 +14238,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-530",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058688173928437126",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058688173928437126.jpg",
@@ -14266,7 +14266,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-531",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058688174003921735",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058688174003921735.jpg",
@@ -14294,7 +14294,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-532",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058688173903294938",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058688173903294938.jpg",
@@ -14322,7 +14322,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-533",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058077526567780343",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058077526567780343.jpg",
@@ -14350,7 +14350,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-534",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058077526551030456",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058077526551030456.jpg",
@@ -14378,7 +14378,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-535",
-            title = "Chart from forex.rr",
+            title = "Chart · forex.rr · 4058077526567811940",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex.rr_4058077526567811940.jpg",
@@ -14406,7 +14406,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-536",
-            title = "Chart from forex_ammol",
+            title = "Chart · forex_ammol · 4057889823934904957",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex_ammol_4057889823934904957.jpg",
@@ -14434,7 +14434,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-537",
-            title = "Chart from forex_ammol",
+            title = "Chart · forex_ammol · 4057889827248171412",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "forex_ammol_4057889827248171412.jpg",
@@ -14462,7 +14462,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-538",
-            title = "Chart from fxprosignal4",
+            title = "Chart · fxprosignal4 · 4050172097659777069",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "fxprosignal4_4050172097659777069.webp",
@@ -14490,7 +14490,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-539",
-            title = "Chart from fxprosignal4",
+            title = "Chart · fxprosignal4 · 4050172100998342919",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "fxprosignal4_4050172100998342919.webp",
@@ -14518,7 +14518,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-540",
-            title = "Chart from fxprosignal4",
+            title = "Chart · fxprosignal4 · 4050172104412578007",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "fxprosignal4_4050172104412578007.webp",
@@ -14546,7 +14546,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-541",
-            title = "Chart from fxprosignal4",
+            title = "Chart · fxprosignal4 · 4050172108111901452",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "fxprosignal4_4050172108111901452.webp",
@@ -14574,7 +14574,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-542",
-            title = "Chart from fxprosignal4",
+            title = "Chart · fxprosignal4 · 4050172111794601043",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "fxprosignal4_4050172111794601043.webp",
@@ -14602,7 +14602,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-543",
-            title = "Chart from fxprosignal4",
+            title = "Chart · fxprosignal4 · 4050172114730505841",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "fxprosignal4_4050172114730505841.webp",
@@ -14630,7 +14630,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-544",
-            title = "Chart from fxprosignal4",
+            title = "Chart · fxprosignal4 · 4050172119562540780",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "fxprosignal4_4050172119562540780.webp",
@@ -14658,7 +14658,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-545",
-            title = "Chart from fxprosignal4",
+            title = "Chart · fxprosignal4 · 4050172123320633370",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "fxprosignal4_4050172123320633370.webp",
@@ -14686,7 +14686,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-546",
-            title = "Chart from goldhunter_ict",
+            title = "Chart · goldhunter_ict · 4050022202284951380",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "goldhunter_ict_4050022202284951380.webp",
@@ -14714,7 +14714,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-547",
-            title = "Chart from goldhunter_ict",
+            title = "Chart · goldhunter_ict · 4047927522551765501",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "goldhunter_ict_4047927522551765501.webp",
@@ -14742,7 +14742,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-548",
-            title = "Chart from goldhunter_ict",
+            title = "Chart · goldhunter_ict · 4047927527819870182",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "goldhunter_ict_4047927527819870182.webp",
@@ -14770,7 +14770,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-549",
-            title = "Chart from goldhunter_ict",
+            title = "Chart · goldhunter_ict · 4047927534387988910",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "goldhunter_ict_4047927534387988910.webp",
@@ -14798,7 +14798,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-550",
-            title = "Chart from goldhunter_ict",
+            title = "Chart · goldhunter_ict · 4047927542449445966",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "goldhunter_ict_4047927542449445966.webp",
@@ -14826,7 +14826,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-551",
-            title = "Chart from goldhunter_ict",
+            title = "Chart · goldhunter_ict · 4047927549907146827",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "goldhunter_ict_4047927549907146827.webp",
@@ -14854,7 +14854,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-552",
-            title = "Chart from goldhunter_ict",
+            title = "Chart · goldhunter_ict · 4047927555376430670",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "goldhunter_ict_4047927555376430670.webp",
@@ -14882,7 +14882,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-553",
-            title = "Chart from goldhunter_ict",
+            title = "Chart · goldhunter_ict · 4047927561961505255",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "goldhunter_ict_4047927561961505255.webp",
@@ -14910,7 +14910,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-554",
-            title = "Chart from goldhunter_ict",
+            title = "Chart · goldhunter_ict · 4047927568882027210",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "goldhunter_ict_4047927568882027210.webp",
@@ -14938,7 +14938,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-555",
-            title = "Chart from goldhunter_ict",
+            title = "Chart · goldhunter_ict · 4059515043407139268",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "goldhunter_ict_4059515043407139268.webp",
@@ -14966,7 +14966,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-556",
-            title = "Chart from horackchart",
+            title = "Chart · horackchart · 4059317273232612879",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "horackchart_4059317273232612879.jpg",
@@ -14994,7 +14994,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-557",
-            title = "Chart from horackchart",
+            title = "Chart · horackchart · 4061495612085075687",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "horackchart_4061495612085075687.jpg",
@@ -15022,7 +15022,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-558",
-            title = "Chart from ict__elite",
+            title = "Chart · ict__elite · 4059619421071041718",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "ict__elite_4059619421071041718.jpg",
@@ -15050,7 +15050,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-559",
-            title = "Chart from idristabrizi.ig",
+            title = "Chart · idristabrizi.ig · 4061308511163469378",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "idristabrizi.ig_4061308511163469378.jpg",
@@ -15078,7 +15078,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-560",
-            title = "Chart from idristabrizi.ig",
+            title = "Chart · idristabrizi.ig · 4061308520541826178",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "idristabrizi.ig_4061308520541826178.jpg",
@@ -15106,7 +15106,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-561",
-            title = "Chart from idristabrizi.ig",
+            title = "Chart · idristabrizi.ig · 4061308529047924527",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "idristabrizi.ig_4061308529047924527.jpg",
@@ -15134,7 +15134,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-562",
-            title = "Chart from idristabrizi.ig",
+            title = "Chart · idristabrizi.ig · 4061308534467067258",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "idristabrizi.ig_4061308534467067258.jpg",
@@ -15162,7 +15162,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-563",
-            title = "Chart from idristabrizi.ig",
+            title = "Chart · idristabrizi.ig · 4061308540422922533",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "idristabrizi.ig_4061308540422922533.jpg",
@@ -15190,7 +15190,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-564",
-            title = "Chart from insane__rr",
+            title = "Chart · insane__rr · 4056888114755770853",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "insane__rr_4056888114755770853.jpg",
@@ -15218,7 +15218,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-565",
-            title = "Chart from insane__rr",
+            title = "Chart · insane__rr · 4056888115678473868",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "insane__rr_4056888115678473868.jpg",
@@ -15246,7 +15246,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-566",
-            title = "Chart from insane__rr",
+            title = "Chart · insane__rr · 4056888115426841344",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "insane__rr_4056888115426841344.jpg",
@@ -15274,7 +15274,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-567",
-            title = "Chart from insane__rr",
+            title = "Chart · insane__rr · 4056888115955393817",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "insane__rr_4056888115955393817.jpg",
@@ -15302,7 +15302,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-568",
-            title = "Chart from insane__rr",
+            title = "Chart · insane__rr · 4059013401568227740",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "insane__rr_4059013401568227740.jpg",
@@ -15330,7 +15330,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-569",
-            title = "Chart from insane__rr",
+            title = "Chart · insane__rr · 4059013401425491604",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "insane__rr_4059013401425491604.jpg",
@@ -15358,7 +15358,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-570",
-            title = "Chart from insane__rr",
+            title = "Chart · insane__rr · 4059013403791162331",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "insane__rr_4059013403791162331.jpg",
@@ -15386,7 +15386,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-571",
-            title = "Chart from insane__rr",
+            title = "Chart · insane__rr · 4059013404076373539",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "insane__rr_4059013404076373539.jpg",
@@ -15414,7 +15414,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-572",
-            title = "Chart from insane__rr",
+            title = "Chart · insane__rr · 4059013403447300742",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "insane__rr_4059013403447300742.jpg",
@@ -15442,7 +15442,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-573",
-            title = "Chart from investalogy.in",
+            title = "Chart · investalogy.in · 4052395034562139856",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "investalogy.in_4052395034562139856.webp",
@@ -15470,7 +15470,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-574",
-            title = "Chart from kitakafx",
+            title = "Chart · kitakafx · 4051818542972514266",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "kitakafx_4051818542972514266.jpg",
@@ -15498,7 +15498,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-575",
-            title = "Chart from liquidity_poll",
+            title = "Chart · liquidity_poll · 4047497260995848903",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "liquidity_poll_4047497260995848903.jpg",
@@ -15526,7 +15526,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-576",
-            title = "Chart from liquidity_poll",
+            title = "Chart · liquidity_poll · 4056922509759957696",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "liquidity_poll_4056922509759957696.jpg",
@@ -15554,7 +15554,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-577",
-            title = "Chart from liquidityhunters56",
+            title = "Chart · liquidityhunters56 · 4054952079113227476",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "liquidityhunters56_4054952079113227476.jpg",
@@ -15582,7 +15582,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-578",
-            title = "Chart from mahavirjain.diaries",
+            title = "Chart · mahavirjain.diaries · 4041997793017366598",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "mahavirjain.diaries_4041997793017366598.jpg",
@@ -15610,7 +15610,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-579",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4059661335312868300",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4059661335312868300.webp",
@@ -15638,7 +15638,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-580",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4059656471598050735",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4059656471598050735.webp",
@@ -15666,7 +15666,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-581",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4058985622444424676",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4058985622444424676.webp",
@@ -15694,7 +15694,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-582",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4058186546228308645",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4058186546228308645.webp",
@@ -15722,7 +15722,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-583",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4058185500512789607",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4058185500512789607.webp",
@@ -15750,7 +15750,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-584",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4058188426342013015",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4058188426342013015.webp",
@@ -15778,7 +15778,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-585",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4060397460335777331",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4060397460335777331.webp",
@@ -15806,7 +15806,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-586",
-            title = "Chart from manisha.fx_4060397460335777331 (1)",
+            title = "Chart · manisha.fx_4060397460335777331 (1) · manisha.fx_4060397460335777331 (1)",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4060397460335777331 (1).webp",
@@ -15834,7 +15834,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-587",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4060396325600446339",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4060396325600446339.webp",
@@ -15862,7 +15862,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-588",
-            title = "Chart from manisha.fx_4060396325600446339 (1)",
+            title = "Chart · manisha.fx_4060396325600446339 (1) · manisha.fx_4060396325600446339 (1)",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4060396325600446339 (1).webp",
@@ -15890,7 +15890,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-589",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4060987757017077452",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4060987757017077452.webp",
@@ -15918,7 +15918,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-590",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4059657921107525836",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4059657921107525836.webp",
@@ -15946,7 +15946,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-591",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4060380686005373454",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4060380686005373454.webp",
@@ -15974,7 +15974,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-592",
-            title = "Chart from manisha.fx_4060380686005373454 (1)",
+            title = "Chart · manisha.fx_4060380686005373454 (1) · manisha.fx_4060380686005373454 (1)",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4060380686005373454 (1).webp",
@@ -16002,7 +16002,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-593",
-            title = "Chart from manisha.fx",
+            title = "Chart · manisha.fx · 4059660254004443923",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "manisha.fx_4059660254004443923.webp",
@@ -16030,7 +16030,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-594",
-            title = "Chart from mr_vix_75",
+            title = "Chart · mr_vix_75 · 4059445747891202708",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "mr_vix_75_4059445747891202708.jpg",
@@ -16058,7 +16058,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-595",
-            title = "Chart from naddufx1122",
+            title = "Chart · naddufx1122 · 4061458124553416871",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "naddufx1122_4061458124553416871.jpg",
@@ -16086,7 +16086,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-596",
-            title = "Chart from primevisionfx",
+            title = "Chart · primevisionfx · 4060097331767468279",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "primevisionfx_4060097331767468279.webp",
@@ -16114,7 +16114,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-597",
-            title = "Chart from primevisionfx",
+            title = "Chart · primevisionfx · 4060097334535617267",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "primevisionfx_4060097334535617267.webp",
@@ -16142,7 +16142,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-598",
-            title = "Chart from primevisionfx",
+            title = "Chart · primevisionfx · 4060097340038561560",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "primevisionfx_4060097340038561560.webp",
@@ -16170,7 +16170,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-599",
-            title = "Chart from primevisionfx",
+            title = "Chart · primevisionfx · 4060097344727788424",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "primevisionfx_4060097344727788424.webp",
@@ -16198,7 +16198,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-600",
-            title = "Chart from primevisionfx",
+            title = "Chart · primevisionfx · 4060097349215628765",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "primevisionfx_4060097349215628765.webp",
@@ -16226,7 +16226,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-601",
-            title = "Chart from primevisionfx",
+            title = "Chart · primevisionfx · 4060097354274086337",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "primevisionfx_4060097354274086337.webp",
@@ -16254,7 +16254,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-602",
-            title = "Chart from primevisionfx",
+            title = "Chart · primevisionfx · 4060738982768596841",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "primevisionfx_4060738982768596841.webp",
@@ -16282,7 +16282,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-603",
-            title = "Chart from primevisionfx",
+            title = "Chart · primevisionfx · 4060738984001873067",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "primevisionfx_4060738984001873067.webp",
@@ -16310,7 +16310,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-604",
-            title = "Chart from primevisionfx",
+            title = "Chart · primevisionfx · 4060738996526031385",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "primevisionfx_4060738996526031385.webp",
@@ -16338,7 +16338,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-605",
-            title = "Chart from primevisionfx",
+            title = "Chart · primevisionfx · 4060738999051087857",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "primevisionfx_4060738999051087857.webp",
@@ -16366,7 +16366,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-606",
-            title = "Chart from scalping_lab",
+            title = "Chart · scalping_lab · 4061572842427565519",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "scalping_lab_4061572842427565519.jpg",
@@ -16394,7 +16394,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-607",
-            title = "Chart from scalping_lab_4061572842427565519 (1)",
+            title = "Chart · scalping_lab_4061572842427565519 (1) · scalping_lab_4061572842427565519 (1)",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "scalping_lab_4061572842427565519 (1).jpg",
@@ -16422,7 +16422,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-608",
-            title = "Chart from scalping_lab",
+            title = "Chart · scalping_lab · 4060140675600230033",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "scalping_lab_4060140675600230033.jpg",
@@ -16450,7 +16450,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-609",
-            title = "Chart from skylinetradersclub",
+            title = "Chart · skylinetradersclub · 4059565474846509560",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "skylinetradersclub_4059565474846509560.jpg",
@@ -16478,7 +16478,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-610",
-            title = "Chart from smc_elite_hub",
+            title = "Chart · smc_elite_hub · 4051058270104881715",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "smc_elite_hub_4051058270104881715.webp",
@@ -16506,7 +16506,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-611",
-            title = "Chart from smcgoldexpert08",
+            title = "Chart · smcgoldexpert08 · 4051787151250354286",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "smcgoldexpert08_4051787151250354286.webp",
@@ -16534,7 +16534,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-612",
-            title = "Chart from some_icy_tea",
+            title = "Chart · some_icy_tea · 4052157982400935173",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "some_icy_tea_4052157982400935173.jpg",
@@ -16562,7 +16562,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-613",
-            title = "Chart from technical__chart",
+            title = "Chart · technical__chart · 4060244251042450139",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "technical__chart_4060244251042450139.jpg",
@@ -16590,7 +16590,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-614",
-            title = "Chart from tradefinx",
+            title = "Chart · tradefinx · 4059275846754621484",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "tradefinx_4059275846754621484.jpg",
@@ -16618,7 +16618,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-615",
-            title = "Chart from tradefinx",
+            title = "Chart · tradefinx · 4060773347298955684",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "tradefinx_4060773347298955684.jpg",
@@ -16646,7 +16646,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-616",
-            title = "Chart from tradefinx",
+            title = "Chart · tradefinx · 4059983820173361350",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "tradefinx_4059983820173361350.jpg",
@@ -16674,7 +16674,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-617",
-            title = "Chart from tradefinx",
+            title = "Chart · tradefinx · 4057818297434077476",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "tradefinx_4057818297434077476.jpg",
@@ -16702,7 +16702,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-618",
-            title = "Chart from traderdost",
+            title = "Chart · traderdost · 4056749127553723834",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "traderdost_4056749127553723834.jpg",
@@ -16730,7 +16730,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-619",
-            title = "Chart from traderdost",
+            title = "Chart · traderdost · 4056749128644157726",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "traderdost_4056749128644157726.jpg",
@@ -16758,7 +16758,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-620",
-            title = "Chart from traderdost",
+            title = "Chart · traderdost · 4056749129264817344",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "traderdost_4056749129264817344.jpg",
@@ -16786,7 +16786,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-621",
-            title = "Chart from trading_ninjafx",
+            title = "Chart · trading_ninjafx · 4057828664110757946",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "trading_ninjafx_4057828664110757946.jpg",
@@ -16814,7 +16814,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-622",
-            title = "Chart from tseng_trades.10",
+            title = "Chart · tseng_trades.10 · 4061205305833921324",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "tseng_trades.10_4061205305833921324.webp",
@@ -16842,7 +16842,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-623",
-            title = "Chart from tseng_trades.10",
+            title = "Chart · tseng_trades.10 · 4061205308325410927",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "tseng_trades.10_4061205308325410927.webp",
@@ -16870,7 +16870,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-624",
-            title = "Chart from tseng_trades.10",
+            title = "Chart · tseng_trades.10 · 4061205310833641499",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "tseng_trades.10_4061205310833641499.webp",
@@ -16898,7 +16898,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-625",
-            title = "Chart from tseng_trades.10",
+            title = "Chart · tseng_trades.10 · 4061205312360198773",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "tseng_trades.10_4061205312360198773.webp",
@@ -16926,7 +16926,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-626",
-            title = "Chart from tseng_trades.10",
+            title = "Chart · tseng_trades.10 · 4061205315103358709",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "tseng_trades.10_4061205315103358709.webp",
@@ -16954,7 +16954,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-627",
-            title = "Chart from tseng_trades.10",
+            title = "Chart · tseng_trades.10 · 4061205318232249007",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "tseng_trades.10_4061205318232249007.webp",
@@ -16982,7 +16982,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-628",
-            title = "Chart from tseng_trades.10",
+            title = "Chart · tseng_trades.10 · 4061205321529102888",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "tseng_trades.10_4061205321529102888.webp",
@@ -17010,7 +17010,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-629",
-            title = "Chart from ubiforex",
+            title = "Chart · ubiforex · 4061423589545895953",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "ubiforex_4061423589545895953.jpg",
@@ -17038,7 +17038,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-630",
-            title = "Chart from xaurecon",
+            title = "Chart · xaurecon · 4058764997163537262",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "xaurecon_4058764997163537262.jpg",
@@ -17066,7 +17066,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-631",
-            title = "Chart from zoom_trader",
+            title = "Chart · zoom_trader · 4060660839540743924",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "zoom_trader_4060660839540743924.jpg",
@@ -17094,7 +17094,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-632",
-            title = "Chart from zoom_trader",
+            title = "Chart · zoom_trader · 4051327350590934358",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "zoom_trader_4051327350590934358.jpg",
@@ -17122,7 +17122,7 @@ object TextbookSeedBatch3 {
 ),
         TextbookLessonEntity(
             imageId = "BTC-633",
-            title = "Chart from zoom_trader",
+            title = "Chart · zoom_trader · 4059230923586605408",
             category = TextbookCategories.NEEDS_REVIEW,
             subcategory = "Pending Analysis",
             sourceFileName = "zoom_trader_4059230923586605408.jpg",

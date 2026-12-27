@@ -14,6 +14,12 @@ Usage:
 
 Idempotent: re-running overwrites the manifest and regenerates the seed batch;
 drawable copies are skipped when the destination already exists.
+
+The manifest is always rebuilt from scripts/source_manifest.base.json (the
+committed pre-integration baseline). If the baseline needs to change — e.g. a
+legacy record is corrected — update the base file deliberately with git, then
+re-run; never hand-edit source_manifest.json and re-run, or the generated
+output will silently drop those edits.
 """
 
 import json
@@ -52,6 +58,15 @@ def caption_channel(caption: str | None) -> str:
     parts = stem.rsplit("_", 1)
     channel = parts[0] if len(parts) == 2 and parts[1].isdigit() else stem
     return channel.strip("_") or "Unattributed"
+
+
+def caption_file_id(caption: str | None) -> str:
+    """Numeric source-file id from a caption filename, or the full stem when absent."""
+    if not caption:
+        return "unknown"
+    stem = Path(caption).stem
+    parts = stem.rsplit("_", 1)
+    return parts[1] if len(parts) == 2 and parts[1].isdigit() else stem
 
 
 def main() -> int:
@@ -117,6 +132,11 @@ def main() -> int:
         drawable_name_by_hash[rec["sha256Short"]] = name
 
     # 2. Rebuild the manifest: existing records + new records (unique + duplicates).
+    # Normalize legacy status values ("PROCESSED") to the canonical "VERIFIED".
+    CANONICAL_STATUS = {"PROCESSED": "VERIFIED", "VERIFIED": "VERIFIED", "NEEDS_REVIEW": "NEEDS_REVIEW"}
+    for r in existing_records:
+        r["status"] = CANONICAL_STATUS.get(r.get("status", ""), r.get("status", ""))
+
     new_manifest_records = []
     for rec in unique_records:
         new_manifest_records.append(
@@ -128,7 +148,7 @@ def main() -> int:
                 "dimensions": rec["dimensions"],
                 "sha256Short": rec["sha256Short"],
                 "duplicateOf": None,
-                "status": "PENDING_REVIEW",
+                "status": "NEEDS_REVIEW",
             }
         )
     for rec, canonical_hash in duplicate_copies:
@@ -141,7 +161,7 @@ def main() -> int:
                 "dimensions": rec["dimensions"],
                 "sha256Short": rec["sha256Short"],
                 "duplicateOf": image_id_by_hash[canonical_hash],
-                "status": "PENDING_REVIEW",
+                "status": "NEEDS_REVIEW",
             }
         )
 
@@ -177,7 +197,7 @@ def main() -> int:
             [
                 "        TextbookLessonEntity(",
                 f'            imageId = "{IMAGE_ID_PREFIX}{sort_order:03d}",',
-                f'            title = "Chart from {caption_channel(rec["caption"])}",',
+                f'            title = "Chart · {caption_channel(rec["caption"])} · {caption_file_id(rec["caption"])}",',
                 "            category = TextbookCategories.NEEDS_REVIEW,",
                 '            subcategory = "Pending Analysis",',
                 f'            sourceFileName = "{rec["caption"] or "unattributed.jpg"}",',

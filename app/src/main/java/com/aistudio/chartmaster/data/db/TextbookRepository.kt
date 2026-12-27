@@ -11,15 +11,38 @@ class TextbookRepository(private val db: TextbookDatabase) {
 
     fun observeLesson(imageId: String): Flow<LessonWithProgress?> = dao.observeLessonById(imageId)
 
-    fun search(query: String): Flow<List<LessonWithProgress>> =
-        dao.searchLessons(escapeLikePattern(query.trim()))
+    fun search(query: String, reviewStatus: String? = null): Flow<List<LessonWithProgress>> =
+        dao.searchLessons(escapeLikePattern(query.trim()), reviewStatus)
 
     fun byCategory(category: String): Flow<List<LessonWithProgress>> = dao.observeByCategory(category)
 
     suspend fun ensureSeeded() {
         val seed = TextbookSeedData.lessons
-        // Idempotent upsert keeps drawable IDs and corrected metadata fresh across builds
-        dao.insertLessons(seed)
+        // Only write what changed: new lessons are inserted, and existing lessons
+        // are re-written only when their content hash differs (e.g. corrected
+        // metadata or updated analysis). Avoids rewriting the full table on every
+        // launch while keeping seed data fresh across builds.
+        val existing = dao.lessonSignatures().associateBy { it.imageId }
+        val newLessons = seed.filter { it.imageId !in existing }
+        val changedLessons = seed.filter { lesson ->
+            lesson.imageId in existing && existing[lesson.imageId]?.sha256Short != lesson.sha256Short
+        }
+        if (newLessons.isNotEmpty()) {
+            dao.insertLessonsIfAbsent(newLessons)
+        }
+        if (changedLessons.isNotEmpty()) {
+            changedLessons.forEach { dao.updateLesson(it) }
+        }
+    }
+
+    suspend fun markReviewed(imageId: String) {
+        db.withTransaction {
+            dao.markReviewed(
+                imageId = imageId,
+                status = ReviewStatus.VERIFIED,
+                note = "Reviewed and verified."
+            )
+        }
     }
 
     suspend fun markViewed(imageId: String) {

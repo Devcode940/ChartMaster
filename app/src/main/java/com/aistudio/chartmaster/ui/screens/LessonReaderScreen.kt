@@ -90,6 +90,7 @@ fun LessonReaderScreen(
     onMarkViewed: (String) -> Unit,
     onToggleBookmark: (String) -> Unit,
     onToggleCompleted: (String) -> Unit,
+    onMarkReviewed: (String) -> Unit,
     onOpenLesson: (String) -> Unit,
     onOpenChartLab: () -> Unit,
     modifier: Modifier = Modifier
@@ -271,27 +272,40 @@ fun LessonReaderScreen(
                             shape = RoundedCornerShape(14.dp),
                             border = BorderStroke(1.dp, MaterialTheme.colorScheme.tertiary.copy(alpha = 0.5f))
                         ) {
-                            Row(
+                            Column(
                                 modifier = Modifier.padding(14.dp),
-                                horizontalArrangement = Arrangement.spacedBy(10.dp),
-                                verticalAlignment = Alignment.Top
+                                verticalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
-                                Icon(
-                                    Icons.Filled.WarningAmber,
-                                    contentDescription = "Needs review",
-                                    tint = MaterialTheme.colorScheme.onTertiaryContainer
-                                )
-                                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                                    Text(
-                                        text = "Flagged for Manual Review",
-                                        style = MaterialTheme.typography.titleSmall,
-                                        color = MaterialTheme.colorScheme.onTertiaryContainer
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                                    verticalAlignment = Alignment.Top
+                                ) {
+                                    Icon(
+                                        Icons.Filled.WarningAmber,
+                                        contentDescription = "Needs review",
+                                        tint = MaterialTheme.colorScheme.onTertiaryContainer
                                     )
-                                    Text(
-                                        text = lesson.reviewNote.ifBlank { "Some annotations on this source image are partially obscured." },
-                                        style = MaterialTheme.typography.bodySmall,
-                                        color = MaterialTheme.colorScheme.onTertiaryContainer
-                                    )
+                                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                        Text(
+                                            text = "Flagged for Manual Review",
+                                            style = MaterialTheme.typography.titleSmall,
+                                            color = MaterialTheme.colorScheme.onTertiaryContainer
+                                        )
+                                        Text(
+                                            text = lesson.reviewNote.ifBlank { "Some annotations on this source image are partially obscured." },
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = MaterialTheme.colorScheme.onTertiaryContainer
+                                        )
+                                    }
+                                }
+                                Button(
+                                    onClick = { onMarkReviewed(imageId) },
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .testTag("mark_reviewed_button")
+                                ) {
+                                    Text("Mark as Reviewed")
                                 }
                             }
                         }

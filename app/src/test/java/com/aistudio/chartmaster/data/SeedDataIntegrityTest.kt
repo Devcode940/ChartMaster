@@ -7,6 +7,7 @@ import com.aistudio.chartmaster.data.db.ReviewStatus
 import com.aistudio.chartmaster.data.db.TextbookLessonEntity
 import org.json.JSONObject
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -179,5 +180,73 @@ class SeedDataIntegrityTest {
         assertEquals(TextbookSeedData.lessons.size, verified + needsReview)
         assertNotNull(TextbookSeedData.lessonsCountByCategory(lessons))
         assertNotNull(TextbookSeedData.completedCountByCategory(lessons))
+    }
+
+    @Test
+    fun `batch 3 lessons are pending with no fabricated analysis`() {
+        val batch3 = TextbookSeedData.lessons.filter { it.batchNumber == 3 }
+
+        assertTrue("Batch 3 should contain the imported chart lessons", batch3.isNotEmpty())
+        batch3.forEach { l ->
+            assertEquals(
+                "Batch 3 lesson ${l.imageId} must be NEEDS_REVIEW",
+                ReviewStatus.NEEDS_REVIEW,
+                l.reviewStatus
+            )
+            assertEquals("Batch 3 lesson ${l.imageId} must not have an illustration type", "UNREVIEWED", l.illustrationType)
+            assertTrue("Batch 3 lesson ${l.imageId} must carry a review note", l.reviewNote.isNotBlank())
+            // No analysis content may be fabricated before review.
+            assertTrue("Batch 3 lesson ${l.imageId} must have empty extracted text", l.extractedText.isBlank())
+            assertTrue("Batch 3 lesson ${l.imageId} must have empty concept explanation", l.conceptExplanation.isBlank())
+            assertTrue("Batch 3 lesson ${l.imageId} must have empty how-to-identify", l.howToIdentify.isBlank())
+            assertTrue("Batch 3 lesson ${l.imageId} must have empty how-to-read steps", l.howToReadSteps.isBlank())
+            assertTrue("Batch 3 lesson ${l.imageId} must have empty directional interpretation", l.directionalInterpretation.isBlank())
+        }
+    }
+
+    @Test
+    fun `strategy linked lessons are verified`() {
+        TextbookSeedData.lessons
+            .filter { it.reviewStatus == ReviewStatus.NEEDS_REVIEW }
+            .map { it.imageId }
+            .let { pending ->
+                StrategyLibraryData.all.forEach { s ->
+                    s.linkedLessonIds.forEach { linked ->
+                        assertFalse(
+                            "Strategy ${s.id} links pending lesson '$linked'",
+                            linked in pending
+                        )
+                    }
+                }
+            }
+    }
+
+    @Test
+    fun `manifest statistics match the category constants`() {
+        val manifest = JSONObject(
+            context.assets.open("source_manifest.json").bufferedReader().use { it.readText() }
+        )
+        val records = manifest.getJSONArray("records")
+        val formats = HashMap<String, Int>()
+        for (i in 0 until records.length()) {
+            val rec = records.getJSONObject(i)
+            if (rec.isNull("duplicateOf")) {
+                formats[rec.getString("format")] = (formats[rec.getString("format")] ?: 0) + 1
+            }
+        }
+
+        assertEquals(
+            "DUPLICATE_COUNT must mirror the manifest",
+            manifest.getInt("duplicateCount"),
+            TextbookCategories.DUPLICATE_COUNT
+        )
+        assertEquals(
+            "REMAINING_AWAITING_UPLOAD must mirror the manifest",
+            manifest.getInt("remainingAwaitingUpload"),
+            TextbookCategories.REMAINING_AWAITING_UPLOAD
+        )
+        assertEquals(TextbookCategories.JPG_COUNT, formats.getOrDefault("JPG", 0))
+        assertEquals(TextbookCategories.WEBP_COUNT, formats.getOrDefault("WEBP", 0))
+        assertEquals(TextbookCategories.MP4_COUNT, formats.getOrDefault("MP4", 0))
     }
 }

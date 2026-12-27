@@ -4,6 +4,13 @@ object TextbookCategories {
     const val TARGET_IMAGE_ESTIMATE = 684
     const val AVAILABLE_SOURCE_COUNT = 633
 
+    // Mirrors source_manifest.json (kept in sync by SeedDataIntegrityTest).
+    const val DUPLICATE_COUNT = 51
+    const val REMAINING_AWAITING_UPLOAD = 0
+    const val JPG_COUNT = 571
+    const val WEBP_COUNT = 60
+    const val MP4_COUNT = 2
+
     const val CANDLESTICK = "Candlestick Patterns"
     const val CHART_PATTERNS = "Chart Patterns"
     const val MARKET_STRUCTURE = "Market Structure"

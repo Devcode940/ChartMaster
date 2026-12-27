@@ -204,4 +204,33 @@ class TextbookDaoTest {
         assertEquals(1, all.size)
         assertNull(all.first().progress)
     }
+
+    @Test
+    fun `markReviewed updates status and note and reports rows affected`() = runTest {
+        dao.insertLessons(
+            listOf(lesson("A", "Alpha", "X").copy(reviewStatus = ReviewStatus.NEEDS_REVIEW))
+        )
+
+        assertEquals(1, dao.markReviewed("A", ReviewStatus.VERIFIED, "Reviewed."))
+        val updated = dao.observeLessonById("A").first()!!.lesson
+        assertEquals(ReviewStatus.VERIFIED, updated.reviewStatus)
+        assertEquals("Reviewed.", updated.reviewNote)
+
+        assertEquals(1, dao.markReviewed("A", ReviewStatus.NEEDS_REVIEW, "Re-flagged."))
+        val reflag = dao.observeLessonById("A").first()!!.lesson
+        assertEquals(ReviewStatus.NEEDS_REVIEW, reflag.reviewStatus)
+    }
+
+    @Test
+    fun `lessonSignatures reports id and hash for seeding`() = runTest {
+        dao.insertLessons(
+            listOf(lesson("A", "Alpha", "X").copy(sha256Short = "hash-a"))
+        )
+
+        val signatures = dao.lessonSignatures()
+
+        assertEquals(1, signatures.size)
+        assertEquals("A", signatures.first().imageId)
+        assertEquals("hash-a", signatures.first().sha256Short)
+    }
 }

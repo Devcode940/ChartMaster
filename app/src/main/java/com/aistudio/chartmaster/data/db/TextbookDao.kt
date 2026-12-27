@@ -22,17 +22,18 @@ interface TextbookDao {
     @Query(
         """
         SELECT * FROM lessons
-        WHERE title LIKE '%' || :pattern || '%' ESCAPE '\'
+        WHERE (title LIKE '%' || :pattern || '%' ESCAPE '\'
            OR category LIKE '%' || :pattern || '%' ESCAPE '\'
            OR subcategory LIKE '%' || :pattern || '%' ESCAPE '\'
            OR extractedText LIKE '%' || :pattern || '%' ESCAPE '\'
            OR conceptExplanation LIKE '%' || :pattern || '%' ESCAPE '\'
            OR keyLearningPoints LIKE '%' || :pattern || '%' ESCAPE '\'
-           OR imageId LIKE '%' || :pattern || '%' ESCAPE '\'
+           OR imageId LIKE '%' || :pattern || '%' ESCAPE '\')
+          AND (:reviewStatus IS NULL OR reviewStatus = :reviewStatus)
         ORDER BY sortOrder ASC
         """
     )
-    fun searchLessons(pattern: String): Flow<List<LessonWithProgress>>
+    fun searchLessons(pattern: String, reviewStatus: String?): Flow<List<LessonWithProgress>>
 
     @Transaction
     @Query("SELECT * FROM lessons WHERE category = :category ORDER BY sortOrder ASC")
@@ -41,8 +42,17 @@ interface TextbookDao {
     @Query("SELECT COUNT(*) FROM lessons")
     suspend fun countLessons(): Int
 
+    @Query("SELECT imageId, sha256Short FROM lessons")
+    suspend fun lessonSignatures(): List<LessonSignature>
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertLessons(lessons: List<TextbookLessonEntity>)
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insertLessonsIfAbsent(lessons: List<TextbookLessonEntity>)
+
+    @Query("UPDATE lessons SET title = :title, category = :category, subcategory = :subcategory, sourceFileName = :sourceFileName, sourceFormat = :sourceFormat, sourceDimensions = :sourceDimensions, sha256Short = :sha256Short, drawableResId = :drawableResId, aspectRatio = :aspectRatio, bias = :bias, extractedText = :extractedText, conceptExplanation = :conceptExplanation, howToIdentify = :howToIdentify, howToReadSteps = :howToReadSteps, directionalInterpretation = :directionalInterpretation, confirmationConditions = :confirmationConditions, invalidationConditions = :invalidationConditions, commonMistakes = :commonMistakes, keyLearningPoints = :keyLearningPoints, illustrationType = :illustrationType, reviewStatus = :reviewStatus, reviewNote = :reviewNote, batchNumber = :batchNumber, relatedImageIds = :relatedImageIds, sortOrder = :sortOrder WHERE imageId = :imageId")
+    suspend fun updateLesson(lesson: TextbookLessonEntity): Int
 
     // Atomic progress updates. The read-modify-write pattern in the repository could
     // lose concurrent updates (e.g. markViewed racing a bookmark toggle). The UPDATE
@@ -83,4 +93,10 @@ interface TextbookDao {
 
     @Query("DELETE FROM lesson_progress")
     suspend fun clearAllProgress()
+
+    // Marks a NEEDS_REVIEW lesson as VERIFIED. The affected-row count lets the
+    // repository detect a no-op (e.g. the lesson is already verified) without a
+    // separate read.
+    @Query("UPDATE lessons SET reviewStatus = :status, reviewNote = :note WHERE imageId = :imageId")
+    suspend fun markReviewed(imageId: String, status: String, note: String): Int
 }

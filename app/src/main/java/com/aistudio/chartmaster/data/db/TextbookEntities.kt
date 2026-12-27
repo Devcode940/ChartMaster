@@ -84,3 +84,12 @@ data class LessonWithProgress(
     val lastViewedAt: Long get() = progress?.lastViewedAt ?: 0L
     val viewCount: Int get() = progress?.viewCount ?: 0
 }
+
+/**
+ * Minimal projection of an indexed lesson (id + content hash) used to decide
+ * whether a seed entry needs to be re-written during seeding.
+ */
+data class LessonSignature(
+    val imageId: String,
+    val sha256Short: String
+)

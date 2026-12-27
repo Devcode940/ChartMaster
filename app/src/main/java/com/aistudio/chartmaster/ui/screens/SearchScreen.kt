@@ -19,6 +19,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.AssistChip
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -31,6 +32,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import com.aistudio.chartmaster.data.TextbookCategories
 import com.aistudio.chartmaster.data.db.LessonWithProgress
+import com.aistudio.chartmaster.data.db.ReviewStatus
 import com.aistudio.chartmaster.ui.components.LessonTextbookCard
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -38,7 +40,9 @@ import com.aistudio.chartmaster.ui.components.LessonTextbookCard
 fun SearchScreen(
     query: String,
     results: List<LessonWithProgress>,
+    searchStatus: String?,
     onQueryChange: (String) -> Unit,
+    onSearchStatusChange: (String?) -> Unit,
     onOpenLesson: (String) -> Unit,
     onToggleBookmark: (String) -> Unit,
     modifier: Modifier = Modifier
@@ -89,6 +93,40 @@ fun SearchScreen(
                     singleLine = true,
                     shape = RoundedCornerShape(14.dp)
                 )
+
+                // Review status filter — pending charts are excluded by default so
+                // searches surface verified analysis first.
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    FilterChip(
+                        selected = searchStatus == null,
+                        onClick = { onSearchStatusChange(null) },
+                        label = { Text("All") },
+                        modifier = Modifier.testTag("search_filter_all")
+                    )
+                    FilterChip(
+                        selected = searchStatus == ReviewStatus.VERIFIED,
+                        onClick = {
+                            onSearchStatusChange(
+                                if (searchStatus == ReviewStatus.VERIFIED) null else ReviewStatus.VERIFIED
+                            )
+                        },
+                        label = { Text("Verified only") },
+                        modifier = Modifier.testTag("search_filter_verified")
+                    )
+                    FilterChip(
+                        selected = searchStatus == ReviewStatus.NEEDS_REVIEW,
+                        onClick = {
+                            onSearchStatusChange(
+                                if (searchStatus == ReviewStatus.NEEDS_REVIEW) null else ReviewStatus.NEEDS_REVIEW
+                            )
+                        },
+                        label = { Text("Needs review") },
+                        modifier = Modifier.testTag("search_filter_review")
+                    )
+                }
             }
 
             if (query.isBlank()) {
