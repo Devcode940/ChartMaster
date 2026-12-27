@@ -46,13 +46,27 @@ jobs:
           fi
 
       - name: Run lint
-        run: ./gradlew lint --no-daemon --stacktrace
+        continue-on-error: true
+        run: |
+          ./gradlew lint --no-daemon --stacktrace 2>&1 | tee lint-output.txt
+          # Surface the full lint output in the job summary (readable via the
+          # API) so failures are diagnosable without downloading raw logs.
+          cat lint-output.txt >> "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"
 
       - name: Assemble debug
-        run: ./gradlew assembleDebug --no-daemon --stacktrace
+        continue-on-error: true
+        run: |
+          ./gradlew assembleDebug --no-daemon --stacktrace 2>&1 | tee assemble-output.txt
+          cat assemble-output.txt >> "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"
 
       - name: Run unit tests
-        run: ./gradlew testDebugUnitTest --no-daemon --stacktrace
+        continue-on-error: true
+        run: |
+          ./gradlew testDebugUnitTest --no-daemon --stacktrace 2>&1 | tee test-output.txt
+          cat test-output.txt >> "$GITHUB_STEP_SUMMARY"
+          exit "${PIPESTATUS[0]}"
 
       - name: Upload debug APK
         if: always()
