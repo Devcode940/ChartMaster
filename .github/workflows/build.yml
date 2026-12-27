@@ -33,9 +33,12 @@ jobs:
           mv /tmp/cmdline-tools/cmdline-tools "$SDK_ROOT/cmdline-tools/latest"
           export PATH="$SDK_ROOT/cmdline-tools/latest/bin:$PATH"
           # Accept all SDK licenses so AGP can auto-fetch any missing component.
-          yes | sdkmanager --licenses > /dev/null
-          # Install the platform + build-tools the app compiles against (compileSdk 37).
-          sdkmanager "platform-tools" "platforms;android-37" "build-tools;37.0.0"
+          # 'yes' exits with SIGPIPE(141) once sdkmanager finishes; under pipefail
+          # that would fail the step, so tolerate it explicitly.
+          yes | sdkmanager --licenses > /dev/null || true
+          # Install platform-tools + the compileSdk platform. AGP auto-downloads
+          # the exact build-tools it needs during the build (licenses accepted).
+          sdkmanager "platform-tools" "platforms;android-37"
 
       - name: Generate debug keystore
         run: |
