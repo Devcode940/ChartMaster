@@ -1,0 +1,6 @@
+{
+  "name": "Beyond the Candles",
+  "description": "An offline-first Forex technical-analysis learning textbook with verified chart lessons, hand-drawn technical illustrations, OCR label breakdowns, search, bookmarks, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

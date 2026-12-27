@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Beyond the Candles</string>
+    <string name="home_eyebrow">FOREX LEARNING LIBRARY</string>
+    <string name="home_subtitle">Offline technical-analysis textbook built from verified chart examples.</string>
+    <string name="edu_disclaimer">Educational textbook only • No live trading signals or financial advice</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_bookmark_add">Add bookmark</string>
+    <string name="cd_bookmark_remove">Remove bookmark</string>
+    <string name="cd_mark_complete">Mark lesson complete</string>
+    <string name="cd_completed">Lesson completed</string>
+</resources>
