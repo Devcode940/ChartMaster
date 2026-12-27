@@ -1,9 +1,9 @@
 {
-  "project": "Beyond the Candles \u2014 Forex Learning Library",
+  "project": "Beyond the Candles — Forex Learning Library",
   "targetCollectionEstimate": 682,
-  "availableInWorkspace": 21,
-  "remainingAwaitingUpload": 661,
-  "duplicateCount": 0,
+  "availableInWorkspace": 633,
+  "remainingAwaitingUpload": 0,
+  "duplicateCount": 51,
   "records": [
     {
       "imageId": "BTC-001",
@@ -13,7 +13,7 @@
       "dimensions": "1080x1080",
       "sha256Short": "fa7d40146623",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-002",
@@ -23,7 +23,7 @@
       "dimensions": "1080x1080",
       "sha256Short": "864d3f4edcc0",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-003",
@@ -33,7 +33,7 @@
       "dimensions": "1080x1080",
       "sha256Short": "506eba4d8b8b",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-004",
@@ -43,7 +43,7 @@
       "dimensions": "1080x1080",
       "sha256Short": "acf67442dae3",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-005",
@@ -53,7 +53,7 @@
       "dimensions": "2000x2000",
       "sha256Short": "de270d0bca58",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-006",
@@ -63,7 +63,7 @@
       "dimensions": "1819x1819",
       "sha256Short": "394126ee6e64",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-007",
@@ -73,7 +73,7 @@
       "dimensions": "2000x2000",
       "sha256Short": "c9c87eff5b74",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-008",
@@ -83,7 +83,7 @@
       "dimensions": "2000x2000",
       "sha256Short": "a7f4c16cfab2",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-009",
@@ -93,7 +93,7 @@
       "dimensions": "3264x3264",
       "sha256Short": "d169e9098417",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-010",
@@ -103,7 +103,7 @@
       "dimensions": "3264x3264",
       "sha256Short": "ca8048a8bc2c",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-011",
@@ -113,7 +113,7 @@
       "dimensions": "3264x3264",
       "sha256Short": "54319f3315c6",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-012",
@@ -123,7 +123,7 @@
       "dimensions": "3264x3264",
       "sha256Short": "1c783a69b829",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-013",
@@ -133,7 +133,7 @@
       "dimensions": "2500x2500",
       "sha256Short": "f7bf16fe8000",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-014",
@@ -143,7 +143,7 @@
       "dimensions": "720x1280x5.033333",
       "sha256Short": "a3053805d12a",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-015",
@@ -153,7 +153,7 @@
       "dimensions": "1440x1780",
       "sha256Short": "614a25b876b0",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-016",
@@ -163,7 +163,7 @@
       "dimensions": "1440x1298",
       "sha256Short": "c57676a0fb0a",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-017",
@@ -173,7 +173,7 @@
       "dimensions": "1440x1795",
       "sha256Short": "274715ada8a2",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-018",
@@ -183,7 +183,7 @@
       "dimensions": "1440x1809",
       "sha256Short": "f470acbe1fdf",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-019",
@@ -193,7 +193,7 @@
       "dimensions": "1440x1918",
       "sha256Short": "43ae93f2e65f",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-020",
@@ -203,7 +203,7 @@
       "dimensions": "720x1280x9.733333",
       "sha256Short": "32fc87852b62",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
     },
     {
       "imageId": "BTC-021",
@@ -213,7 +213,6637 @@
       "dimensions": "1440x1512",
       "sha256Short": "cf370366f6c7",
       "duplicateOf": null,
-      "status": "PROCESSED"
+      "status": "VERIFIED"
+    },
+    {
+      "imageId": "BTC-022",
+      "sourceFile": "beyondthecandles__4058571270163595043.jpg",
+      "format": "JPG",
+      "sizeBytes": 11017,
+      "dimensions": "350x350",
+      "sha256Short": "26e20f12dd6c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-023",
+      "sourceFile": "brainyictrader_4056405137205722721.jpg",
+      "format": "JPG",
+      "sizeBytes": 13061,
+      "dimensions": "500x333",
+      "sha256Short": "d5fbe423092a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-024",
+      "sourceFile": "brainyictrader_4056405137205722721 (1).jpg",
+      "format": "JPG",
+      "sizeBytes": 11729,
+      "dimensions": "500x305",
+      "sha256Short": "862b3c465db9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-025",
+      "sourceFile": "brainyictrader_4061512113783428046.jpg",
+      "format": "JPG",
+      "sizeBytes": 13271,
+      "dimensions": "350x350",
+      "sha256Short": "2ab4b5053188",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-026",
+      "sourceFile": "brightradingclub.pro_4061297472594869888.jpg",
+      "format": "JPG",
+      "sizeBytes": 14937,
+      "dimensions": "280x350",
+      "sha256Short": "ac17f1ba442a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-027",
+      "sourceFile": "brightradingclub.pro_4059200541265585098.jpg",
+      "format": "JPG",
+      "sizeBytes": 11985,
+      "dimensions": "280x350",
+      "sha256Short": "f3bf31310893",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-028",
+      "sourceFile": "brightradingclub.pro_4052733417118683480.jpg",
+      "format": "JPG",
+      "sizeBytes": 10988,
+      "dimensions": "350x350",
+      "sha256Short": "3953b4d8ced6",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-029",
+      "sourceFile": "bullspherestock.education_4045566805906256922.jpg",
+      "format": "JPG",
+      "sizeBytes": 10954,
+      "dimensions": "350x350",
+      "sha256Short": "ee3b18fdd651",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-030",
+      "sourceFile": "candlehax_4044344351612891285.jpg",
+      "format": "JPG",
+      "sizeBytes": 12871,
+      "dimensions": "263x350",
+      "sha256Short": "4f363a9ac0e9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-031",
+      "sourceFile": "crezystockss_4053114869916287301.webp",
+      "format": "WEBP",
+      "sizeBytes": 15521,
+      "dimensions": "285x350",
+      "sha256Short": "7eb92288be3b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-032",
+      "sourceFile": "dominickmendano_4060974458348401812.jpg",
+      "format": "JPG",
+      "sizeBytes": 11107,
+      "dimensions": "500x290",
+      "sha256Short": "1881b1df1823",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-033",
+      "sourceFile": "dominickmendano_4060974460042981273.jpg",
+      "format": "JPG",
+      "sizeBytes": 10141,
+      "dimensions": "280x350",
+      "sha256Short": "70fca1da3bd7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-034",
+      "sourceFile": "flipping_markets_4054817724263825871.jpg",
+      "format": "JPG",
+      "sizeBytes": 7470,
+      "dimensions": "350x350",
+      "sha256Short": "2edc36f0530a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-035",
+      "sourceFile": "flipping_markets_4054817726134561961.jpg",
+      "format": "JPG",
+      "sizeBytes": 8395,
+      "dimensions": "280x350",
+      "sha256Short": "320dc5819ef5",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-036",
+      "sourceFile": "flipping_markets_4054817726377994322.jpg",
+      "format": "JPG",
+      "sizeBytes": 7609,
+      "dimensions": "280x350",
+      "sha256Short": "a3306c7dcffa",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-037",
+      "sourceFile": "flipping_markets_4054817727308951125.jpg",
+      "format": "JPG",
+      "sizeBytes": 8418,
+      "dimensions": "280x350",
+      "sha256Short": "166a3ef56495",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-038",
+      "sourceFile": "flipping_markets_4054817730051979803.jpg",
+      "format": "JPG",
+      "sizeBytes": 8745,
+      "dimensions": "280x350",
+      "sha256Short": "97981e553ab2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-039",
+      "sourceFile": "flipping_markets_4054817729607428577.jpg",
+      "format": "JPG",
+      "sizeBytes": 9843,
+      "dimensions": "280x350",
+      "sha256Short": "69b2c38d780b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-040",
+      "sourceFile": "flipping_markets_4054817731075442925.jpg",
+      "format": "JPG",
+      "sizeBytes": 8600,
+      "dimensions": "280x350",
+      "sha256Short": "9613ea56f290",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-041",
+      "sourceFile": "flipping_markets_4054817732300277059.jpg",
+      "format": "JPG",
+      "sizeBytes": 10040,
+      "dimensions": "280x350",
+      "sha256Short": "2a759e635521",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-042",
+      "sourceFile": "forex.rr_4050057326257891798.jpg",
+      "format": "JPG",
+      "sizeBytes": 10238,
+      "dimensions": "350x350",
+      "sha256Short": "34894401c240",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-043",
+      "sourceFile": "forex.rr_4050056736781985705.jpg",
+      "format": "JPG",
+      "sizeBytes": 8264,
+      "dimensions": "280x350",
+      "sha256Short": "a1a4b0684db2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-044",
+      "sourceFile": "forex.rr_4050056328474879173.jpg",
+      "format": "JPG",
+      "sizeBytes": 10803,
+      "dimensions": "350x350",
+      "sha256Short": "a37d171b3bcf",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-045",
+      "sourceFile": "forex.rr_4047902964462996406.jpg",
+      "format": "JPG",
+      "sizeBytes": 10577,
+      "dimensions": "350x350",
+      "sha256Short": "76d1d995cd97",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-046",
+      "sourceFile": "forex.rr_4047902964488205700.jpg",
+      "format": "JPG",
+      "sizeBytes": 13073,
+      "dimensions": "350x350",
+      "sha256Short": "0e01f4e4de5c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-047",
+      "sourceFile": "forex.rr_4047902964404272842.jpg",
+      "format": "JPG",
+      "sizeBytes": 15096,
+      "dimensions": "350x350",
+      "sha256Short": "ede4e6851d00",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-048",
+      "sourceFile": "forex.rr_4047902964488173100.jpg",
+      "format": "JPG",
+      "sizeBytes": 14178,
+      "dimensions": "350x350",
+      "sha256Short": "e1d62cd2d4f2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-049",
+      "sourceFile": "forex.rr_4047902964504930701.jpg",
+      "format": "JPG",
+      "sizeBytes": 12629,
+      "dimensions": "350x350",
+      "sha256Short": "77c915642ab9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-050",
+      "sourceFile": "forex.rr_4047902964446201684.jpg",
+      "format": "JPG",
+      "sizeBytes": 10299,
+      "dimensions": "350x350",
+      "sha256Short": "d4f32776f64c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-051",
+      "sourceFile": "forex.rr_4050595449353558820.jpg",
+      "format": "JPG",
+      "sizeBytes": 10612,
+      "dimensions": "350x350",
+      "sha256Short": "66b14d959c02",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-052",
+      "sourceFile": "forex.rr_4050595449655570586.jpg",
+      "format": "JPG",
+      "sizeBytes": 15433,
+      "dimensions": "350x350",
+      "sha256Short": "c82a3687d248",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-053",
+      "sourceFile": "forex.rr_4050595449663950562.jpg",
+      "format": "JPG",
+      "sizeBytes": 11114,
+      "dimensions": "350x350",
+      "sha256Short": "e89d9b142d41",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-054",
+      "sourceFile": "forex.rr_4050595449663966445.jpg",
+      "format": "JPG",
+      "sizeBytes": 9979,
+      "dimensions": "350x350",
+      "sha256Short": "06b3ec02a01f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-055",
+      "sourceFile": "forex.rr_4050595449353557946.jpg",
+      "format": "JPG",
+      "sizeBytes": 11713,
+      "dimensions": "350x350",
+      "sha256Short": "a430f001b9be",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-056",
+      "sourceFile": "forex.rr_4050595449655562429.jpg",
+      "format": "JPG",
+      "sizeBytes": 10741,
+      "dimensions": "350x350",
+      "sha256Short": "d6dc129683dd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-057",
+      "sourceFile": "forex.rr_4050595449336810552.jpg",
+      "format": "JPG",
+      "sizeBytes": 11410,
+      "dimensions": "350x350",
+      "sha256Short": "0346a7b0b7cf",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-058",
+      "sourceFile": "forex.rr_4054453851461327288.jpg",
+      "format": "JPG",
+      "sizeBytes": 10467,
+      "dimensions": "350x350",
+      "sha256Short": "bbe726deb494",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-059",
+      "sourceFile": "forex.rr_4054453851478135182.jpg",
+      "format": "JPG",
+      "sizeBytes": 10205,
+      "dimensions": "350x350",
+      "sha256Short": "9be99af231e0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-060",
+      "sourceFile": "forex.rr_4054453851461354742.jpg",
+      "format": "JPG",
+      "sizeBytes": 14603,
+      "dimensions": "350x350",
+      "sha256Short": "d8ab2697b181",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-061",
+      "sourceFile": "forex.rr_4054453851553652062.jpg",
+      "format": "JPG",
+      "sizeBytes": 11641,
+      "dimensions": "350x350",
+      "sha256Short": "3e7a1d5895a9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-062",
+      "sourceFile": "forex.rr_4054453851436167608.jpg",
+      "format": "JPG",
+      "sizeBytes": 10995,
+      "dimensions": "350x350",
+      "sha256Short": "dcbe0377fc15",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-063",
+      "sourceFile": "forex.rr_4054453851469723143.jpg",
+      "format": "JPG",
+      "sizeBytes": 10776,
+      "dimensions": "350x350",
+      "sha256Short": "d6a05899e9ff",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-064",
+      "sourceFile": "forex.rr_4054453851486521599.jpg",
+      "format": "JPG",
+      "sizeBytes": 9993,
+      "dimensions": "350x350",
+      "sha256Short": "f17a52ba1ef3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-065",
+      "sourceFile": "forex.rr_4054453851444547267.jpg",
+      "format": "JPG",
+      "sizeBytes": 11870,
+      "dimensions": "350x350",
+      "sha256Short": "8f40ab984c43",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-066",
+      "sourceFile": "forex.rr_4054453851511685623.jpg",
+      "format": "JPG",
+      "sizeBytes": 13802,
+      "dimensions": "350x350",
+      "sha256Short": "322cc805b8a3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-067",
+      "sourceFile": "forex.rr_4060970144956008752.jpg",
+      "format": "JPG",
+      "sizeBytes": 9353,
+      "dimensions": "350x350",
+      "sha256Short": "feef43d3c9f9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-068",
+      "sourceFile": "forex.rr_4054452249606325729.jpg",
+      "format": "JPG",
+      "sizeBytes": 10231,
+      "dimensions": "350x350",
+      "sha256Short": "1083b1fbfc67",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-069",
+      "sourceFile": "forex.rr_4054452249690231853.jpg",
+      "format": "JPG",
+      "sizeBytes": 11365,
+      "dimensions": "350x350",
+      "sha256Short": "6e309029f9ca",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-070",
+      "sourceFile": "forex.rr_4054452249639879886.jpg",
+      "format": "JPG",
+      "sizeBytes": 11898,
+      "dimensions": "350x350",
+      "sha256Short": "a00f2bb4254a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-071",
+      "sourceFile": "forex.rr_4054452249547597062.jpg",
+      "format": "JPG",
+      "sizeBytes": 12437,
+      "dimensions": "350x350",
+      "sha256Short": "003d55beb575",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-072",
+      "sourceFile": "forex.rr_4054452249555978750.jpg",
+      "format": "JPG",
+      "sizeBytes": 10872,
+      "dimensions": "350x350",
+      "sha256Short": "2052563af9b1",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-073",
+      "sourceFile": "forex.rr_4054452249547613511.jpg",
+      "format": "JPG",
+      "sizeBytes": 9116,
+      "dimensions": "350x350",
+      "sha256Short": "c1354a3944c0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-074",
+      "sourceFile": "forex.rr_4054452249530814308.jpg",
+      "format": "JPG",
+      "sizeBytes": 10829,
+      "dimensions": "350x350",
+      "sha256Short": "c323f72462c6",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-075",
+      "sourceFile": "forex.rr_4060970144964381490.jpg",
+      "format": "JPG",
+      "sizeBytes": 10477,
+      "dimensions": "350x350",
+      "sha256Short": "a83c6ec49c99",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-076",
+      "sourceFile": "forex.rr_4053718845554255837.jpg",
+      "format": "JPG",
+      "sizeBytes": 10958,
+      "dimensions": "350x350",
+      "sha256Short": "fd52f78313a0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-077",
+      "sourceFile": "forex.rr_4053718828584132513.jpg",
+      "format": "JPG",
+      "sizeBytes": 10105,
+      "dimensions": "350x350",
+      "sha256Short": "91dd62477f75",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-078",
+      "sourceFile": "forex.rr_4052983538512942906.jpg",
+      "format": "JPG",
+      "sizeBytes": 12763,
+      "dimensions": "350x350",
+      "sha256Short": "9fe500cdd65e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-079",
+      "sourceFile": "forex.rr_4052980915261006905.jpg",
+      "format": "JPG",
+      "sizeBytes": 13388,
+      "dimensions": "350x350",
+      "sha256Short": "05cbe1f95f58",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-080",
+      "sourceFile": "forex.rr_4052980915294547942.jpg",
+      "format": "JPG",
+      "sizeBytes": 11409,
+      "dimensions": "350x350",
+      "sha256Short": "8990067cbc67",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-081",
+      "sourceFile": "forex.rr_4052980915177127391.jpg",
+      "format": "JPG",
+      "sizeBytes": 9577,
+      "dimensions": "350x350",
+      "sha256Short": "6dd94e204e8f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-082",
+      "sourceFile": "forex.rr_4052980915277755275.jpg",
+      "format": "JPG",
+      "sizeBytes": 10767,
+      "dimensions": "350x350",
+      "sha256Short": "bd79950aa92b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-083",
+      "sourceFile": "forex.rr_4052980915252614986.jpg",
+      "format": "JPG",
+      "sizeBytes": 9786,
+      "dimensions": "350x350",
+      "sha256Short": "25ab89486d2f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-084",
+      "sourceFile": "forex.rr_4052980915235844691.jpg",
+      "format": "JPG",
+      "sizeBytes": 9010,
+      "dimensions": "350x350",
+      "sha256Short": "da1696b2f28f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-085",
+      "sourceFile": "forex.rr_4052980915269384616.jpg",
+      "format": "JPG",
+      "sizeBytes": 8719,
+      "dimensions": "350x350",
+      "sha256Short": "b6997a4484bc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-086",
+      "sourceFile": "forex.rr_4060970144947574534.jpg",
+      "format": "JPG",
+      "sizeBytes": 9994,
+      "dimensions": "350x350",
+      "sha256Short": "64e76460b8e6",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-087",
+      "sourceFile": "forex.rr_4052980496249999865.jpg",
+      "format": "JPG",
+      "sizeBytes": 11703,
+      "dimensions": "350x350",
+      "sha256Short": "bb0c47ffc1a1",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-088",
+      "sourceFile": "forex.rr_4052980496233214941.jpg",
+      "format": "JPG",
+      "sizeBytes": 11482,
+      "dimensions": "350x350",
+      "sha256Short": "53a3eb002494",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-089",
+      "sourceFile": "forex.rr_4052980496325537995.jpg",
+      "format": "JPG",
+      "sizeBytes": 9668,
+      "dimensions": "350x350",
+      "sha256Short": "cde7d19648f2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-090",
+      "sourceFile": "forex.rr_4052980496241602421.jpg",
+      "format": "JPG",
+      "sizeBytes": 9834,
+      "dimensions": "350x350",
+      "sha256Short": "a3bee81ebfea",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-091",
+      "sourceFile": "forex.rr_4052980496241598500.jpg",
+      "format": "JPG",
+      "sizeBytes": 10378,
+      "dimensions": "350x350",
+      "sha256Short": "f8519e29b266",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-092",
+      "sourceFile": "forex.rr_4052980496241608166.jpg",
+      "format": "JPG",
+      "sizeBytes": 8664,
+      "dimensions": "350x350",
+      "sha256Short": "eac665478947",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-093",
+      "sourceFile": "forex.rr_4052980496308747697.jpg",
+      "format": "JPG",
+      "sizeBytes": 14749,
+      "dimensions": "350x350",
+      "sha256Short": "f14df6395200",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-094",
+      "sourceFile": "forex.rr_4052980496233201717.jpg",
+      "format": "JPG",
+      "sizeBytes": 10126,
+      "dimensions": "350x350",
+      "sha256Short": "89f7283f690e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-095",
+      "sourceFile": "forex.rr_4052262085693909104.jpg",
+      "format": "JPG",
+      "sizeBytes": 11251,
+      "dimensions": "350x350",
+      "sha256Short": "5d01ff214466",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-096",
+      "sourceFile": "forex.rr_4052262085811317459.jpg",
+      "format": "JPG",
+      "sizeBytes": 8795,
+      "dimensions": "350x350",
+      "sha256Short": "214e0e583561",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-097",
+      "sourceFile": "forex.rr_4052262085576448492.jpg",
+      "format": "JPG",
+      "sizeBytes": 12472,
+      "dimensions": "350x350",
+      "sha256Short": "b4f233176d89",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-098",
+      "sourceFile": "forex.rr_4052262085593252043.jpg",
+      "format": "JPG",
+      "sizeBytes": 12856,
+      "dimensions": "350x350",
+      "sha256Short": "5970f0895e58",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-099",
+      "sourceFile": "forex.rr_4052262085601626081.jpg",
+      "format": "JPG",
+      "sizeBytes": 10916,
+      "dimensions": "350x350",
+      "sha256Short": "43c3cc62510e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-100",
+      "sourceFile": "forex.rr_4052262085610025392.jpg",
+      "format": "JPG",
+      "sizeBytes": 12703,
+      "dimensions": "350x350",
+      "sha256Short": "06326efd1d10",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-101",
+      "sourceFile": "forex.rr_4052262085593233917.jpg",
+      "format": "JPG",
+      "sizeBytes": 10400,
+      "dimensions": "350x350",
+      "sha256Short": "82d9fffba766",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-102",
+      "sourceFile": "forex.rr_4052262085593251648.jpg",
+      "format": "JPG",
+      "sizeBytes": 12827,
+      "dimensions": "350x350",
+      "sha256Short": "50203499e235",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-103",
+      "sourceFile": "forex.rr_4052262085593257130.jpg",
+      "format": "JPG",
+      "sizeBytes": 11224,
+      "dimensions": "350x350",
+      "sha256Short": "ba7a148b9d0d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-104",
+      "sourceFile": "forex.rr_4052260813569856350.jpg",
+      "format": "JPG",
+      "sizeBytes": 13772,
+      "dimensions": "350x350",
+      "sha256Short": "591fe2e4f64c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-105",
+      "sourceFile": "forex.rr_4052260813544710116.jpg",
+      "format": "JPG",
+      "sizeBytes": 12182,
+      "dimensions": "350x350",
+      "sha256Short": "8ccff9c31918",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-106",
+      "sourceFile": "forex.rr_4052260813536360567.jpg",
+      "format": "JPG",
+      "sizeBytes": 9653,
+      "dimensions": "350x350",
+      "sha256Short": "8b456ba7f66f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-107",
+      "sourceFile": "forex.rr_4052260813553107237.jpg",
+      "format": "JPG",
+      "sizeBytes": 13251,
+      "dimensions": "350x350",
+      "sha256Short": "6bdb30a0383e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-108",
+      "sourceFile": "forex.rr_4052260813536326894.jpg",
+      "format": "JPG",
+      "sizeBytes": 11582,
+      "dimensions": "350x350",
+      "sha256Short": "146bdd0ce65b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-109",
+      "sourceFile": "forex.rr_4052260813536349979.jpg",
+      "format": "JPG",
+      "sizeBytes": 11891,
+      "dimensions": "350x350",
+      "sha256Short": "35eed1b2d3ef",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-110",
+      "sourceFile": "forex.rr_4052260813544742480.jpg",
+      "format": "JPG",
+      "sizeBytes": 10102,
+      "dimensions": "350x350",
+      "sha256Short": "7caac5aa9f6a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-111",
+      "sourceFile": "forex.rr_4052260813544717417.jpg",
+      "format": "JPG",
+      "sizeBytes": 10848,
+      "dimensions": "350x350",
+      "sha256Short": "5c73e8e070b1",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-112",
+      "sourceFile": "forex.rr_4052260813553089597.jpg",
+      "format": "JPG",
+      "sizeBytes": 10055,
+      "dimensions": "350x350",
+      "sha256Short": "7b551660417b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-113",
+      "sourceFile": "forex.rr_4052260813569912239.jpg",
+      "format": "JPG",
+      "sizeBytes": 11237,
+      "dimensions": "350x350",
+      "sha256Short": "a55c123af33f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-114",
+      "sourceFile": "forex.rr_4052260260794179175.jpg",
+      "format": "JPG",
+      "sizeBytes": 16209,
+      "dimensions": "350x350",
+      "sha256Short": "ef667165d872",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-115",
+      "sourceFile": "forex.rr_4052260260643177960.jpg",
+      "format": "JPG",
+      "sizeBytes": 11826,
+      "dimensions": "350x350",
+      "sha256Short": "01e8529daf08",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-116",
+      "sourceFile": "forex.rr_4052260260668325048.jpg",
+      "format": "JPG",
+      "sizeBytes": 9814,
+      "dimensions": "350x350",
+      "sha256Short": "945acd97a227",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-117",
+      "sourceFile": "forex.rr_4052260260701911447.jpg",
+      "format": "JPG",
+      "sizeBytes": 10044,
+      "dimensions": "350x350",
+      "sha256Short": "d4bd2097d370",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-118",
+      "sourceFile": "forex.rr_4051440507741644566.jpg",
+      "format": "JPG",
+      "sizeBytes": 10338,
+      "dimensions": "350x350",
+      "sha256Short": "b79fed059b60",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-119",
+      "sourceFile": "forex.rr_4052260260643174557.jpg",
+      "format": "JPG",
+      "sizeBytes": 10039,
+      "dimensions": "350x350",
+      "sha256Short": "d97aa862c727",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-120",
+      "sourceFile": "forex.rr_4052260260676740634.jpg",
+      "format": "JPG",
+      "sizeBytes": 10992,
+      "dimensions": "350x350",
+      "sha256Short": "b874371c3667",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-121",
+      "sourceFile": "forex.rr_4052260260701919539.jpg",
+      "format": "JPG",
+      "sizeBytes": 10679,
+      "dimensions": "350x350",
+      "sha256Short": "6fa320c261aa",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-122",
+      "sourceFile": "forex.rr_4052260260634784742.jpg",
+      "format": "JPG",
+      "sizeBytes": 12664,
+      "dimensions": "350x350",
+      "sha256Short": "01df8d4ebc23",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-123",
+      "sourceFile": "forex.rr_4051439740687295957.jpg",
+      "format": "JPG",
+      "sizeBytes": 9095,
+      "dimensions": "350x350",
+      "sha256Short": "d970db3121f9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-124",
+      "sourceFile": "forex.rr_4051439740678937412.jpg",
+      "format": "JPG",
+      "sizeBytes": 11939,
+      "dimensions": "350x350",
+      "sha256Short": "e18775d05c6a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-125",
+      "sourceFile": "forex.rr_4051439740695694253.jpg",
+      "format": "JPG",
+      "sizeBytes": 11204,
+      "dimensions": "350x350",
+      "sha256Short": "6959e4b421ec",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-126",
+      "sourceFile": "forex.rr_4051439740678953813.jpg",
+      "format": "JPG",
+      "sizeBytes": 11632,
+      "dimensions": "350x350",
+      "sha256Short": "b1cc71973c94",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-127",
+      "sourceFile": "forex.rr_4051439740678960025.jpg",
+      "format": "JPG",
+      "sizeBytes": 11156,
+      "dimensions": "350x350",
+      "sha256Short": "ba092809bc06",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-128",
+      "sourceFile": "forex.rr_4051439740678915210.jpg",
+      "format": "JPG",
+      "sizeBytes": 9462,
+      "dimensions": "350x350",
+      "sha256Short": "9ef5e1f8875e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-129",
+      "sourceFile": "forex.rr_4051439740645363025.jpg",
+      "format": "JPG",
+      "sizeBytes": 15626,
+      "dimensions": "350x350",
+      "sha256Short": "05971dd06db0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-130",
+      "sourceFile": "forex.rr_4051439740687339617.jpg",
+      "format": "JPG",
+      "sizeBytes": 10602,
+      "dimensions": "350x350",
+      "sha256Short": "5f0facf0fa41",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-131",
+      "sourceFile": "forex.rr_4051788758411337803.jpg",
+      "format": "JPG",
+      "sizeBytes": 10406,
+      "dimensions": "350x350",
+      "sha256Short": "270f54f2fc00",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-132",
+      "sourceFile": "forex.rr_4051788766464387134.jpg",
+      "format": "JPG",
+      "sizeBytes": 8797,
+      "dimensions": "350x350",
+      "sha256Short": "361e55db0202",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-133",
+      "sourceFile": "forex.rr_4051788774743876987.jpg",
+      "format": "JPG",
+      "sizeBytes": 10883,
+      "dimensions": "350x350",
+      "sha256Short": "2ae97df2a609",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-134",
+      "sourceFile": "forex.rr_4051788781639189435.jpg",
+      "format": "JPG",
+      "sizeBytes": 10152,
+      "dimensions": "350x350",
+      "sha256Short": "2d1cef2df6e7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-135",
+      "sourceFile": "forex.rr_4051788788727686864.jpg",
+      "format": "JPG",
+      "sizeBytes": 8931,
+      "dimensions": "350x350",
+      "sha256Short": "7d67556450e9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-136",
+      "sourceFile": "forex.rr_4051788795883163369.jpg",
+      "format": "JPG",
+      "sizeBytes": 9330,
+      "dimensions": "350x350",
+      "sha256Short": "61e3e7e06aed",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-137",
+      "sourceFile": "forex.rr_4051788802552225517.jpg",
+      "format": "JPG",
+      "sizeBytes": 13590,
+      "dimensions": "350x350",
+      "sha256Short": "9a23174f6466",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-138",
+      "sourceFile": "forex.rr_4051788810236049857.jpg",
+      "format": "JPG",
+      "sizeBytes": 10921,
+      "dimensions": "350x350",
+      "sha256Short": "d7eb46f6b5dd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-139",
+      "sourceFile": "forex.rr_4051788817668362633.jpg",
+      "format": "JPG",
+      "sizeBytes": 10753,
+      "dimensions": "350x350",
+      "sha256Short": "95eb94e11e2b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-140",
+      "sourceFile": "forex.rr_4051788822013757154.jpg",
+      "format": "JPG",
+      "sizeBytes": 9693,
+      "dimensions": "350x350",
+      "sha256Short": "43074a7664fd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-141",
+      "sourceFile": "forex.rr_4051238933459211989.jpg",
+      "format": "JPG",
+      "sizeBytes": 10836,
+      "dimensions": "350x350",
+      "sha256Short": "16f0d897a262",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-142",
+      "sourceFile": "forex.rr_4051238933459196404.jpg",
+      "format": "JPG",
+      "sizeBytes": 8854,
+      "dimensions": "350x350",
+      "sha256Short": "5b95bee9df4b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-143",
+      "sourceFile": "forex.rr_4051238933610190612.jpg",
+      "format": "JPG",
+      "sizeBytes": 8110,
+      "dimensions": "350x350",
+      "sha256Short": "26e147ef7199",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-144",
+      "sourceFile": "forex.rr_4051238933459178491.jpg",
+      "format": "JPG",
+      "sizeBytes": 9965,
+      "dimensions": "350x350",
+      "sha256Short": "0f8778c7b304",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-145",
+      "sourceFile": "forex.rr_4051238933626950749.jpg",
+      "format": "JPG",
+      "sizeBytes": 9882,
+      "dimensions": "350x350",
+      "sha256Short": "bb03bb818699",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-146",
+      "sourceFile": "forex.rr_4051238933467626937.jpg",
+      "format": "JPG",
+      "sizeBytes": 11853,
+      "dimensions": "350x350",
+      "sha256Short": "badb8d865b13",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-147",
+      "sourceFile": "forex.rr_4050595058738018410.jpg",
+      "format": "JPG",
+      "sizeBytes": 9748,
+      "dimensions": "350x350",
+      "sha256Short": "bdd3222bad9b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-148",
+      "sourceFile": "forex.rr_4050057325997800601.jpg",
+      "format": "JPG",
+      "sizeBytes": 11094,
+      "dimensions": "350x350",
+      "sha256Short": "514ecfb6915b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-149",
+      "sourceFile": "forex.rr_4050057326165573083.jpg",
+      "format": "JPG",
+      "sizeBytes": 10332,
+      "dimensions": "350x350",
+      "sha256Short": "56a8e686aeb0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-150",
+      "sourceFile": "forex.rr_4050057326022952686.jpg",
+      "format": "JPG",
+      "sizeBytes": 13962,
+      "dimensions": "350x350",
+      "sha256Short": "3be5ad261ac7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-151",
+      "sourceFile": "forex.rr_4049322970157527708.jpg",
+      "format": "JPG",
+      "sizeBytes": 11210,
+      "dimensions": "350x350",
+      "sha256Short": "84f5ca62c97e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-152",
+      "sourceFile": "forex.rr_4049322970283368433.jpg",
+      "format": "JPG",
+      "sizeBytes": 10368,
+      "dimensions": "350x350",
+      "sha256Short": "0fac0d0f8860",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-153",
+      "sourceFile": "forex.rr_4049322970224596574.jpg",
+      "format": "JPG",
+      "sizeBytes": 19067,
+      "dimensions": "350x350",
+      "sha256Short": "814cefd4bf51",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-154",
+      "sourceFile": "forex.rr_4049320269067693968.jpg",
+      "format": "JPG",
+      "sizeBytes": 11478,
+      "dimensions": "350x350",
+      "sha256Short": "6c2b2983332a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-155",
+      "sourceFile": "forex.rr_4049320268983813412.jpg",
+      "format": "JPG",
+      "sizeBytes": 14746,
+      "dimensions": "350x350",
+      "sha256Short": "cf2fdb3e7342",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-156",
+      "sourceFile": "forex.rr_4048568691608075736.jpg",
+      "format": "JPG",
+      "sizeBytes": 10131,
+      "dimensions": "350x350",
+      "sha256Short": "fd8507e4595d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-157",
+      "sourceFile": "forex.rr_4048568691499030258.jpg",
+      "format": "JPG",
+      "sizeBytes": 10936,
+      "dimensions": "350x350",
+      "sha256Short": "30ed569bcdde",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-158",
+      "sourceFile": "forex.rr_4048568691499067327.jpg",
+      "format": "JPG",
+      "sizeBytes": 11942,
+      "dimensions": "350x350",
+      "sha256Short": "bc16f9060691",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-159",
+      "sourceFile": "forex.rr_4048565911036199533.jpg",
+      "format": "JPG",
+      "sizeBytes": 10497,
+      "dimensions": "350x350",
+      "sha256Short": "ca2c72ecf691",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-160",
+      "sourceFile": "forex.rr_4048565911027800589.jpg",
+      "format": "JPG",
+      "sizeBytes": 11441,
+      "dimensions": "350x350",
+      "sha256Short": "1ff6b5158f48",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-161",
+      "sourceFile": "forex.rr_4048565911027795456.jpg",
+      "format": "JPG",
+      "sizeBytes": 9881,
+      "dimensions": "350x350",
+      "sha256Short": "b89ed78a9d82",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-162",
+      "sourceFile": "forex.rr_4048565911019410920.jpg",
+      "format": "JPG",
+      "sizeBytes": 14301,
+      "dimensions": "350x350",
+      "sha256Short": "c24394fc015d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-163",
+      "sourceFile": "forex.rr_4060970145115406030.jpg",
+      "format": "JPG",
+      "sizeBytes": 11074,
+      "dimensions": "350x350",
+      "sha256Short": "c1e8e80158f7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-164",
+      "sourceFile": "forex.rr_4048567320347526996.jpg",
+      "format": "JPG",
+      "sizeBytes": 7025,
+      "dimensions": "279x350",
+      "sha256Short": "7f1b6cd01683",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-165",
+      "sourceFile": "forex.rr_4048567320339145507.jpg",
+      "format": "JPG",
+      "sizeBytes": 11668,
+      "dimensions": "350x350",
+      "sha256Short": "2b7b3643ce8d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-166",
+      "sourceFile": "forex.rr_4047903778812280791.jpg",
+      "format": "JPG",
+      "sizeBytes": 7702,
+      "dimensions": "278x350",
+      "sha256Short": "28751b164464",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-167",
+      "sourceFile": "forex.rr_4047903778787156037.jpg",
+      "format": "JPG",
+      "sizeBytes": 12957,
+      "dimensions": "350x350",
+      "sha256Short": "a5073addffd8",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-168",
+      "sourceFile": "forex.rr_4047102868460762585.jpg",
+      "format": "JPG",
+      "sizeBytes": 12306,
+      "dimensions": "350x350",
+      "sha256Short": "d369edee8928",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-169",
+      "sourceFile": "forex.rr_4047102868435622344.jpg",
+      "format": "JPG",
+      "sizeBytes": 11606,
+      "dimensions": "350x350",
+      "sha256Short": "0c4886f1efa2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-170",
+      "sourceFile": "forex.rr_4047102868460792948.jpg",
+      "format": "JPG",
+      "sizeBytes": 10950,
+      "dimensions": "350x350",
+      "sha256Short": "df422584869a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-171",
+      "sourceFile": "forex.rr_4047101788091939580.jpg",
+      "format": "JPG",
+      "sizeBytes": 9743,
+      "dimensions": "350x350",
+      "sha256Short": "fb9f77138a95",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-172",
+      "sourceFile": "forex.rr_4047101788083542793.jpg",
+      "format": "JPG",
+      "sizeBytes": 12177,
+      "dimensions": "350x350",
+      "sha256Short": "31ffc7f0c7b1",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-173",
+      "sourceFile": "forex.rr_4047101788066784043.jpg",
+      "format": "JPG",
+      "sizeBytes": 10595,
+      "dimensions": "350x350",
+      "sha256Short": "4b624aad1883",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-174",
+      "sourceFile": "forex.rr_4047101788083532789.jpg",
+      "format": "JPG",
+      "sizeBytes": 10732,
+      "dimensions": "350x350",
+      "sha256Short": "3186556ccbde",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-175",
+      "sourceFile": "forex.rr_4047101788058393486.jpg",
+      "format": "JPG",
+      "sizeBytes": 9789,
+      "dimensions": "350x350",
+      "sha256Short": "5c9521039745",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-176",
+      "sourceFile": "forex.rr_4047101788091911336.jpg",
+      "format": "JPG",
+      "sizeBytes": 9361,
+      "dimensions": "350x350",
+      "sha256Short": "385bef45d871",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-177",
+      "sourceFile": "forex.rr_4047101417768439016.jpg",
+      "format": "JPG",
+      "sizeBytes": 10246,
+      "dimensions": "350x350",
+      "sha256Short": "ad6dd25e7a3b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-178",
+      "sourceFile": "forex.rr_4054993402651323459.jpg",
+      "format": "JPG",
+      "sizeBytes": 9485,
+      "dimensions": "350x350",
+      "sha256Short": "d9e59a53b4d5",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-179",
+      "sourceFile": "forex.rr_4054993402642911030.jpg",
+      "format": "JPG",
+      "sizeBytes": 12761,
+      "dimensions": "350x350",
+      "sha256Short": "022a7357925d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-180",
+      "sourceFile": "forex.rr_4054993402651306457.jpg",
+      "format": "JPG",
+      "sizeBytes": 10675,
+      "dimensions": "350x350",
+      "sha256Short": "9e3a146e4111",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-181",
+      "sourceFile": "forex.rr_4054993402642905126.jpg",
+      "format": "JPG",
+      "sizeBytes": 14319,
+      "dimensions": "350x350",
+      "sha256Short": "940da673f0e8",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-182",
+      "sourceFile": "forex.rr_4054993402701667675.jpg",
+      "format": "JPG",
+      "sizeBytes": 13622,
+      "dimensions": "350x350",
+      "sha256Short": "f3db641392fc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-183",
+      "sourceFile": "forex.rr_4054993402634512881.jpg",
+      "format": "JPG",
+      "sizeBytes": 12630,
+      "dimensions": "350x350",
+      "sha256Short": "d2be482bedde",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-184",
+      "sourceFile": "forex.rr_4054993095577947218.jpg",
+      "format": "JPG",
+      "sizeBytes": 7406,
+      "dimensions": "280x350",
+      "sha256Short": "c5af7ee525b7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-185",
+      "sourceFile": "forex.rr_4032570379302176714.jpg",
+      "format": "JPG",
+      "sizeBytes": 12624,
+      "dimensions": "350x350",
+      "sha256Short": "ff91c9bb5bcd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-186",
+      "sourceFile": "forex.rr_4032570379167936023.jpg",
+      "format": "JPG",
+      "sizeBytes": 13698,
+      "dimensions": "350x350",
+      "sha256Short": "29beb9b4dd3a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-187",
+      "sourceFile": "forex.rr_4032570379126017718.jpg",
+      "format": "JPG",
+      "sizeBytes": 11981,
+      "dimensions": "350x350",
+      "sha256Short": "5881d4571a3b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-188",
+      "sourceFile": "forex.rr_4032569772327679568.jpg",
+      "format": "JPG",
+      "sizeBytes": 12274,
+      "dimensions": "350x350",
+      "sha256Short": "36dd94ea08a7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-189",
+      "sourceFile": "forex.rr_4032569772176682837.jpg",
+      "format": "JPG",
+      "sizeBytes": 12465,
+      "dimensions": "350x350",
+      "sha256Short": "34a46055706a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-190",
+      "sourceFile": "forex.rr_4032569772143098864.jpg",
+      "format": "JPG",
+      "sizeBytes": 12747,
+      "dimensions": "350x350",
+      "sha256Short": "eebfa7e6747d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-191",
+      "sourceFile": "forex.rr_4032569772159916828.jpg",
+      "format": "JPG",
+      "sizeBytes": 11638,
+      "dimensions": "350x350",
+      "sha256Short": "93b1837410f8",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-192",
+      "sourceFile": "forex.rr_4032569295695343696.jpg",
+      "format": "JPG",
+      "sizeBytes": 14819,
+      "dimensions": "350x350",
+      "sha256Short": "910570dc8962",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-193",
+      "sourceFile": "forex.rr_4032569295871483168.jpg",
+      "format": "JPG",
+      "sizeBytes": 16246,
+      "dimensions": "350x350",
+      "sha256Short": "4232c8ffcef8",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-194",
+      "sourceFile": "forex.rr_4031857088749983760.jpg",
+      "format": "JPG",
+      "sizeBytes": 15870,
+      "dimensions": "350x350",
+      "sha256Short": "df853383c42f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-195",
+      "sourceFile": "forex.rr_4031857088741588981.jpg",
+      "format": "JPG",
+      "sizeBytes": 12974,
+      "dimensions": "350x350",
+      "sha256Short": "7da1455613d7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-196",
+      "sourceFile": "forex.rr_4031857088884203286.jpg",
+      "format": "JPG",
+      "sizeBytes": 12914,
+      "dimensions": "350x350",
+      "sha256Short": "c37efc1e38da",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-197",
+      "sourceFile": "forex.rr_4031857088766740186.jpg",
+      "format": "JPG",
+      "sizeBytes": 14022,
+      "dimensions": "350x350",
+      "sha256Short": "53e197baf07e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-198",
+      "sourceFile": "forex.rr_4031857088808697801.jpg",
+      "format": "JPG",
+      "sizeBytes": 11416,
+      "dimensions": "350x350",
+      "sha256Short": "f5fec81efa7f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-199",
+      "sourceFile": "forex.rr_4031857088817114595.jpg",
+      "format": "JPG",
+      "sizeBytes": 13205,
+      "dimensions": "350x350",
+      "sha256Short": "2ba273ac59bd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-200",
+      "sourceFile": "forex.rr_4058686776822548910.jpg",
+      "format": "JPG",
+      "sizeBytes": 15666,
+      "dimensions": "350x350",
+      "sha256Short": "594c20e0558b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-201",
+      "sourceFile": "forex.rr_4058686776822570443.jpg",
+      "format": "JPG",
+      "sizeBytes": 10969,
+      "dimensions": "350x350",
+      "sha256Short": "a8c930fa2e00",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-202",
+      "sourceFile": "forex.rr_4058686776822577575.jpg",
+      "format": "JPG",
+      "sizeBytes": 9406,
+      "dimensions": "350x350",
+      "sha256Short": "97e3c9d08741",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-203",
+      "sourceFile": "forex.rr_4058686776822550420.jpg",
+      "format": "JPG",
+      "sizeBytes": 11623,
+      "dimensions": "350x350",
+      "sha256Short": "c22b38118309",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-204",
+      "sourceFile": "forex.rr_4058686776948383456.jpg",
+      "format": "JPG",
+      "sizeBytes": 13022,
+      "dimensions": "350x350",
+      "sha256Short": "c3aef17168ad",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-205",
+      "sourceFile": "forex.rr_4060970144964364949.jpg",
+      "format": "JPG",
+      "sizeBytes": 10618,
+      "dimensions": "350x350",
+      "sha256Short": "78dff2a8642b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-206",
+      "sourceFile": "forex.rr_4060970144964361411.jpg",
+      "format": "JPG",
+      "sizeBytes": 12700,
+      "dimensions": "350x350",
+      "sha256Short": "1b668d794f71",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-207",
+      "sourceFile": "forex.rr_4060970144955996732.jpg",
+      "format": "JPG",
+      "sizeBytes": 11290,
+      "dimensions": "350x350",
+      "sha256Short": "fec39ed610f1",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-208",
+      "sourceFile": "forex.rr_4060970144956012918.jpg",
+      "format": "JPG",
+      "sizeBytes": 9996,
+      "dimensions": "350x350",
+      "sha256Short": "6cd0f3b23a4b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-209",
+      "sourceFile": "forex.rr_4058081456194396615.jpg",
+      "format": "JPG",
+      "sizeBytes": 13262,
+      "dimensions": "350x350",
+      "sha256Short": "86be07cd062e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-210",
+      "sourceFile": "forex.rr_4060969812230234227.jpg",
+      "format": "JPG",
+      "sizeBytes": 10282,
+      "dimensions": "350x350",
+      "sha256Short": "a3112e17e857",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-211",
+      "sourceFile": "forex.rr_4060972170049851345.jpg",
+      "format": "JPG",
+      "sizeBytes": 15704,
+      "dimensions": "350x350",
+      "sha256Short": "6b10543fc105",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-212",
+      "sourceFile": "forex.rr_4060972170075009710.jpg",
+      "format": "JPG",
+      "sizeBytes": 17935,
+      "dimensions": "350x350",
+      "sha256Short": "6c39e1b94ab3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-213",
+      "sourceFile": "forex.rr_4060972170075019946.jpg",
+      "format": "JPG",
+      "sizeBytes": 9682,
+      "dimensions": "350x350",
+      "sha256Short": "c2c123e1e12c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-214",
+      "sourceFile": "forex.rr_4060972170066596186.jpg",
+      "format": "JPG",
+      "sizeBytes": 13270,
+      "dimensions": "350x350",
+      "sha256Short": "98379e5818c0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-215",
+      "sourceFile": "forex.rr_4060972170049828703.jpg",
+      "format": "JPG",
+      "sizeBytes": 13826,
+      "dimensions": "350x350",
+      "sha256Short": "ced1e9cf04bd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-216",
+      "sourceFile": "forex.rr_4060172178418657792.jpg",
+      "format": "JPG",
+      "sizeBytes": 14358,
+      "dimensions": "350x350",
+      "sha256Short": "e05999ac3462",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-217",
+      "sourceFile": "forex.rr_4059528837381597460.jpg",
+      "format": "JPG",
+      "sizeBytes": 13960,
+      "dimensions": "350x350",
+      "sha256Short": "bffa0bd46539",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-218",
+      "sourceFile": "forex.rr_4059528837415115884.jpg",
+      "format": "JPG",
+      "sizeBytes": 10544,
+      "dimensions": "350x350",
+      "sha256Short": "36b5c74be98f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-219",
+      "sourceFile": "forex.rr_4059528837431946267.jpg",
+      "format": "JPG",
+      "sizeBytes": 7420,
+      "dimensions": "280x350",
+      "sha256Short": "d9b4d02ba8ac",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-220",
+      "sourceFile": "forex.rr_4059528419830223077.jpg",
+      "format": "JPG",
+      "sizeBytes": 10445,
+      "dimensions": "350x350",
+      "sha256Short": "99058816ba72",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-221",
+      "sourceFile": "forex.rr_4059528419838614193.jpg",
+      "format": "JPG",
+      "sizeBytes": 9873,
+      "dimensions": "350x350",
+      "sha256Short": "e9de59838ffb",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-222",
+      "sourceFile": "forex.rr_4057212651705838553.jpg",
+      "format": "JPG",
+      "sizeBytes": 11646,
+      "dimensions": "350x350",
+      "sha256Short": "cb3d02ae366c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-223",
+      "sourceFile": "forex.rr_4057212651697437568.jpg",
+      "format": "JPG",
+      "sizeBytes": 12665,
+      "dimensions": "350x350",
+      "sha256Short": "954808f7195e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-224",
+      "sourceFile": "forex.rr_4057212651714236047.jpg",
+      "format": "JPG",
+      "sizeBytes": 9795,
+      "dimensions": "350x350",
+      "sha256Short": "e529405e1dd9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-225",
+      "sourceFile": "forex.rr_4057213471843281955.jpg",
+      "format": "JPG",
+      "sizeBytes": 12179,
+      "dimensions": "350x350",
+      "sha256Short": "eadc12d051ca",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-226",
+      "sourceFile": "forex.rr_4057213471826461799.jpg",
+      "format": "JPG",
+      "sizeBytes": 10773,
+      "dimensions": "350x350",
+      "sha256Short": "4a73fa72463d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-227",
+      "sourceFile": "forex.rr_4057213471851661882.jpg",
+      "format": "JPG",
+      "sizeBytes": 12364,
+      "dimensions": "350x350",
+      "sha256Short": "f1fa8e678b33",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-228",
+      "sourceFile": "forex.rr_4057213471834891736.jpg",
+      "format": "JPG",
+      "sizeBytes": 13726,
+      "dimensions": "350x350",
+      "sha256Short": "7845bb43d2d0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-229",
+      "sourceFile": "forex.rr_4057213471834842630.jpg",
+      "format": "JPG",
+      "sizeBytes": 11095,
+      "dimensions": "350x350",
+      "sha256Short": "843e76f759fc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-230",
+      "sourceFile": "forex.rr_4057213471901989713.jpg",
+      "format": "JPG",
+      "sizeBytes": 16240,
+      "dimensions": "350x350",
+      "sha256Short": "0b08f42c9afd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-231",
+      "sourceFile": "forex.rr_4056561390663834330.jpg",
+      "format": "JPG",
+      "sizeBytes": 8768,
+      "dimensions": "350x350",
+      "sha256Short": "d6a26f2ca2e1",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-232",
+      "sourceFile": "forex.rr_4056561390655488560.jpg",
+      "format": "JPG",
+      "sizeBytes": 15980,
+      "dimensions": "350x350",
+      "sha256Short": "2ced8fd52d3f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-233",
+      "sourceFile": "forex.rr_4056561390680612078.jpg",
+      "format": "JPG",
+      "sizeBytes": 11342,
+      "dimensions": "350x350",
+      "sha256Short": "a66645dbf11c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-234",
+      "sourceFile": "forex.rr_4056561390663888488.jpg",
+      "format": "JPG",
+      "sizeBytes": 10869,
+      "dimensions": "350x350",
+      "sha256Short": "0ec3b2f2418b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-235",
+      "sourceFile": "forex.rr_4056559595224922716.jpg",
+      "format": "JPG",
+      "sizeBytes": 12829,
+      "dimensions": "350x350",
+      "sha256Short": "f19a14f2fad0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-236",
+      "sourceFile": "forex.rr_4056559595233340758.jpg",
+      "format": "JPG",
+      "sizeBytes": 13414,
+      "dimensions": "350x350",
+      "sha256Short": "bd361b66b06b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-237",
+      "sourceFile": "forex.rr_4056558843085570760.jpg",
+      "format": "JPG",
+      "sizeBytes": 11695,
+      "dimensions": "350x350",
+      "sha256Short": "00c0b7b2346b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-238",
+      "sourceFile": "forex.rr_4056558843093920361.jpg",
+      "format": "JPG",
+      "sizeBytes": 13665,
+      "dimensions": "350x350",
+      "sha256Short": "10fcbfc99cda",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-239",
+      "sourceFile": "forex.rr_4056558843119076954.jpg",
+      "format": "JPG",
+      "sizeBytes": 10813,
+      "dimensions": "350x350",
+      "sha256Short": "e2533da594ce",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-240",
+      "sourceFile": "forex.rr_4056271047854522021.jpg",
+      "format": "JPG",
+      "sizeBytes": 14913,
+      "dimensions": "350x350",
+      "sha256Short": "fb8b814b5883",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-241",
+      "sourceFile": "forex.rr_4056271047854491585.jpg",
+      "format": "JPG",
+      "sizeBytes": 13226,
+      "dimensions": "350x350",
+      "sha256Short": "6b1b2a52c20a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-242",
+      "sourceFile": "forex.rr_4056271047795760332.jpg",
+      "format": "JPG",
+      "sizeBytes": 12416,
+      "dimensions": "350x350",
+      "sha256Short": "e4bf0e414719",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-243",
+      "sourceFile": "forex.rr_4056271047627975202.jpg",
+      "format": "JPG",
+      "sizeBytes": 12157,
+      "dimensions": "350x350",
+      "sha256Short": "053f5b9630fb",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-244",
+      "sourceFile": "forex.rr_4056271047770618397.jpg",
+      "format": "JPG",
+      "sizeBytes": 13244,
+      "dimensions": "350x350",
+      "sha256Short": "36ae9d3ef886",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-245",
+      "sourceFile": "forex.rr_4055707085530310502.jpg",
+      "format": "JPG",
+      "sizeBytes": 12593,
+      "dimensions": "350x350",
+      "sha256Short": "62ab4d855f20",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-246",
+      "sourceFile": "forex.rr_4055707085496720225.jpg",
+      "format": "JPG",
+      "sizeBytes": 10299,
+      "dimensions": "350x350",
+      "sha256Short": "7f7c5baceefc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-247",
+      "sourceFile": "forex.rr_4051238933467562855.jpg",
+      "format": "JPG",
+      "sizeBytes": 10402,
+      "dimensions": "350x350",
+      "sha256Short": "122e9e914c82",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-248",
+      "sourceFile": "forex.rr_4050057326140448514.jpg",
+      "format": "JPG",
+      "sizeBytes": 10589,
+      "dimensions": "350x350",
+      "sha256Short": "7d47f6b209a5",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-249",
+      "sourceFile": "forex.rr_4050057326299825407.jpg",
+      "format": "JPG",
+      "sizeBytes": 9051,
+      "dimensions": "350x350",
+      "sha256Short": "127ed071e11e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-250",
+      "sourceFile": "forex.rr_4050057326048162520.jpg",
+      "format": "JPG",
+      "sizeBytes": 8493,
+      "dimensions": "350x350",
+      "sha256Short": "72b3b6138a94",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-251",
+      "sourceFile": "forex.rr_4050057326182368342.jpg",
+      "format": "JPG",
+      "sizeBytes": 8911,
+      "dimensions": "350x350",
+      "sha256Short": "49aec4eb2109",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-252",
+      "sourceFile": "forex.rr_4049322970249814561.jpg",
+      "format": "JPG",
+      "sizeBytes": 13114,
+      "dimensions": "350x350",
+      "sha256Short": "9b48b8e6c158",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-253",
+      "sourceFile": "forex.rr_4049322970241370843.jpg",
+      "format": "JPG",
+      "sizeBytes": 12688,
+      "dimensions": "350x350",
+      "sha256Short": "001f0837b2c8",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-254",
+      "sourceFile": "forex.rr_4049322970258178264.jpg",
+      "format": "JPG",
+      "sizeBytes": 14190,
+      "dimensions": "350x350",
+      "sha256Short": "fa22ca242250",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-255",
+      "sourceFile": "forex.rr_4049322970241415386.jpg",
+      "format": "JPG",
+      "sizeBytes": 15351,
+      "dimensions": "350x350",
+      "sha256Short": "6d3f128dfac9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-256",
+      "sourceFile": "forex.rr_4049320268983826173.jpg",
+      "format": "JPG",
+      "sizeBytes": 16372,
+      "dimensions": "350x350",
+      "sha256Short": "3a8dfde6d918",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-257",
+      "sourceFile": "forex.rr_4049320269185136744.jpg",
+      "format": "JPG",
+      "sizeBytes": 15966,
+      "dimensions": "350x350",
+      "sha256Short": "7467290bf75e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-258",
+      "sourceFile": "forex.rr_4049320269067649541.jpg",
+      "format": "JPG",
+      "sizeBytes": 12738,
+      "dimensions": "350x350",
+      "sha256Short": "287ed16f3f8d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-259",
+      "sourceFile": "forex.rr_4049320268992187019.jpg",
+      "format": "JPG",
+      "sizeBytes": 17067,
+      "dimensions": "350x350",
+      "sha256Short": "58ecef849e77",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-260",
+      "sourceFile": "forex.rr_4049320269176717488.jpg",
+      "format": "JPG",
+      "sizeBytes": 16604,
+      "dimensions": "350x350",
+      "sha256Short": "4a453504433f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-261",
+      "sourceFile": "forex.rr_4048568691490683882.jpg",
+      "format": "JPG",
+      "sizeBytes": 12652,
+      "dimensions": "350x350",
+      "sha256Short": "4f4043c18e3f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-262",
+      "sourceFile": "forex.rr_4048568691473876331.jpg",
+      "format": "JPG",
+      "sizeBytes": 11606,
+      "dimensions": "350x350",
+      "sha256Short": "289f5887ffa0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-263",
+      "sourceFile": "forex.rr_4048568691532612420.jpg",
+      "format": "JPG",
+      "sizeBytes": 12330,
+      "dimensions": "350x350",
+      "sha256Short": "65c3134e0a1e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-264",
+      "sourceFile": "forex.rr_4048568691540977870.jpg",
+      "format": "JPG",
+      "sizeBytes": 12886,
+      "dimensions": "350x350",
+      "sha256Short": "6bc19433b305",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-265",
+      "sourceFile": "forex.rr_4048565911036215326.jpg",
+      "format": "JPG",
+      "sizeBytes": 12741,
+      "dimensions": "350x350",
+      "sha256Short": "bd275e5736ec",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-266",
+      "sourceFile": "forex.rr_4047903778803907349.jpg",
+      "format": "JPG",
+      "sizeBytes": 9010,
+      "dimensions": "350x350",
+      "sha256Short": "83341ae64046",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-267",
+      "sourceFile": "forex.rr_4047903778829050886.jpg",
+      "format": "JPG",
+      "sizeBytes": 12361,
+      "dimensions": "350x350",
+      "sha256Short": "1989762cd6fc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-268",
+      "sourceFile": "forex.rr_4047903778929751711.jpg",
+      "format": "JPG",
+      "sizeBytes": 11851,
+      "dimensions": "350x350",
+      "sha256Short": "555b4a6cb85d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-269",
+      "sourceFile": "forex.rr_4047903778829056286.jpg",
+      "format": "JPG",
+      "sizeBytes": 13248,
+      "dimensions": "350x350",
+      "sha256Short": "e79330dd4d9c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-270",
+      "sourceFile": "forex.rr_4047903778787161011.jpg",
+      "format": "JPG",
+      "sizeBytes": 14909,
+      "dimensions": "350x350",
+      "sha256Short": "6ab20a6ed956",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-271",
+      "sourceFile": "forex.rr_4047903778820707896.jpg",
+      "format": "JPG",
+      "sizeBytes": 13235,
+      "dimensions": "350x350",
+      "sha256Short": "9f36a7e446fc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-272",
+      "sourceFile": "forex.rr_4047902964404267648.jpg",
+      "format": "JPG",
+      "sizeBytes": 11587,
+      "dimensions": "350x350",
+      "sha256Short": "bb8bf1489071",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-273",
+      "sourceFile": "forex.rr_4047102868418809325.jpg",
+      "format": "JPG",
+      "sizeBytes": 11612,
+      "dimensions": "350x350",
+      "sha256Short": "9f68ecf6a96d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-274",
+      "sourceFile": "forex.rr_4047102868477536222.jpg",
+      "format": "JPG",
+      "sizeBytes": 10431,
+      "dimensions": "350x350",
+      "sha256Short": "e3f555c98ebc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-275",
+      "sourceFile": "forex.rr_4047102868435621265.jpg",
+      "format": "JPG",
+      "sizeBytes": 10950,
+      "dimensions": "350x350",
+      "sha256Short": "ce45226c037a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-276",
+      "sourceFile": "forex.rr_4047102868452352943.jpg",
+      "format": "JPG",
+      "sizeBytes": 9675,
+      "dimensions": "350x350",
+      "sha256Short": "0ccf2cb89293",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-277",
+      "sourceFile": "forex.rr_4047102868460792138.jpg",
+      "format": "JPG",
+      "sizeBytes": 10379,
+      "dimensions": "350x350",
+      "sha256Short": "377954f5732b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-278",
+      "sourceFile": "forex.rr_4047101788083540578.jpg",
+      "format": "JPG",
+      "sizeBytes": 8888,
+      "dimensions": "350x350",
+      "sha256Short": "9b212736a341",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-279",
+      "sourceFile": "forex.rr_4047101788125499030.jpg",
+      "format": "JPG",
+      "sizeBytes": 10273,
+      "dimensions": "350x350",
+      "sha256Short": "8b0c6f4c01e5",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-280",
+      "sourceFile": "forex.rr_4047101417768484355.jpg",
+      "format": "JPG",
+      "sizeBytes": 10224,
+      "dimensions": "350x350",
+      "sha256Short": "90366190024e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-281",
+      "sourceFile": "forex.rr_4047101417760064382.jpg",
+      "format": "JPG",
+      "sizeBytes": 11490,
+      "dimensions": "350x350",
+      "sha256Short": "039562e1a861",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-282",
+      "sourceFile": "forex.rr_4047101417768437299.jpg",
+      "format": "JPG",
+      "sizeBytes": 13583,
+      "dimensions": "350x350",
+      "sha256Short": "7dbd75072cf0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-283",
+      "sourceFile": "forex.rr_4047101417533572734.jpg",
+      "format": "JPG",
+      "sizeBytes": 10246,
+      "dimensions": "350x350",
+      "sha256Short": "8e22ba419277",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-284",
+      "sourceFile": "forex.rr_4047101417533572444.jpg",
+      "format": "JPG",
+      "sizeBytes": 10107,
+      "dimensions": "350x350",
+      "sha256Short": "fc859ec326f4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-285",
+      "sourceFile": "forex.rr_4047101417533593993.jpg",
+      "format": "JPG",
+      "sizeBytes": 10022,
+      "dimensions": "350x350",
+      "sha256Short": "11bf410a45aa",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-286",
+      "sourceFile": "forex.rr_4054993402710007715.jpg",
+      "format": "JPG",
+      "sizeBytes": 11290,
+      "dimensions": "350x350",
+      "sha256Short": "3bc5df9e1b0e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-287",
+      "sourceFile": "forex.rr_4054993402726783553.jpg",
+      "format": "JPG",
+      "sizeBytes": 10661,
+      "dimensions": "350x350",
+      "sha256Short": "db5b1871a56f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-288",
+      "sourceFile": "forex.rr_4054993402710045017.jpg",
+      "format": "JPG",
+      "sizeBytes": 10327,
+      "dimensions": "350x350",
+      "sha256Short": "5951ea3f82f5",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-289",
+      "sourceFile": "forex.rr_4054993402718406178.jpg",
+      "format": "JPG",
+      "sizeBytes": 11992,
+      "dimensions": "350x350",
+      "sha256Short": "92df25eea6f5",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-290",
+      "sourceFile": "forex.rr_4054993095594730058.jpg",
+      "format": "JPG",
+      "sizeBytes": 7888,
+      "dimensions": "280x350",
+      "sha256Short": "6636ee5abb52",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-291",
+      "sourceFile": "forex.rr_4032570379302150722.jpg",
+      "format": "JPG",
+      "sizeBytes": 12550,
+      "dimensions": "350x350",
+      "sha256Short": "dc429f3a5feb",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-292",
+      "sourceFile": "forex.rr_4032570379142817768.jpg",
+      "format": "JPG",
+      "sizeBytes": 13071,
+      "dimensions": "350x350",
+      "sha256Short": "e033f5caebfb",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-293",
+      "sourceFile": "forex.rr_4032570379125993866.jpg",
+      "format": "JPG",
+      "sizeBytes": 11205,
+      "dimensions": "350x350",
+      "sha256Short": "11adadad7cf2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-294",
+      "sourceFile": "forex.rr_4032570379109267053.jpg",
+      "format": "JPG",
+      "sizeBytes": 14309,
+      "dimensions": "350x350",
+      "sha256Short": "0fdb63b3d93a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-295",
+      "sourceFile": "forex.rr_4032570379151174227.jpg",
+      "format": "JPG",
+      "sizeBytes": 13923,
+      "dimensions": "350x350",
+      "sha256Short": "5cce585f9e8f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-296",
+      "sourceFile": "forex.rr_4032569772327639206.jpg",
+      "format": "JPG",
+      "sizeBytes": 10720,
+      "dimensions": "350x350",
+      "sha256Short": "537c79d505e2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-297",
+      "sourceFile": "forex.rr_4032569772369595019.jpg",
+      "format": "JPG",
+      "sizeBytes": 11783,
+      "dimensions": "350x350",
+      "sha256Short": "93226e7d0d94",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-298",
+      "sourceFile": "forex.rr_4032569772151522165.jpg",
+      "format": "JPG",
+      "sizeBytes": 10600,
+      "dimensions": "350x350",
+      "sha256Short": "a6a1e255e011",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-299",
+      "sourceFile": "forex.rr_4032569772176697002.jpg",
+      "format": "JPG",
+      "sizeBytes": 9884,
+      "dimensions": "350x350",
+      "sha256Short": "6a58602d20d8",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-300",
+      "sourceFile": "forex.rr_4032569295703757399.jpg",
+      "format": "JPG",
+      "sizeBytes": 11698,
+      "dimensions": "350x350",
+      "sha256Short": "9a6ab344d078",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-301",
+      "sourceFile": "forex.rr_4032569295712152205.jpg",
+      "format": "JPG",
+      "sizeBytes": 10495,
+      "dimensions": "350x350",
+      "sha256Short": "0fd067b84fbe",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-302",
+      "sourceFile": "forex.rr_4060970144964389171.jpg",
+      "format": "JPG",
+      "sizeBytes": 11777,
+      "dimensions": "350x350",
+      "sha256Short": "291a6b217147",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-303",
+      "sourceFile": "forex.rr_4031857088783537386.jpg",
+      "format": "JPG",
+      "sizeBytes": 14475,
+      "dimensions": "350x350",
+      "sha256Short": "74d1b15a178e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-304",
+      "sourceFile": "forex.rr_4031857088775170336.jpg",
+      "format": "JPG",
+      "sizeBytes": 11262,
+      "dimensions": "350x350",
+      "sha256Short": "66a983bacb14",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-305",
+      "sourceFile": "forex.rr_4058686776814160064.jpg",
+      "format": "JPG",
+      "sizeBytes": 16908,
+      "dimensions": "350x350",
+      "sha256Short": "59958e337e94",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-306",
+      "sourceFile": "forex.rr_4059528419821855624.jpg",
+      "format": "JPG",
+      "sizeBytes": 12302,
+      "dimensions": "350x350",
+      "sha256Short": "81d90349baed",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-307",
+      "sourceFile": "forex.rr_4058081456177671596.jpg",
+      "format": "JPG",
+      "sizeBytes": 13510,
+      "dimensions": "350x350",
+      "sha256Short": "8c0b3673b635",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-308",
+      "sourceFile": "forex.rr_4058081456194410528.jpg",
+      "format": "JPG",
+      "sizeBytes": 19065,
+      "dimensions": "350x350",
+      "sha256Short": "30bbcc6ccbca",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-309",
+      "sourceFile": "forex.rr_4060972170049877394.jpg",
+      "format": "JPG",
+      "sizeBytes": 11309,
+      "dimensions": "350x350",
+      "sha256Short": "7df541e01bcb",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-310",
+      "sourceFile": "forex.rr_4060972170033052406.jpg",
+      "format": "JPG",
+      "sizeBytes": 16735,
+      "dimensions": "350x350",
+      "sha256Short": "8abc2b03ca5b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-311",
+      "sourceFile": "forex.rr_4060972170066651624.jpg",
+      "format": "JPG",
+      "sizeBytes": 7285,
+      "dimensions": "280x350",
+      "sha256Short": "07587dfc7a1e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-312",
+      "sourceFile": "forex.rr_4060972170041472419.jpg",
+      "format": "JPG",
+      "sizeBytes": 14809,
+      "dimensions": "350x350",
+      "sha256Short": "83884cfc599d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-313",
+      "sourceFile": "forex.rr_4060172178351570294.jpg",
+      "format": "JPG",
+      "sizeBytes": 16934,
+      "dimensions": "350x350",
+      "sha256Short": "f089f6c603f8",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-314",
+      "sourceFile": "forex.rr_4059528837364822745.jpg",
+      "format": "JPG",
+      "sizeBytes": 12722,
+      "dimensions": "350x350",
+      "sha256Short": "1014a2c9b545",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-315",
+      "sourceFile": "forex.rr_4059528837381569981.jpg",
+      "format": "JPG",
+      "sizeBytes": 13105,
+      "dimensions": "350x350",
+      "sha256Short": "976819daba0c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-316",
+      "sourceFile": "forex.rr_4059528837457076893.jpg",
+      "format": "JPG",
+      "sizeBytes": 14190,
+      "dimensions": "350x350",
+      "sha256Short": "869a42c86225",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-317",
+      "sourceFile": "forex.rr_4059528837490634177.jpg",
+      "format": "JPG",
+      "sizeBytes": 12690,
+      "dimensions": "350x350",
+      "sha256Short": "76c11d31481c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-318",
+      "sourceFile": "forex.rr_4059528837415140082.jpg",
+      "format": "JPG",
+      "sizeBytes": 11088,
+      "dimensions": "350x350",
+      "sha256Short": "69065420c715",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-319",
+      "sourceFile": "forex.rr_4059528837423515082.jpg",
+      "format": "JPG",
+      "sizeBytes": 10389,
+      "dimensions": "350x350",
+      "sha256Short": "d55b8f225ce0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-320",
+      "sourceFile": "forex.rr_4059528419838604113.jpg",
+      "format": "JPG",
+      "sizeBytes": 11188,
+      "dimensions": "350x350",
+      "sha256Short": "69c6a5a819dc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-321",
+      "sourceFile": "forex.rr_4059528419897318477.jpg",
+      "format": "JPG",
+      "sizeBytes": 10427,
+      "dimensions": "350x350",
+      "sha256Short": "85c1a144bc14",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-322",
+      "sourceFile": "forex.rr_4059528419721201729.jpg",
+      "format": "JPG",
+      "sizeBytes": 11675,
+      "dimensions": "350x350",
+      "sha256Short": "23de5262c2cc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-323",
+      "sourceFile": "forex.rr_4059528419830212306.jpg",
+      "format": "JPG",
+      "sizeBytes": 12946,
+      "dimensions": "350x350",
+      "sha256Short": "fdb4f2ba084d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-324",
+      "sourceFile": "forex.rr_4059528419813455564.jpg",
+      "format": "JPG",
+      "sizeBytes": 11465,
+      "dimensions": "350x350",
+      "sha256Short": "f019e3ba4994",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-325",
+      "sourceFile": "forex.rr_4059528419821867140.jpg",
+      "format": "JPG",
+      "sizeBytes": 11693,
+      "dimensions": "350x350",
+      "sha256Short": "2b4b162c8520",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-326",
+      "sourceFile": "forex.rr_4059528419838594491.jpg",
+      "format": "JPG",
+      "sizeBytes": 12721,
+      "dimensions": "350x350",
+      "sha256Short": "5a949e8628b3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-327",
+      "sourceFile": "forex.rr_4057212651672265552.jpg",
+      "format": "JPG",
+      "sizeBytes": 10600,
+      "dimensions": "350x350",
+      "sha256Short": "5abb246d54d1",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-328",
+      "sourceFile": "forex.rr_4057212651697435916.jpg",
+      "format": "JPG",
+      "sizeBytes": 12911,
+      "dimensions": "350x350",
+      "sha256Short": "53f5971b1813",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-329",
+      "sourceFile": "forex.rr_4057213471826473438.jpg",
+      "format": "JPG",
+      "sizeBytes": 11932,
+      "dimensions": "350x350",
+      "sha256Short": "d4a68b91d0dd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-330",
+      "sourceFile": "forex.rr_4057213471851621154.jpg",
+      "format": "JPG",
+      "sizeBytes": 12732,
+      "dimensions": "350x350",
+      "sha256Short": "ad1c5a7712bd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-331",
+      "sourceFile": "forex.rr_4057213471834861416.jpg",
+      "format": "JPG",
+      "sizeBytes": 14810,
+      "dimensions": "350x350",
+      "sha256Short": "a6ece0871c3a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-332",
+      "sourceFile": "forex.rr_4056561390655441091.jpg",
+      "format": "JPG",
+      "sizeBytes": 11318,
+      "dimensions": "350x350",
+      "sha256Short": "e0b65dced66a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-333",
+      "sourceFile": "forex.rr_4056561390663878708.jpg",
+      "format": "JPG",
+      "sizeBytes": 11853,
+      "dimensions": "350x350",
+      "sha256Short": "49d7ed24b771",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-334",
+      "sourceFile": "forex.rr_4056561390705798133.jpg",
+      "format": "JPG",
+      "sizeBytes": 11096,
+      "dimensions": "350x350",
+      "sha256Short": "5d0c15a91c0c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-335",
+      "sourceFile": "forex.rr_4056559595199734565.jpg",
+      "format": "JPG",
+      "sizeBytes": 10433,
+      "dimensions": "350x350",
+      "sha256Short": "645a2aacd906",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-336",
+      "sourceFile": "forex.rr_4056559595266859846.jpg",
+      "format": "JPG",
+      "sizeBytes": 15052,
+      "dimensions": "350x350",
+      "sha256Short": "09819fa8dff4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-337",
+      "sourceFile": "forex.rr_4056559595224910770.jpg",
+      "format": "JPG",
+      "sizeBytes": 12673,
+      "dimensions": "350x350",
+      "sha256Short": "52485ce04848",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-338",
+      "sourceFile": "forex.rr_4056559595208157113.jpg",
+      "format": "JPG",
+      "sizeBytes": 11118,
+      "dimensions": "350x350",
+      "sha256Short": "40802dd1d3b1",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-339",
+      "sourceFile": "forex.rr_4056559595283674732.jpg",
+      "format": "JPG",
+      "sizeBytes": 12734,
+      "dimensions": "350x350",
+      "sha256Short": "a26641c9769d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-340",
+      "sourceFile": "forex.rr_4056558843102340312.jpg",
+      "format": "JPG",
+      "sizeBytes": 14472,
+      "dimensions": "350x350",
+      "sha256Short": "b834a78aac38",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-341",
+      "sourceFile": "forex.rr_4056558843102313779.jpg",
+      "format": "JPG",
+      "sizeBytes": 10677,
+      "dimensions": "350x350",
+      "sha256Short": "09fb3e45afa4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-342",
+      "sourceFile": "forex.rr_4056558843093959802.jpg",
+      "format": "JPG",
+      "sizeBytes": 14089,
+      "dimensions": "350x350",
+      "sha256Short": "6d6c96c5e91e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-343",
+      "sourceFile": "forex.rr_4055705612137806404.jpg",
+      "format": "JPG",
+      "sizeBytes": 11593,
+      "dimensions": "350x350",
+      "sha256Short": "8f5d234398ff",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-344",
+      "sourceFile": "forex.rr_4055705612137820193.jpg",
+      "format": "JPG",
+      "sizeBytes": 12767,
+      "dimensions": "350x350",
+      "sha256Short": "44434c687f6e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-345",
+      "sourceFile": "forex.rr_4055705612448222644.jpg",
+      "format": "JPG",
+      "sizeBytes": 10405,
+      "dimensions": "350x350",
+      "sha256Short": "0e191b78cb15",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-346",
+      "sourceFile": "forex.rr_4055705612137817581.jpg",
+      "format": "JPG",
+      "sizeBytes": 11461,
+      "dimensions": "350x350",
+      "sha256Short": "193989a04caf",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-347",
+      "sourceFile": "forex.rr_4055628918778314900.jpg",
+      "format": "JPG",
+      "sizeBytes": 12564,
+      "dimensions": "350x350",
+      "sha256Short": "5a09a420c716",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-348",
+      "sourceFile": "forex.rr_4055628918811869548.jpg",
+      "format": "JPG",
+      "sizeBytes": 13697,
+      "dimensions": "350x350",
+      "sha256Short": "effc59cf4c79",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-349",
+      "sourceFile": "forex.rr_4055628918811857740.jpg",
+      "format": "JPG",
+      "sizeBytes": 11852,
+      "dimensions": "350x350",
+      "sha256Short": "0e9b684d8801",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-350",
+      "sourceFile": "forex.rr_4053720146409290896.jpg",
+      "format": "JPG",
+      "sizeBytes": 11318,
+      "dimensions": "350x350",
+      "sha256Short": "500b9db1d399",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-351",
+      "sourceFile": "forex.rr_4053720146476353943.jpg",
+      "format": "JPG",
+      "sizeBytes": 12843,
+      "dimensions": "350x350",
+      "sha256Short": "41e5b43f5cdf",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-352",
+      "sourceFile": "forex.rr_4052983538647145205.jpg",
+      "format": "JPG",
+      "sizeBytes": 10575,
+      "dimensions": "350x350",
+      "sha256Short": "185dc6dcd585",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-353",
+      "sourceFile": "forex.rr_4052983538538083959.jpg",
+      "format": "JPG",
+      "sizeBytes": 10480,
+      "dimensions": "350x350",
+      "sha256Short": "2ffddc85fa35",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-354",
+      "sourceFile": "forex.rr_4050595058729623650.jpg",
+      "format": "JPG",
+      "sizeBytes": 11878,
+      "dimensions": "350x350",
+      "sha256Short": "73333524a504",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-355",
+      "sourceFile": "forex.rr_4050056736773633017.jpg",
+      "format": "JPG",
+      "sizeBytes": 8411,
+      "dimensions": "350x350",
+      "sha256Short": "4648b4da9cc4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-356",
+      "sourceFile": "forex.rr_4050056736773626349.jpg",
+      "format": "JPG",
+      "sizeBytes": 10128,
+      "dimensions": "350x350",
+      "sha256Short": "de416ed4e627",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-357",
+      "sourceFile": "forex.rr_4046285501589097627.jpg",
+      "format": "JPG",
+      "sizeBytes": 12979,
+      "dimensions": "350x350",
+      "sha256Short": "e457840ef60d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-358",
+      "sourceFile": "forex.rr_4046285501580709537.jpg",
+      "format": "JPG",
+      "sizeBytes": 16293,
+      "dimensions": "350x350",
+      "sha256Short": "60315c3b65d2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-359",
+      "sourceFile": "forex.rr_4046284062456290852.jpg",
+      "format": "JPG",
+      "sizeBytes": 10333,
+      "dimensions": "350x350",
+      "sha256Short": "c89e01b9786e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-360",
+      "sourceFile": "forex.rr_4046283518396344052.jpg",
+      "format": "JPG",
+      "sizeBytes": 14256,
+      "dimensions": "350x350",
+      "sha256Short": "23a53ec96e73",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-361",
+      "sourceFile": "forex.rr_4045735132585328968.jpg",
+      "format": "JPG",
+      "sizeBytes": 10856,
+      "dimensions": "350x350",
+      "sha256Short": "e6fe84744445",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-362",
+      "sourceFile": "forex.rr_4043512887204972372.jpg",
+      "format": "JPG",
+      "sizeBytes": 14891,
+      "dimensions": "350x350",
+      "sha256Short": "5ab13799332b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-363",
+      "sourceFile": "forex.rr_4040534160829072134.jpg",
+      "format": "JPG",
+      "sizeBytes": 14728,
+      "dimensions": "350x350",
+      "sha256Short": "25601857b2b7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-364",
+      "sourceFile": "forex.rr_4040534160711616494.jpg",
+      "format": "JPG",
+      "sizeBytes": 12848,
+      "dimensions": "350x350",
+      "sha256Short": "14a628ddc46e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-365",
+      "sourceFile": "forex.rr_4039878266827410250.jpg",
+      "format": "JPG",
+      "sizeBytes": 14271,
+      "dimensions": "350x350",
+      "sha256Short": "f823e012615b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-366",
+      "sourceFile": "forex.rr_4039030765870225674.jpg",
+      "format": "JPG",
+      "sizeBytes": 9685,
+      "dimensions": "350x350",
+      "sha256Short": "37674bdcf326",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-367",
+      "sourceFile": "forex.rr_4039029650739026322.jpg",
+      "format": "JPG",
+      "sizeBytes": 11385,
+      "dimensions": "350x350",
+      "sha256Short": "f7f88c7a497c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-368",
+      "sourceFile": "forex.rr_4039029650646708426.jpg",
+      "format": "JPG",
+      "sizeBytes": 8549,
+      "dimensions": "350x350",
+      "sha256Short": "90d27bd70fee",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-369",
+      "sourceFile": "forex.rr_4039029650671889889.jpg",
+      "format": "JPG",
+      "sizeBytes": 10225,
+      "dimensions": "350x350",
+      "sha256Short": "af12121f562d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-370",
+      "sourceFile": "forex.rr_4039029650629950789.jpg",
+      "format": "JPG",
+      "sizeBytes": 10759,
+      "dimensions": "350x350",
+      "sha256Short": "7d8884ff8874",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-371",
+      "sourceFile": "forex.rr_4035424998059499217.jpg",
+      "format": "JPG",
+      "sizeBytes": 11555,
+      "dimensions": "350x350",
+      "sha256Short": "1e127c10ef21",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-372",
+      "sourceFile": "forex.rr_4035424998067918675.jpg",
+      "format": "JPG",
+      "sizeBytes": 11109,
+      "dimensions": "350x350",
+      "sha256Short": "f16800087a7d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-373",
+      "sourceFile": "forex.rr_4031097939246020493.jpg",
+      "format": "JPG",
+      "sizeBytes": 11073,
+      "dimensions": "350x350",
+      "sha256Short": "d1d1ad95dfc6",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-374",
+      "sourceFile": "forex.rr_4031097939254384381.jpg",
+      "format": "JPG",
+      "sizeBytes": 16684,
+      "dimensions": "350x350",
+      "sha256Short": "1bb21cbe0cc0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-375",
+      "sourceFile": "forex.rr_4030079751062401248.jpg",
+      "format": "JPG",
+      "sizeBytes": 13185,
+      "dimensions": "350x350",
+      "sha256Short": "753224d0a930",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-376",
+      "sourceFile": "forex.rr_4030079750986869638.jpg",
+      "format": "JPG",
+      "sizeBytes": 15357,
+      "dimensions": "350x350",
+      "sha256Short": "1a1859ee1b3b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-377",
+      "sourceFile": "forex.rr_4030079750995286031.jpg",
+      "format": "JPG",
+      "sizeBytes": 13278,
+      "dimensions": "350x350",
+      "sha256Short": "c46dcff8c7a8",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-378",
+      "sourceFile": "forex.rr_4028326065072064780.jpg",
+      "format": "JPG",
+      "sizeBytes": 11572,
+      "dimensions": "350x350",
+      "sha256Short": "d1b8a5a17fef",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-379",
+      "sourceFile": "forex.rr_4028326065097223578.jpg",
+      "format": "JPG",
+      "sizeBytes": 11388,
+      "dimensions": "350x350",
+      "sha256Short": "dfc4be4cac2b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-380",
+      "sourceFile": "forex.rr_4027591498870653895.jpg",
+      "format": "JPG",
+      "sizeBytes": 9233,
+      "dimensions": "350x350",
+      "sha256Short": "efe5cdd598f8",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-381",
+      "sourceFile": "forex.rr_4026113125694698166.jpg",
+      "format": "JPG",
+      "sizeBytes": 10365,
+      "dimensions": "350x350",
+      "sha256Short": "c5959bf6b379",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-382",
+      "sourceFile": "forex.rr_4026113125694697406.jpg",
+      "format": "JPG",
+      "sizeBytes": 10334,
+      "dimensions": "350x350",
+      "sha256Short": "16cd6b5ad3d6",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-383",
+      "sourceFile": "forex.rr_4024677671715803938.jpg",
+      "format": "JPG",
+      "sizeBytes": 10250,
+      "dimensions": "350x350",
+      "sha256Short": "b0e69136108e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-384",
+      "sourceFile": "forex.rr_4024677671715812876.jpg",
+      "format": "JPG",
+      "sizeBytes": 18164,
+      "dimensions": "350x350",
+      "sha256Short": "afc3353874ac",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-385",
+      "sourceFile": "forex.rr_4059528135238313570.jpg",
+      "format": "JPG",
+      "sizeBytes": 15043,
+      "dimensions": "350x350",
+      "sha256Short": "034b55f55e6c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-386",
+      "sourceFile": "forex.rr_4058077526567767558.jpg",
+      "format": "JPG",
+      "sizeBytes": 12216,
+      "dimensions": "350x350",
+      "sha256Short": "8bed9e0da2ee",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-387",
+      "sourceFile": "forex.rr_4058077526584545908.jpg",
+      "format": "JPG",
+      "sizeBytes": 13753,
+      "dimensions": "350x350",
+      "sha256Short": "94c1ac8db8f3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-388",
+      "sourceFile": "forex.rr_4056558843119116141.jpg",
+      "format": "JPG",
+      "sizeBytes": 13622,
+      "dimensions": "350x350",
+      "sha256Short": "563462fc6d6f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-389",
+      "sourceFile": "forex.rr_4056558843144255483.jpg",
+      "format": "JPG",
+      "sizeBytes": 14821,
+      "dimensions": "350x350",
+      "sha256Short": "95224a4b1f82",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-390",
+      "sourceFile": "forex.rr_4055707085496748993.jpg",
+      "format": "JPG",
+      "sizeBytes": 11232,
+      "dimensions": "350x350",
+      "sha256Short": "aa65c6b925dc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-391",
+      "sourceFile": "forex.rr_4055705612137855565.jpg",
+      "format": "JPG",
+      "sizeBytes": 11299,
+      "dimensions": "350x350",
+      "sha256Short": "c84f0c2878ac",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-392",
+      "sourceFile": "forex.rr_4055628918820291776.jpg",
+      "format": "JPG",
+      "sizeBytes": 18078,
+      "dimensions": "350x350",
+      "sha256Short": "9bf2d44bd53b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-393",
+      "sourceFile": "forex.rr_4053718845512337116.jpg",
+      "format": "JPG",
+      "sizeBytes": 11549,
+      "dimensions": "350x350",
+      "sha256Short": "c2b027a1ffc2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-394",
+      "sourceFile": "forex.rr_4052983538630348938.jpg",
+      "format": "JPG",
+      "sizeBytes": 9462,
+      "dimensions": "350x350",
+      "sha256Short": "414f9c7e5b8e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-395",
+      "sourceFile": "forex.rr_4052983538504527313.jpg",
+      "format": "JPG",
+      "sizeBytes": 9983,
+      "dimensions": "350x350",
+      "sha256Short": "2c67f47ca10c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-396",
+      "sourceFile": "forex.rr_4050595058746439245.jpg",
+      "format": "JPG",
+      "sizeBytes": 7146,
+      "dimensions": "280x350",
+      "sha256Short": "70f5cd10a2d2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-397",
+      "sourceFile": "forex.rr_4050056328248363349.jpg",
+      "format": "JPG",
+      "sizeBytes": 11716,
+      "dimensions": "350x350",
+      "sha256Short": "d866d1ad56d4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-398",
+      "sourceFile": "forex.rr_4046284062615711345.jpg",
+      "format": "JPG",
+      "sizeBytes": 15638,
+      "dimensions": "350x350",
+      "sha256Short": "68b0e78679fe",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-399",
+      "sourceFile": "forex.rr_4046284062456343579.jpg",
+      "format": "JPG",
+      "sizeBytes": 11299,
+      "dimensions": "350x350",
+      "sha256Short": "cc557aa731ef",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-400",
+      "sourceFile": "forex.rr_4046283517758842080.jpg",
+      "format": "JPG",
+      "sizeBytes": 9398,
+      "dimensions": "350x350",
+      "sha256Short": "1fe7bd7cd918",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-401",
+      "sourceFile": "forex.rr_4044204737032458769.jpg",
+      "format": "JPG",
+      "sizeBytes": 14679,
+      "dimensions": "350x350",
+      "sha256Short": "5ded188d1d61",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-402",
+      "sourceFile": "forex.rr_4044204766870844248.jpg",
+      "format": "JPG",
+      "sizeBytes": 15064,
+      "dimensions": "350x350",
+      "sha256Short": "a4a1972897ab",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-403",
+      "sourceFile": "forex.rr_4043512887154675597.jpg",
+      "format": "JPG",
+      "sizeBytes": 13674,
+      "dimensions": "350x350",
+      "sha256Short": "f072532a97c4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-404",
+      "sourceFile": "forex.rr_4043512887129479213.jpg",
+      "format": "JPG",
+      "sizeBytes": 10091,
+      "dimensions": "350x350",
+      "sha256Short": "dfe7437c3566",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-405",
+      "sourceFile": "forex.rr_4043512887179864163.jpg",
+      "format": "JPG",
+      "sizeBytes": 13386,
+      "dimensions": "350x350",
+      "sha256Short": "6b0c9469db90",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-406",
+      "sourceFile": "forex.rr_4040534160627754647.jpg",
+      "format": "JPG",
+      "sizeBytes": 10779,
+      "dimensions": "350x350",
+      "sha256Short": "165dc31abccd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-407",
+      "sourceFile": "forex.rr_4039878266777076444.jpg",
+      "format": "JPG",
+      "sizeBytes": 12415,
+      "dimensions": "350x350",
+      "sha256Short": "223d275c2289",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-408",
+      "sourceFile": "forex.rr_4039878266802267967.jpg",
+      "format": "JPG",
+      "sizeBytes": 8999,
+      "dimensions": "350x350",
+      "sha256Short": "78a5d444b15b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-409",
+      "sourceFile": "forex.rr_4039878266818986862.jpg",
+      "format": "JPG",
+      "sizeBytes": 9780,
+      "dimensions": "350x350",
+      "sha256Short": "11187d6a0601",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-410",
+      "sourceFile": "forex.rr_4039878266810628025.jpg",
+      "format": "JPG",
+      "sizeBytes": 9875,
+      "dimensions": "350x350",
+      "sha256Short": "4da321f0c906",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-411",
+      "sourceFile": "forex.rr_4039030765836664417.jpg",
+      "format": "JPG",
+      "sizeBytes": 12945,
+      "dimensions": "350x350",
+      "sha256Short": "22c584e48f3c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-412",
+      "sourceFile": "forex.rr_4039030765836650516.jpg",
+      "format": "JPG",
+      "sizeBytes": 10577,
+      "dimensions": "350x350",
+      "sha256Short": "3be3b73fbc45",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-413",
+      "sourceFile": "forex.rr_4039030765828268237.jpg",
+      "format": "JPG",
+      "sizeBytes": 9730,
+      "dimensions": "350x350",
+      "sha256Short": "6d10cdc09df0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-414",
+      "sourceFile": "forex.rr_4039030765845024186.jpg",
+      "format": "JPG",
+      "sizeBytes": 9621,
+      "dimensions": "350x350",
+      "sha256Short": "ade325b0c9c3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-415",
+      "sourceFile": "forex.rr_4039029650571205050.jpg",
+      "format": "JPG",
+      "sizeBytes": 10829,
+      "dimensions": "350x350",
+      "sha256Short": "320918a47101",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-416",
+      "sourceFile": "forex.rr_4039029650856421998.jpg",
+      "format": "JPG",
+      "sizeBytes": 9914,
+      "dimensions": "350x350",
+      "sha256Short": "c2a8d0d5e94e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-417",
+      "sourceFile": "forex.rr_4039029650655148929.jpg",
+      "format": "JPG",
+      "sizeBytes": 10229,
+      "dimensions": "350x350",
+      "sha256Short": "74a1e59522cf",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-418",
+      "sourceFile": "forex.rr_4038439568940321039.jpg",
+      "format": "JPG",
+      "sizeBytes": 10044,
+      "dimensions": "350x350",
+      "sha256Short": "e49f1c81046d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-419",
+      "sourceFile": "forex.rr_4038439569082894325.jpg",
+      "format": "JPG",
+      "sizeBytes": 10020,
+      "dimensions": "350x350",
+      "sha256Short": "b6e54cd78d3f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-420",
+      "sourceFile": "forex.rr_4035424998244042614.jpg",
+      "format": "JPG",
+      "sizeBytes": 10625,
+      "dimensions": "350x350",
+      "sha256Short": "b220c9131cf2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-421",
+      "sourceFile": "forex.rr_4035424998252450710.jpg",
+      "format": "JPG",
+      "sizeBytes": 10787,
+      "dimensions": "350x350",
+      "sha256Short": "386dfe10f23b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-422",
+      "sourceFile": "forex.rr_4034069076456337963.jpg",
+      "format": "JPG",
+      "sizeBytes": 10195,
+      "dimensions": "350x350",
+      "sha256Short": "e7ab0e4c633f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-423",
+      "sourceFile": "forex.rr_4033374971002728308.jpg",
+      "format": "JPG",
+      "sizeBytes": 9769,
+      "dimensions": "350x350",
+      "sha256Short": "898e3c44b820",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-424",
+      "sourceFile": "forex.rr_4028326065088859018.jpg",
+      "format": "JPG",
+      "sizeBytes": 13068,
+      "dimensions": "350x350",
+      "sha256Short": "b54e0c3f64ea",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-425",
+      "sourceFile": "forex.rr_4028326065105612707.jpg",
+      "format": "JPG",
+      "sizeBytes": 11373,
+      "dimensions": "350x350",
+      "sha256Short": "db70e6f26b23",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-426",
+      "sourceFile": "forex.rr_4026113125686296637.jpg",
+      "format": "JPG",
+      "sizeBytes": 10635,
+      "dimensions": "350x350",
+      "sha256Short": "88856726b121",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-427",
+      "sourceFile": "forex.rr_4026113125694683355.jpg",
+      "format": "JPG",
+      "sizeBytes": 13168,
+      "dimensions": "350x350",
+      "sha256Short": "6aeb31891bb9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-428",
+      "sourceFile": "forex.rr_4024677671506113768.jpg",
+      "format": "JPG",
+      "sizeBytes": 8929,
+      "dimensions": "350x350",
+      "sha256Short": "69a32fc676cc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-429",
+      "sourceFile": "forex.rr_4024677671522898184.jpg",
+      "format": "JPG",
+      "sizeBytes": 9057,
+      "dimensions": "350x350",
+      "sha256Short": "6d4ae13f356b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-430",
+      "sourceFile": "forex.rr_4059528135246711978.jpg",
+      "format": "JPG",
+      "sizeBytes": 11802,
+      "dimensions": "350x350",
+      "sha256Short": "6cc9c411d9ee",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-431",
+      "sourceFile": "forex.rr_4058688173945213260.jpg",
+      "format": "JPG",
+      "sizeBytes": 10995,
+      "dimensions": "350x350",
+      "sha256Short": "e7d671fdcee3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-432",
+      "sourceFile": "forex.rr_4058077526576141946.jpg",
+      "format": "JPG",
+      "sizeBytes": 15558,
+      "dimensions": "350x350",
+      "sha256Short": "ce67b5aae76b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-433",
+      "sourceFile": "forex.rr_4058077526567773863.jpg",
+      "format": "JPG",
+      "sizeBytes": 15663,
+      "dimensions": "350x350",
+      "sha256Short": "b6e8af5e88f6",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-434",
+      "sourceFile": "forex.rr_4055628918811864696.jpg",
+      "format": "JPG",
+      "sizeBytes": 12334,
+      "dimensions": "350x350",
+      "sha256Short": "ef419349a121",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-435",
+      "sourceFile": "forex.rr_4055628918820303327.jpg",
+      "format": "JPG",
+      "sizeBytes": 12630,
+      "dimensions": "350x350",
+      "sha256Short": "cf13d6863b18",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-436",
+      "sourceFile": "forex.rr_4055628918811900297.jpg",
+      "format": "JPG",
+      "sizeBytes": 14586,
+      "dimensions": "350x350",
+      "sha256Short": "806835c2151a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-437",
+      "sourceFile": "forex.rr_4053720146442781934.jpg",
+      "format": "JPG",
+      "sizeBytes": 12097,
+      "dimensions": "350x350",
+      "sha256Short": "12204907deb7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-438",
+      "sourceFile": "forex.rr_4053720146417664584.jpg",
+      "format": "JPG",
+      "sizeBytes": 19052,
+      "dimensions": "350x350",
+      "sha256Short": "090899b0c0c2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-439",
+      "sourceFile": "forex.rr_4053720146409257039.jpg",
+      "format": "JPG",
+      "sizeBytes": 11584,
+      "dimensions": "350x350",
+      "sha256Short": "e06b359eb838",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-440",
+      "sourceFile": "forex.rr_4053720146417638763.jpg",
+      "format": "JPG",
+      "sizeBytes": 12827,
+      "dimensions": "350x350",
+      "sha256Short": "84fce4619923",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-441",
+      "sourceFile": "forex.rr_4053718845503900089.jpg",
+      "format": "JPG",
+      "sizeBytes": 11328,
+      "dimensions": "350x350",
+      "sha256Short": "c8f8ee907b86",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-442",
+      "sourceFile": "forex.rr_4053718845529067198.jpg",
+      "format": "JPG",
+      "sizeBytes": 9428,
+      "dimensions": "350x350",
+      "sha256Short": "9cab24913f07",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-443",
+      "sourceFile": "forex.rr_4053718845529109227.jpg",
+      "format": "JPG",
+      "sizeBytes": 11435,
+      "dimensions": "350x350",
+      "sha256Short": "eae680442973",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-444",
+      "sourceFile": "forex.rr_4053718845461981201.jpg",
+      "format": "JPG",
+      "sizeBytes": 10605,
+      "dimensions": "350x350",
+      "sha256Short": "68751f854d47",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-445",
+      "sourceFile": "forex.rr_4053718845529097683.jpg",
+      "format": "JPG",
+      "sizeBytes": 11569,
+      "dimensions": "350x350",
+      "sha256Short": "23fc359701f8",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-446",
+      "sourceFile": "forex.rr_4050595449345212207.jpg",
+      "format": "JPG",
+      "sizeBytes": 11278,
+      "dimensions": "350x350",
+      "sha256Short": "d1f0d059adf2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-447",
+      "sourceFile": "forex.rr_4050056737008457242.jpg",
+      "format": "JPG",
+      "sizeBytes": 10604,
+      "dimensions": "350x350",
+      "sha256Short": "a1bcde404fee",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-448",
+      "sourceFile": "forex.rr_4050056737000119368.jpg",
+      "format": "JPG",
+      "sizeBytes": 8903,
+      "dimensions": "350x350",
+      "sha256Short": "b9b12534764d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-449",
+      "sourceFile": "forex.rr_4046283517758815671.jpg",
+      "format": "JPG",
+      "sizeBytes": 10255,
+      "dimensions": "350x350",
+      "sha256Short": "bb7f728fdb76",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-450",
+      "sourceFile": "forex.rr_4046283518077628921.jpg",
+      "format": "JPG",
+      "sizeBytes": 15614,
+      "dimensions": "350x350",
+      "sha256Short": "8cd15d3ff702",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-451",
+      "sourceFile": "forex.rr_4046283517750447438.jpg",
+      "format": "JPG",
+      "sizeBytes": 12838,
+      "dimensions": "350x350",
+      "sha256Short": "4e3da9edf4e4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-452",
+      "sourceFile": "forex.rr_4045735132585375440.jpg",
+      "format": "JPG",
+      "sizeBytes": 11335,
+      "dimensions": "350x350",
+      "sha256Short": "3f1974062780",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-453",
+      "sourceFile": "forex.rr_4045735132442739405.jpg",
+      "format": "JPG",
+      "sizeBytes": 12815,
+      "dimensions": "350x350",
+      "sha256Short": "16976cb4c290",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-454",
+      "sourceFile": "forex.rr_4045735132459515975.jpg",
+      "format": "JPG",
+      "sizeBytes": 10300,
+      "dimensions": "350x350",
+      "sha256Short": "dcee13791911",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-455",
+      "sourceFile": "forex.rr_4044204743105737938.jpg",
+      "format": "JPG",
+      "sizeBytes": 13129,
+      "dimensions": "350x350",
+      "sha256Short": "43cdbf4d26ee",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-456",
+      "sourceFile": "forex.rr_4040534160627782043.jpg",
+      "format": "JPG",
+      "sizeBytes": 13786,
+      "dimensions": "350x350",
+      "sha256Short": "f6d546d7084a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-457",
+      "sourceFile": "forex.rr_4040534160845896470.jpg",
+      "format": "JPG",
+      "sizeBytes": 11223,
+      "dimensions": "350x350",
+      "sha256Short": "4c15b35d84fa",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-458",
+      "sourceFile": "forex.rr_4039878266743536724.jpg",
+      "format": "JPG",
+      "sizeBytes": 11238,
+      "dimensions": "350x350",
+      "sha256Short": "8765d64d4239",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-459",
+      "sourceFile": "forex.rr_4039030765878631468.jpg",
+      "format": "JPG",
+      "sizeBytes": 10625,
+      "dimensions": "350x350",
+      "sha256Short": "030cabc71a4f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-460",
+      "sourceFile": "forex.rr_4039029650822921645.jpg",
+      "format": "JPG",
+      "sizeBytes": 10462,
+      "dimensions": "350x350",
+      "sha256Short": "8b827d989a10",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-461",
+      "sourceFile": "forex.rr_4039029650638344308.jpg",
+      "format": "JPG",
+      "sizeBytes": 9451,
+      "dimensions": "350x350",
+      "sha256Short": "cfd4f88657fd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-462",
+      "sourceFile": "forex.rr_4038439569057723480.jpg",
+      "format": "JPG",
+      "sizeBytes": 11731,
+      "dimensions": "350x350",
+      "sha256Short": "30932d413ef0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-463",
+      "sourceFile": "forex.rr_4033374971220830030.jpg",
+      "format": "JPG",
+      "sizeBytes": 15125,
+      "dimensions": "350x350",
+      "sha256Short": "f4323b4352bb",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-464",
+      "sourceFile": "forex.rr_4031097939237628459.jpg",
+      "format": "JPG",
+      "sizeBytes": 14442,
+      "dimensions": "350x350",
+      "sha256Short": "7e4b18c1fc08",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-465",
+      "sourceFile": "forex.rr_4031097939229255434.jpg",
+      "format": "JPG",
+      "sizeBytes": 15480,
+      "dimensions": "350x350",
+      "sha256Short": "b4a335b8a69e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-466",
+      "sourceFile": "forex.rr_4028326065088854490.jpg",
+      "format": "JPG",
+      "sizeBytes": 9979,
+      "dimensions": "350x350",
+      "sha256Short": "4c2526a7cf85",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-467",
+      "sourceFile": "forex.rr_4028326065172728092.jpg",
+      "format": "JPG",
+      "sizeBytes": 9404,
+      "dimensions": "350x350",
+      "sha256Short": "4fda1ac3515b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-468",
+      "sourceFile": "forex.rr_4027591499097142633.jpg",
+      "format": "JPG",
+      "sizeBytes": 10674,
+      "dimensions": "350x350",
+      "sha256Short": "65fb4e4c7a41",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-469",
+      "sourceFile": "forex.rr_4027591499172662033.jpg",
+      "format": "JPG",
+      "sizeBytes": 11581,
+      "dimensions": "350x350",
+      "sha256Short": "5e4578f003ff",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-470",
+      "sourceFile": "forex.rr_4027591498971304486.jpg",
+      "format": "JPG",
+      "sizeBytes": 9434,
+      "dimensions": "350x350",
+      "sha256Short": "54f12f2bef23",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-471",
+      "sourceFile": "forex.rr_4027591498962926841.jpg",
+      "format": "JPG",
+      "sizeBytes": 10610,
+      "dimensions": "350x350",
+      "sha256Short": "2f5a8f6de1a9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-472",
+      "sourceFile": "forex.rr_4024677671548086790.jpg",
+      "format": "JPG",
+      "sizeBytes": 13775,
+      "dimensions": "350x350",
+      "sha256Short": "95ff73092671",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-473",
+      "sourceFile": "forex.rr_4024677671715854308.jpg",
+      "format": "JPG",
+      "sizeBytes": 13289,
+      "dimensions": "350x350",
+      "sha256Short": "27891dae1ded",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-474",
+      "sourceFile": "forex.rr_4058688174029133636.jpg",
+      "format": "JPG",
+      "sizeBytes": 9745,
+      "dimensions": "350x350",
+      "sha256Short": "115fed124450",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-475",
+      "sourceFile": "forex.rr_4058688173894880520.jpg",
+      "format": "JPG",
+      "sizeBytes": 13254,
+      "dimensions": "350x350",
+      "sha256Short": "713f03c0c232",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-476",
+      "sourceFile": "forex.rr_4058688173911668491.jpg",
+      "format": "JPG",
+      "sizeBytes": 10119,
+      "dimensions": "350x350",
+      "sha256Short": "7da4f2637adb",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-477",
+      "sourceFile": "forex.rr_4058077526559387152.jpg",
+      "format": "JPG",
+      "sizeBytes": 9370,
+      "dimensions": "350x350",
+      "sha256Short": "fd5ed511a4a4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-478",
+      "sourceFile": "forex.rr_4056558843135884389.jpg",
+      "format": "JPG",
+      "sizeBytes": 14923,
+      "dimensions": "350x350",
+      "sha256Short": "afa2d191da89",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-479",
+      "sourceFile": "forex.rr_4056271047854488165.jpg",
+      "format": "JPG",
+      "sizeBytes": 10867,
+      "dimensions": "350x350",
+      "sha256Short": "1f10751ac28d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-480",
+      "sourceFile": "forex.rr_4056271047762247159.jpg",
+      "format": "JPG",
+      "sizeBytes": 9678,
+      "dimensions": "350x350",
+      "sha256Short": "1d4485d70241",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-481",
+      "sourceFile": "forex.rr_4055707085496757257.jpg",
+      "format": "JPG",
+      "sizeBytes": 11190,
+      "dimensions": "350x350",
+      "sha256Short": "2a45a65b2082",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-482",
+      "sourceFile": "forex.rr_4055707085479965675.jpg",
+      "format": "JPG",
+      "sizeBytes": 12413,
+      "dimensions": "350x350",
+      "sha256Short": "64b49b282ae1",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-483",
+      "sourceFile": "forex.rr_4055707085639378710.jpg",
+      "format": "JPG",
+      "sizeBytes": 9734,
+      "dimensions": "350x350",
+      "sha256Short": "1d61a2d4cae2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-484",
+      "sourceFile": "forex.rr_4055707085647720580.jpg",
+      "format": "JPG",
+      "sizeBytes": 10723,
+      "dimensions": "350x350",
+      "sha256Short": "bdf3203f0885",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-485",
+      "sourceFile": "forex.rr_4055707085446438535.jpg",
+      "format": "JPG",
+      "sizeBytes": 11254,
+      "dimensions": "350x350",
+      "sha256Short": "f5369f98cb1f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-486",
+      "sourceFile": "forex.rr_4055705612255282320.jpg",
+      "format": "JPG",
+      "sizeBytes": 10145,
+      "dimensions": "350x350",
+      "sha256Short": "58eb7ac27bbd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-487",
+      "sourceFile": "forex.rr_4055705612137806712.jpg",
+      "format": "JPG",
+      "sizeBytes": 12820,
+      "dimensions": "350x350",
+      "sha256Short": "672be49f1061",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-488",
+      "sourceFile": "forex.rr_4055705612121032791.jpg",
+      "format": "JPG",
+      "sizeBytes": 11169,
+      "dimensions": "350x350",
+      "sha256Short": "19c3dc5d9846",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-489",
+      "sourceFile": "forex.rr_4055628918862230803.jpg",
+      "format": "JPG",
+      "sizeBytes": 13073,
+      "dimensions": "350x350",
+      "sha256Short": "0e7f29a9d48e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-490",
+      "sourceFile": "forex.rr_4054452249757344866.jpg",
+      "format": "JPG",
+      "sizeBytes": 12115,
+      "dimensions": "350x350",
+      "sha256Short": "6a7640bd92ac",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-491",
+      "sourceFile": "forex.rr_4053720146467958120.jpg",
+      "format": "JPG",
+      "sizeBytes": 11115,
+      "dimensions": "350x350",
+      "sha256Short": "b1c7fa59e755",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-492",
+      "sourceFile": "forex.rr_4053718845520714427.jpg",
+      "format": "JPG",
+      "sizeBytes": 10642,
+      "dimensions": "350x350",
+      "sha256Short": "eb9c6ae9c3a4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-493",
+      "sourceFile": "forex.rr_4053718845503946877.jpg",
+      "format": "JPG",
+      "sizeBytes": 12881,
+      "dimensions": "350x350",
+      "sha256Short": "901de04b7940",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-494",
+      "sourceFile": "forex.rr_4052983538529688229.jpg",
+      "format": "JPG",
+      "sizeBytes": 9558,
+      "dimensions": "350x350",
+      "sha256Short": "8fdbf97f2f1a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-495",
+      "sourceFile": "forex.rr_4052983538504516109.jpg",
+      "format": "JPG",
+      "sizeBytes": 11094,
+      "dimensions": "350x350",
+      "sha256Short": "a8393d8db2ad",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-496",
+      "sourceFile": "forex.rr_4052983538521321620.jpg",
+      "format": "JPG",
+      "sizeBytes": 9980,
+      "dimensions": "350x350",
+      "sha256Short": "80be75fe95f3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-497",
+      "sourceFile": "forex.rr_4050595058729659047.jpg",
+      "format": "JPG",
+      "sizeBytes": 10839,
+      "dimensions": "350x350",
+      "sha256Short": "73aeb47c7164",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-498",
+      "sourceFile": "forex.rr_4050595059048426233.jpg",
+      "format": "JPG",
+      "sizeBytes": 12700,
+      "dimensions": "350x350",
+      "sha256Short": "98c768ceb87c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-499",
+      "sourceFile": "forex.rr_4050595058729642736.jpg",
+      "format": "JPG",
+      "sizeBytes": 10786,
+      "dimensions": "350x350",
+      "sha256Short": "4a94aad531f4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-500",
+      "sourceFile": "forex.rr_4050056736765235996.jpg",
+      "format": "JPG",
+      "sizeBytes": 11737,
+      "dimensions": "350x350",
+      "sha256Short": "01caff21d557",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-501",
+      "sourceFile": "forex.rr_4050056737033653211.jpg",
+      "format": "JPG",
+      "sizeBytes": 13340,
+      "dimensions": "350x350",
+      "sha256Short": "72f4155a4f5f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-502",
+      "sourceFile": "forex.rr_4046285501907893273.jpg",
+      "format": "JPG",
+      "sizeBytes": 18920,
+      "dimensions": "350x350",
+      "sha256Short": "3d144af4d915",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-503",
+      "sourceFile": "forex.rr_4046285502226653738.jpg",
+      "format": "JPG",
+      "sizeBytes": 18384,
+      "dimensions": "350x350",
+      "sha256Short": "707bfc693358",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-504",
+      "sourceFile": "forex.rr_4046285501589121229.jpg",
+      "format": "JPG",
+      "sizeBytes": 12717,
+      "dimensions": "350x350",
+      "sha256Short": "e9d7d35beaeb",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-505",
+      "sourceFile": "forex.rr_4046284062456325761.jpg",
+      "format": "JPG",
+      "sizeBytes": 11770,
+      "dimensions": "350x350",
+      "sha256Short": "33309acf4700",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-506",
+      "sourceFile": "forex.rr_4046284062817018706.jpg",
+      "format": "JPG",
+      "sizeBytes": 18965,
+      "dimensions": "350x350",
+      "sha256Short": "f7addca63df9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-507",
+      "sourceFile": "forex.rr_4046283517758802105.jpg",
+      "format": "JPG",
+      "sizeBytes": 13308,
+      "dimensions": "350x350",
+      "sha256Short": "3e8d22fafc74",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-508",
+      "sourceFile": "forex.rr_4045735132602108916.jpg",
+      "format": "JPG",
+      "sizeBytes": 13713,
+      "dimensions": "350x350",
+      "sha256Short": "23fa8fecdb1f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-509",
+      "sourceFile": "forex.rr_4045735132585367129.jpg",
+      "format": "JPG",
+      "sizeBytes": 12694,
+      "dimensions": "350x350",
+      "sha256Short": "9535ff1f3184",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-510",
+      "sourceFile": "forex.rr_4044204730095207285.jpg",
+      "format": "JPG",
+      "sizeBytes": 16853,
+      "dimensions": "350x350",
+      "sha256Short": "db708783a8eb",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-511",
+      "sourceFile": "forex.rr_4043512887137925768.jpg",
+      "format": "JPG",
+      "sizeBytes": 15744,
+      "dimensions": "350x350",
+      "sha256Short": "3b18dd4a456a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-512",
+      "sourceFile": "forex.rr_4040534160627759086.jpg",
+      "format": "JPG",
+      "sizeBytes": 15974,
+      "dimensions": "350x350",
+      "sha256Short": "60828e3ef265",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-513",
+      "sourceFile": "forex.rr_4040534160619355071.jpg",
+      "format": "JPG",
+      "sizeBytes": 12388,
+      "dimensions": "350x350",
+      "sha256Short": "4449ec1e969f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-514",
+      "sourceFile": "forex.rr_4039030765845044819.jpg",
+      "format": "JPG",
+      "sizeBytes": 11493,
+      "dimensions": "350x350",
+      "sha256Short": "3def77d166f0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-515",
+      "sourceFile": "forex.rr_4034069076456359147.jpg",
+      "format": "JPG",
+      "sizeBytes": 10357,
+      "dimensions": "350x350",
+      "sha256Short": "c50448bfef02",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-516",
+      "sourceFile": "forex.rr_4033374971187296355.jpg",
+      "format": "JPG",
+      "sizeBytes": 10771,
+      "dimensions": "350x350",
+      "sha256Short": "bb14030a593d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-517",
+      "sourceFile": "forex.rr_4033374970994297614.jpg",
+      "format": "JPG",
+      "sizeBytes": 8729,
+      "dimensions": "350x350",
+      "sha256Short": "12fb9287489f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-518",
+      "sourceFile": "forex.rr_4031097939229239048.jpg",
+      "format": "JPG",
+      "sizeBytes": 14254,
+      "dimensions": "350x350",
+      "sha256Short": "edbf2bd7e744",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-519",
+      "sourceFile": "forex.rr_4030079751028858961.jpg",
+      "format": "JPG",
+      "sizeBytes": 16412,
+      "dimensions": "350x350",
+      "sha256Short": "8d88ba4646dd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-520",
+      "sourceFile": "forex.rr_4030079750995249502.jpg",
+      "format": "JPG",
+      "sizeBytes": 11955,
+      "dimensions": "350x350",
+      "sha256Short": "a23f0b5a8da3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-521",
+      "sourceFile": "forex.rr_4030079751012060837.jpg",
+      "format": "JPG",
+      "sizeBytes": 13508,
+      "dimensions": "350x350",
+      "sha256Short": "e31b61ab381f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-522",
+      "sourceFile": "forex.rr_4028326065080499979.jpg",
+      "format": "JPG",
+      "sizeBytes": 10771,
+      "dimensions": "350x350",
+      "sha256Short": "67115192d4c3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-523",
+      "sourceFile": "forex.rr_4028326065080497860.jpg",
+      "format": "JPG",
+      "sizeBytes": 10743,
+      "dimensions": "350x350",
+      "sha256Short": "dc455b74507f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-524",
+      "sourceFile": "forex.rr_4027591498937750533.jpg",
+      "format": "JPG",
+      "sizeBytes": 8766,
+      "dimensions": "350x350",
+      "sha256Short": "6f811e3ee01f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-525",
+      "sourceFile": "forex.rr_4027591498837080534.jpg",
+      "format": "JPG",
+      "sizeBytes": 12895,
+      "dimensions": "350x350",
+      "sha256Short": "78afb00797b2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-526",
+      "sourceFile": "forex.rr_4026113125677859618.jpg",
+      "format": "JPG",
+      "sizeBytes": 9813,
+      "dimensions": "350x350",
+      "sha256Short": "38908b3c2218",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-527",
+      "sourceFile": "forex.rr_4024677671539656602.jpg",
+      "format": "JPG",
+      "sizeBytes": 8501,
+      "dimensions": "350x350",
+      "sha256Short": "b4d933b68f25",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-528",
+      "sourceFile": "forex.rr_4059528135288666453.jpg",
+      "format": "JPG",
+      "sizeBytes": 12888,
+      "dimensions": "350x350",
+      "sha256Short": "d456cbffa077",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-529",
+      "sourceFile": "forex.rr_4060969812473492948.jpg",
+      "format": "JPG",
+      "sizeBytes": 9479,
+      "dimensions": "350x350",
+      "sha256Short": "d8510b71c6c6",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-530",
+      "sourceFile": "forex.rr_4058688173928437126.jpg",
+      "format": "JPG",
+      "sizeBytes": 14292,
+      "dimensions": "350x350",
+      "sha256Short": "c48ea972ff76",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-531",
+      "sourceFile": "forex.rr_4058688174003921735.jpg",
+      "format": "JPG",
+      "sizeBytes": 11861,
+      "dimensions": "350x350",
+      "sha256Short": "7f58c83f0272",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-532",
+      "sourceFile": "forex.rr_4058688173903294938.jpg",
+      "format": "JPG",
+      "sizeBytes": 16390,
+      "dimensions": "350x350",
+      "sha256Short": "e03d72097357",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-533",
+      "sourceFile": "forex.rr_4058077526567780343.jpg",
+      "format": "JPG",
+      "sizeBytes": 10656,
+      "dimensions": "350x350",
+      "sha256Short": "ee60565b0141",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-534",
+      "sourceFile": "forex.rr_4058077526551030456.jpg",
+      "format": "JPG",
+      "sizeBytes": 9350,
+      "dimensions": "350x350",
+      "sha256Short": "e38a0e55826b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-535",
+      "sourceFile": "forex.rr_4058077526567811940.jpg",
+      "format": "JPG",
+      "sizeBytes": 10224,
+      "dimensions": "350x350",
+      "sha256Short": "72e8785346b0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-536",
+      "sourceFile": "forex_ammol_4057889823934904957.jpg",
+      "format": "JPG",
+      "sizeBytes": 10925,
+      "dimensions": "350x350",
+      "sha256Short": "835f71705d96",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-537",
+      "sourceFile": "forex_ammol_4057889827248171412.jpg",
+      "format": "JPG",
+      "sizeBytes": 8484,
+      "dimensions": "262x350",
+      "sha256Short": "0a4cdac97518",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-538",
+      "sourceFile": "fxprosignal4_4050172097659777069.webp",
+      "format": "WEBP",
+      "sizeBytes": 15248,
+      "dimensions": "350x350",
+      "sha256Short": "c40b3d111982",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-539",
+      "sourceFile": "fxprosignal4_4050172100998342919.webp",
+      "format": "WEBP",
+      "sizeBytes": 30041,
+      "dimensions": "500x281",
+      "sha256Short": "83af369b09bf",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-540",
+      "sourceFile": "fxprosignal4_4050172104412578007.webp",
+      "format": "WEBP",
+      "sizeBytes": 10945,
+      "dimensions": "350x350",
+      "sha256Short": "99e863b457ae",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-541",
+      "sourceFile": "fxprosignal4_4050172108111901452.webp",
+      "format": "WEBP",
+      "sizeBytes": 12209,
+      "dimensions": "350x350",
+      "sha256Short": "033e13114d97",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-542",
+      "sourceFile": "fxprosignal4_4050172111794601043.webp",
+      "format": "WEBP",
+      "sizeBytes": 10230,
+      "dimensions": "350x350",
+      "sha256Short": "c93644811cb5",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-543",
+      "sourceFile": "fxprosignal4_4050172114730505841.webp",
+      "format": "WEBP",
+      "sizeBytes": 14009,
+      "dimensions": "350x350",
+      "sha256Short": "3a1c206f511e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-544",
+      "sourceFile": "fxprosignal4_4050172119562540780.webp",
+      "format": "WEBP",
+      "sizeBytes": 8865,
+      "dimensions": "350x350",
+      "sha256Short": "0ed010a00fbd",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-545",
+      "sourceFile": "fxprosignal4_4050172123320633370.webp",
+      "format": "WEBP",
+      "sizeBytes": 11332,
+      "dimensions": "280x350",
+      "sha256Short": "6e17a8f19625",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-546",
+      "sourceFile": "goldhunter_ict_4050022202284951380.webp",
+      "format": "WEBP",
+      "sizeBytes": 11498,
+      "dimensions": "350x350",
+      "sha256Short": "5d3a7fe91f91",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-547",
+      "sourceFile": "goldhunter_ict_4047927522551765501.webp",
+      "format": "WEBP",
+      "sizeBytes": 12379,
+      "dimensions": "350x350",
+      "sha256Short": "a465b3b9e5c7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-548",
+      "sourceFile": "goldhunter_ict_4047927527819870182.webp",
+      "format": "WEBP",
+      "sizeBytes": 13193,
+      "dimensions": "350x350",
+      "sha256Short": "9958009a68cb",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-549",
+      "sourceFile": "goldhunter_ict_4047927534387988910.webp",
+      "format": "WEBP",
+      "sizeBytes": 12129,
+      "dimensions": "350x350",
+      "sha256Short": "b50e030bddf7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-550",
+      "sourceFile": "goldhunter_ict_4047927542449445966.webp",
+      "format": "WEBP",
+      "sizeBytes": 14241,
+      "dimensions": "350x350",
+      "sha256Short": "b360129b9160",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-551",
+      "sourceFile": "goldhunter_ict_4047927549907146827.webp",
+      "format": "WEBP",
+      "sizeBytes": 12669,
+      "dimensions": "350x350",
+      "sha256Short": "79c3eb4566d5",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-552",
+      "sourceFile": "goldhunter_ict_4047927555376430670.webp",
+      "format": "WEBP",
+      "sizeBytes": 12415,
+      "dimensions": "350x350",
+      "sha256Short": "51a48d4fbb1a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-553",
+      "sourceFile": "goldhunter_ict_4047927561961505255.webp",
+      "format": "WEBP",
+      "sizeBytes": 11273,
+      "dimensions": "350x350",
+      "sha256Short": "3b09e19e21f3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-554",
+      "sourceFile": "goldhunter_ict_4047927568882027210.webp",
+      "format": "WEBP",
+      "sizeBytes": 18713,
+      "dimensions": "262x350",
+      "sha256Short": "e4102041f91c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-555",
+      "sourceFile": "goldhunter_ict_4059515043407139268.webp",
+      "format": "WEBP",
+      "sizeBytes": 10934,
+      "dimensions": "350x350",
+      "sha256Short": "c3f33f50862c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-556",
+      "sourceFile": "horackchart_4059317273232612879.jpg",
+      "format": "JPG",
+      "sizeBytes": 11656,
+      "dimensions": "262x350",
+      "sha256Short": "5a773c3d9431",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-557",
+      "sourceFile": "horackchart_4061495612085075687.jpg",
+      "format": "JPG",
+      "sizeBytes": 13873,
+      "dimensions": "262x350",
+      "sha256Short": "cb4799d5d879",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-558",
+      "sourceFile": "ict__elite_4059619421071041718.jpg",
+      "format": "JPG",
+      "sizeBytes": 8658,
+      "dimensions": "350x350",
+      "sha256Short": "7453d6c4fb5b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-559",
+      "sourceFile": "idristabrizi.ig_4061308511163469378.jpg",
+      "format": "JPG",
+      "sizeBytes": 8080,
+      "dimensions": "350x350",
+      "sha256Short": "f6eca66ae97c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-560",
+      "sourceFile": "idristabrizi.ig_4061308520541826178.jpg",
+      "format": "JPG",
+      "sizeBytes": 10781,
+      "dimensions": "262x350",
+      "sha256Short": "6401493b50f7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-561",
+      "sourceFile": "idristabrizi.ig_4061308529047924527.jpg",
+      "format": "JPG",
+      "sizeBytes": 9081,
+      "dimensions": "262x350",
+      "sha256Short": "36082c43771f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-562",
+      "sourceFile": "idristabrizi.ig_4061308534467067258.jpg",
+      "format": "JPG",
+      "sizeBytes": 11160,
+      "dimensions": "262x350",
+      "sha256Short": "ed0e9b24a8ee",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-563",
+      "sourceFile": "idristabrizi.ig_4061308540422922533.jpg",
+      "format": "JPG",
+      "sizeBytes": 15045,
+      "dimensions": "262x350",
+      "sha256Short": "d3b4b32bfa47",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-564",
+      "sourceFile": "insane__rr_4056888114755770853.jpg",
+      "format": "JPG",
+      "sizeBytes": 8337,
+      "dimensions": "500x262",
+      "sha256Short": "d0158090416c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-565",
+      "sourceFile": "insane__rr_4056888115678473868.jpg",
+      "format": "JPG",
+      "sizeBytes": 9004,
+      "dimensions": "500x262",
+      "sha256Short": "8f272e5cf30f",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-566",
+      "sourceFile": "insane__rr_4056888115426841344.jpg",
+      "format": "JPG",
+      "sizeBytes": 8092,
+      "dimensions": "500x262",
+      "sha256Short": "5cfabcad65d3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-567",
+      "sourceFile": "insane__rr_4056888115955393817.jpg",
+      "format": "JPG",
+      "sizeBytes": 8165,
+      "dimensions": "500x262",
+      "sha256Short": "75d56defa43e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-568",
+      "sourceFile": "insane__rr_4059013401568227740.jpg",
+      "format": "JPG",
+      "sizeBytes": 8220,
+      "dimensions": "500x262",
+      "sha256Short": "4dfbb910bb07",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-569",
+      "sourceFile": "insane__rr_4059013401425491604.jpg",
+      "format": "JPG",
+      "sizeBytes": 7666,
+      "dimensions": "500x262",
+      "sha256Short": "02e9d9edabfa",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-570",
+      "sourceFile": "insane__rr_4059013403791162331.jpg",
+      "format": "JPG",
+      "sizeBytes": 6856,
+      "dimensions": "500x262",
+      "sha256Short": "c7987919ddf8",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-571",
+      "sourceFile": "insane__rr_4059013404076373539.jpg",
+      "format": "JPG",
+      "sizeBytes": 8471,
+      "dimensions": "500x262",
+      "sha256Short": "8ae8de57e330",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-572",
+      "sourceFile": "insane__rr_4059013403447300742.jpg",
+      "format": "JPG",
+      "sizeBytes": 9439,
+      "dimensions": "350x350",
+      "sha256Short": "8ff36dfdc636",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-573",
+      "sourceFile": "investalogy.in_4052395034562139856.webp",
+      "format": "WEBP",
+      "sizeBytes": 8981,
+      "dimensions": "500x262",
+      "sha256Short": "27ec534ae5b7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-574",
+      "sourceFile": "kitakafx_4051818542972514266.jpg",
+      "format": "JPG",
+      "sizeBytes": 21642,
+      "dimensions": "350x350",
+      "sha256Short": "400d8664ad32",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-575",
+      "sourceFile": "liquidity_poll_4047497260995848903.jpg",
+      "format": "JPG",
+      "sizeBytes": 11623,
+      "dimensions": "350x350",
+      "sha256Short": "d02a4f672a45",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-576",
+      "sourceFile": "liquidity_poll_4056922509759957696.jpg",
+      "format": "JPG",
+      "sizeBytes": 10841,
+      "dimensions": "500x265",
+      "sha256Short": "ce7502038098",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-577",
+      "sourceFile": "liquidityhunters56_4054952079113227476.jpg",
+      "format": "JPG",
+      "sizeBytes": 27049,
+      "dimensions": "483x350",
+      "sha256Short": "a2cbcc834da9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-578",
+      "sourceFile": "mahavirjain.diaries_4041997793017366598.jpg",
+      "format": "JPG",
+      "sizeBytes": 12130,
+      "dimensions": "500x262",
+      "sha256Short": "7b73c2edfb62",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-579",
+      "sourceFile": "manisha.fx_4059661335312868300.webp",
+      "format": "WEBP",
+      "sizeBytes": 15711,
+      "dimensions": "328x350",
+      "sha256Short": "cfd808b2eb92",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-580",
+      "sourceFile": "manisha.fx_4059656471598050735.webp",
+      "format": "WEBP",
+      "sizeBytes": 28625,
+      "dimensions": "479x350",
+      "sha256Short": "c884ef956763",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-581",
+      "sourceFile": "manisha.fx_4058985622444424676.webp",
+      "format": "WEBP",
+      "sizeBytes": 26431,
+      "dimensions": "474x350",
+      "sha256Short": "446ac5768c0c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-582",
+      "sourceFile": "manisha.fx_4058186546228308645.webp",
+      "format": "WEBP",
+      "sizeBytes": 18290,
+      "dimensions": "336x350",
+      "sha256Short": "4c0ef0f49381",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-583",
+      "sourceFile": "manisha.fx_4058185500512789607.webp",
+      "format": "WEBP",
+      "sizeBytes": 18644,
+      "dimensions": "333x350",
+      "sha256Short": "f1cf2fdbc3c5",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-584",
+      "sourceFile": "manisha.fx_4058188426342013015.webp",
+      "format": "WEBP",
+      "sizeBytes": 15186,
+      "dimensions": "263x350",
+      "sha256Short": "68ca1d7529d3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-585",
+      "sourceFile": "manisha.fx_4060397460335777331.webp",
+      "format": "WEBP",
+      "sizeBytes": 29341,
+      "dimensions": "486x350",
+      "sha256Short": "510e93246258",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-586",
+      "sourceFile": "manisha.fx_4060397460335777331 (1).webp",
+      "format": "WEBP",
+      "sizeBytes": 25495,
+      "dimensions": "486x350",
+      "sha256Short": "35bbc7faf8ab",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-587",
+      "sourceFile": "manisha.fx_4060396325600446339.webp",
+      "format": "WEBP",
+      "sizeBytes": 25860,
+      "dimensions": "485x350",
+      "sha256Short": "d9d50720317e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-588",
+      "sourceFile": "manisha.fx_4060396325600446339 (1).webp",
+      "format": "WEBP",
+      "sizeBytes": 28675,
+      "dimensions": "486x350",
+      "sha256Short": "bae7fe8aa056",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-589",
+      "sourceFile": "manisha.fx_4060987757017077452.webp",
+      "format": "WEBP",
+      "sizeBytes": 25716,
+      "dimensions": "484x350",
+      "sha256Short": "5900889ab3cb",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-590",
+      "sourceFile": "manisha.fx_4059657921107525836.webp",
+      "format": "WEBP",
+      "sizeBytes": 27929,
+      "dimensions": "480x350",
+      "sha256Short": "4ac7b9e1bf0c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-591",
+      "sourceFile": "manisha.fx_4060380686005373454.webp",
+      "format": "WEBP",
+      "sizeBytes": 26394,
+      "dimensions": "474x350",
+      "sha256Short": "57f27ab66b6a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-592",
+      "sourceFile": "manisha.fx_4060380686005373454 (1).webp",
+      "format": "WEBP",
+      "sizeBytes": 23108,
+      "dimensions": "486x350",
+      "sha256Short": "40b9195d339e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-593",
+      "sourceFile": "manisha.fx_4059660254004443923.webp",
+      "format": "WEBP",
+      "sizeBytes": 27923,
+      "dimensions": "486x350",
+      "sha256Short": "9fe364e249da",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-594",
+      "sourceFile": "mr_vix_75_4059445747891202708.jpg",
+      "format": "JPG",
+      "sizeBytes": 9348,
+      "dimensions": "500x262",
+      "sha256Short": "b6c2a993f43c",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-595",
+      "sourceFile": "naddufx1122_4061458124553416871.jpg",
+      "format": "JPG",
+      "sizeBytes": 7334,
+      "dimensions": "500x275",
+      "sha256Short": "4c2d1f6df6b4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-596",
+      "sourceFile": "primevisionfx_4060097331767468279.webp",
+      "format": "WEBP",
+      "sizeBytes": 10674,
+      "dimensions": "280x350",
+      "sha256Short": "06aa324ee515",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-597",
+      "sourceFile": "primevisionfx_4060097334535617267.webp",
+      "format": "WEBP",
+      "sizeBytes": 9480,
+      "dimensions": "280x350",
+      "sha256Short": "2b74224aebc3",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-598",
+      "sourceFile": "primevisionfx_4060097340038561560.webp",
+      "format": "WEBP",
+      "sizeBytes": 8789,
+      "dimensions": "280x350",
+      "sha256Short": "1ed81bf9e72b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-599",
+      "sourceFile": "primevisionfx_4060097344727788424.webp",
+      "format": "WEBP",
+      "sizeBytes": 9264,
+      "dimensions": "280x350",
+      "sha256Short": "fe02635ca1d2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-600",
+      "sourceFile": "primevisionfx_4060097349215628765.webp",
+      "format": "WEBP",
+      "sizeBytes": 9207,
+      "dimensions": "280x350",
+      "sha256Short": "c896dff38639",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-601",
+      "sourceFile": "primevisionfx_4060097354274086337.webp",
+      "format": "WEBP",
+      "sizeBytes": 9783,
+      "dimensions": "280x350",
+      "sha256Short": "135f2a561e44",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-602",
+      "sourceFile": "primevisionfx_4060738982768596841.webp",
+      "format": "WEBP",
+      "sizeBytes": 10543,
+      "dimensions": "280x350",
+      "sha256Short": "93748c0e2331",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-603",
+      "sourceFile": "primevisionfx_4060738984001873067.webp",
+      "format": "WEBP",
+      "sizeBytes": 10355,
+      "dimensions": "280x350",
+      "sha256Short": "441a45e29288",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-604",
+      "sourceFile": "primevisionfx_4060738996526031385.webp",
+      "format": "WEBP",
+      "sizeBytes": 11016,
+      "dimensions": "280x350",
+      "sha256Short": "3b7b75504e51",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-605",
+      "sourceFile": "primevisionfx_4060738999051087857.webp",
+      "format": "WEBP",
+      "sizeBytes": 11744,
+      "dimensions": "280x350",
+      "sha256Short": "298b392e364b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-606",
+      "sourceFile": "scalping_lab_4061572842427565519.jpg",
+      "format": "JPG",
+      "sizeBytes": 10165,
+      "dimensions": "350x350",
+      "sha256Short": "73463b290386",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-607",
+      "sourceFile": "scalping_lab_4061572842427565519 (1).jpg",
+      "format": "JPG",
+      "sizeBytes": 12369,
+      "dimensions": "368x350",
+      "sha256Short": "ba23929cb52a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-608",
+      "sourceFile": "scalping_lab_4060140675600230033.jpg",
+      "format": "JPG",
+      "sizeBytes": 11610,
+      "dimensions": "368x350",
+      "sha256Short": "af51bc24f1f4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-609",
+      "sourceFile": "skylinetradersclub_4059565474846509560.jpg",
+      "format": "JPG",
+      "sizeBytes": 20639,
+      "dimensions": "350x350",
+      "sha256Short": "75a062fbe9ed",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-610",
+      "sourceFile": "smc_elite_hub_4051058270104881715.webp",
+      "format": "WEBP",
+      "sizeBytes": 10006,
+      "dimensions": "350x350",
+      "sha256Short": "93808c366ac2",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-611",
+      "sourceFile": "smcgoldexpert08_4051787151250354286.webp",
+      "format": "WEBP",
+      "sizeBytes": 11149,
+      "dimensions": "286x350",
+      "sha256Short": "528bb27e3190",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-612",
+      "sourceFile": "some_icy_tea_4052157982400935173.jpg",
+      "format": "JPG",
+      "sizeBytes": 12853,
+      "dimensions": "388x350",
+      "sha256Short": "69f74c2492a7",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-613",
+      "sourceFile": "technical__chart_4060244251042450139.jpg",
+      "format": "JPG",
+      "sizeBytes": 14118,
+      "dimensions": "262x350",
+      "sha256Short": "756311ca0333",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-614",
+      "sourceFile": "tradefinx_4059275846754621484.jpg",
+      "format": "JPG",
+      "sizeBytes": 9926,
+      "dimensions": "350x350",
+      "sha256Short": "7b879b3e7b6d",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-615",
+      "sourceFile": "tradefinx_4060773347298955684.jpg",
+      "format": "JPG",
+      "sizeBytes": 11960,
+      "dimensions": "350x350",
+      "sha256Short": "ae1eb0f01132",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-616",
+      "sourceFile": "tradefinx_4059983820173361350.jpg",
+      "format": "JPG",
+      "sizeBytes": 11562,
+      "dimensions": "350x350",
+      "sha256Short": "aca156c562c4",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-617",
+      "sourceFile": "tradefinx_4057818297434077476.jpg",
+      "format": "JPG",
+      "sizeBytes": 14006,
+      "dimensions": "280x350",
+      "sha256Short": "108871df8ca5",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-618",
+      "sourceFile": "traderdost_4056749127553723834.jpg",
+      "format": "JPG",
+      "sizeBytes": 12573,
+      "dimensions": "350x350",
+      "sha256Short": "4a7a7ea724da",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-619",
+      "sourceFile": "traderdost_4056749128644157726.jpg",
+      "format": "JPG",
+      "sizeBytes": 14462,
+      "dimensions": "280x350",
+      "sha256Short": "2ecc2328933e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-620",
+      "sourceFile": "traderdost_4056749129264817344.jpg",
+      "format": "JPG",
+      "sizeBytes": 14681,
+      "dimensions": "280x350",
+      "sha256Short": "8e7a2ac3f3cc",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-621",
+      "sourceFile": "trading_ninjafx_4057828664110757946.jpg",
+      "format": "JPG",
+      "sizeBytes": 8967,
+      "dimensions": "262x350",
+      "sha256Short": "173dc69457b0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-622",
+      "sourceFile": "tseng_trades.10_4061205305833921324.webp",
+      "format": "WEBP",
+      "sizeBytes": 8987,
+      "dimensions": "262x350",
+      "sha256Short": "a45498a41678",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-623",
+      "sourceFile": "tseng_trades.10_4061205308325410927.webp",
+      "format": "WEBP",
+      "sizeBytes": 8679,
+      "dimensions": "262x350",
+      "sha256Short": "93f8c2764788",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-624",
+      "sourceFile": "tseng_trades.10_4061205310833641499.webp",
+      "format": "WEBP",
+      "sizeBytes": 8032,
+      "dimensions": "350x350",
+      "sha256Short": "34cf243f0da0",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-625",
+      "sourceFile": "tseng_trades.10_4061205312360198773.webp",
+      "format": "WEBP",
+      "sizeBytes": 11306,
+      "dimensions": "262x350",
+      "sha256Short": "7819119f964e",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-626",
+      "sourceFile": "tseng_trades.10_4061205315103358709.webp",
+      "format": "WEBP",
+      "sizeBytes": 8817,
+      "dimensions": "262x350",
+      "sha256Short": "d2f136e08538",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-627",
+      "sourceFile": "tseng_trades.10_4061205318232249007.webp",
+      "format": "WEBP",
+      "sizeBytes": 10205,
+      "dimensions": "262x350",
+      "sha256Short": "e3b59b535093",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-628",
+      "sourceFile": "tseng_trades.10_4061205321529102888.webp",
+      "format": "WEBP",
+      "sizeBytes": 9242,
+      "dimensions": "262x350",
+      "sha256Short": "70975457265a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-629",
+      "sourceFile": "ubiforex_4061423589545895953.jpg",
+      "format": "JPG",
+      "sizeBytes": 11462,
+      "dimensions": "350x350",
+      "sha256Short": "b7f544e87af9",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-630",
+      "sourceFile": "xaurecon_4058764997163537262.jpg",
+      "format": "JPG",
+      "sizeBytes": 9818,
+      "dimensions": "350x350",
+      "sha256Short": "d1fef8e9cb0a",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-631",
+      "sourceFile": "zoom_trader_4060660839540743924.jpg",
+      "format": "JPG",
+      "sizeBytes": 9772,
+      "dimensions": "296x350",
+      "sha256Short": "5413351cf350",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-632",
+      "sourceFile": "zoom_trader_4051327350590934358.jpg",
+      "format": "JPG",
+      "sizeBytes": 10078,
+      "dimensions": "296x350",
+      "sha256Short": "f86d2cef065b",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-633",
+      "sourceFile": "zoom_trader_4059230923586605408.jpg",
+      "format": "JPG",
+      "sizeBytes": 9428,
+      "dimensions": "296x350",
+      "sha256Short": "6fc31348af21",
+      "duplicateOf": null,
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-634",
+      "sourceFile": "beyondthecandles__4055199341064076441.jpg",
+      "format": "JPG",
+      "sizeBytes": 11017,
+      "dimensions": "350x350",
+      "sha256Short": "26e20f12dd6c",
+      "duplicateOf": "BTC-022",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-635",
+      "sourceFile": "forex.rr_4051238933467581603.jpg",
+      "format": "JPG",
+      "sizeBytes": 16209,
+      "dimensions": "350x350",
+      "sha256Short": "ef667165d872",
+      "duplicateOf": "BTC-114",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-636",
+      "sourceFile": "forex.rr_4047102868351692351.jpg",
+      "format": "JPG",
+      "sizeBytes": 16209,
+      "dimensions": "350x350",
+      "sha256Short": "ef667165d872",
+      "duplicateOf": "BTC-114",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-637",
+      "sourceFile": "forex.rr_4054453851645901944.jpg",
+      "format": "JPG",
+      "sizeBytes": 10600,
+      "dimensions": "350x350",
+      "sha256Short": "a6a1e255e011",
+      "duplicateOf": "BTC-298",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-638",
+      "sourceFile": "forex.rr_4044204748701087313.jpg",
+      "format": "JPG",
+      "sizeBytes": 11262,
+      "dimensions": "350x350",
+      "sha256Short": "66a983bacb14",
+      "duplicateOf": "BTC-304",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-639",
+      "sourceFile": "forex.rr_4044204757995559172.jpg",
+      "format": "JPG",
+      "sizeBytes": 12974,
+      "dimensions": "350x350",
+      "sha256Short": "7da1455613d7",
+      "duplicateOf": "BTC-195",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-640",
+      "sourceFile": "forex.rr_4044204773027874389.jpg",
+      "format": "JPG",
+      "sizeBytes": 11416,
+      "dimensions": "350x350",
+      "sha256Short": "f5fec81efa7f",
+      "duplicateOf": "BTC-198",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-641",
+      "sourceFile": "forex.rr_4038439569057764990.jpg",
+      "format": "JPG",
+      "sizeBytes": 10600,
+      "dimensions": "350x350",
+      "sha256Short": "a6a1e255e011",
+      "duplicateOf": "BTC-298",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-642",
+      "sourceFile": "forex.rr_4035424998252437458.jpg",
+      "format": "JPG",
+      "sizeBytes": 12979,
+      "dimensions": "350x350",
+      "sha256Short": "e457840ef60d",
+      "duplicateOf": "BTC-357",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-643",
+      "sourceFile": "forex.rr_4033374971002722931.jpg",
+      "format": "JPG",
+      "sizeBytes": 10600,
+      "dimensions": "350x350",
+      "sha256Short": "a6a1e255e011",
+      "duplicateOf": "BTC-298",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-644",
+      "sourceFile": "forex.rr_4031097939229213009.jpg",
+      "format": "JPG",
+      "sizeBytes": 10246,
+      "dimensions": "350x350",
+      "sha256Short": "8e22ba419277",
+      "duplicateOf": "BTC-283",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-645",
+      "sourceFile": "forex.rr_4046284062456294622.jpg",
+      "format": "JPG",
+      "sizeBytes": 11555,
+      "dimensions": "350x350",
+      "sha256Short": "1e127c10ef21",
+      "duplicateOf": "BTC-371",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-646",
+      "sourceFile": "forex.rr_4043512887213385488.jpg",
+      "format": "JPG",
+      "sizeBytes": 13205,
+      "dimensions": "350x350",
+      "sha256Short": "2ba273ac59bd",
+      "duplicateOf": "BTC-199",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-647",
+      "sourceFile": "forex.rr_4038439569074489656.jpg",
+      "format": "JPG",
+      "sizeBytes": 15638,
+      "dimensions": "350x350",
+      "sha256Short": "68b0e78679fe",
+      "duplicateOf": "BTC-398",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-648",
+      "sourceFile": "forex.rr_4034069076615747399.jpg",
+      "format": "JPG",
+      "sizeBytes": 9398,
+      "dimensions": "350x350",
+      "sha256Short": "1fe7bd7cd918",
+      "duplicateOf": "BTC-400",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-649",
+      "sourceFile": "forex.rr_4034069076640884911.jpg",
+      "format": "JPG",
+      "sizeBytes": 15043,
+      "dimensions": "350x350",
+      "sha256Short": "034b55f55e6c",
+      "duplicateOf": "BTC-385",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-650",
+      "sourceFile": "forex.rr_4033374970985953420.jpg",
+      "format": "JPG",
+      "sizeBytes": 9485,
+      "dimensions": "350x350",
+      "sha256Short": "d9e59a53b4d5",
+      "duplicateOf": "BTC-178",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-651",
+      "sourceFile": "forex.rr_4033374970994352581.jpg",
+      "format": "JPG",
+      "sizeBytes": 10224,
+      "dimensions": "350x350",
+      "sha256Short": "90366190024e",
+      "duplicateOf": "BTC-280",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-652",
+      "sourceFile": "forex.rr_4031097939271215943.jpg",
+      "format": "JPG",
+      "sizeBytes": 10577,
+      "dimensions": "350x350",
+      "sha256Short": "3be3b73fbc45",
+      "duplicateOf": "BTC-412",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-653",
+      "sourceFile": "forex.rr_4028326065097261620.jpg",
+      "format": "JPG",
+      "sizeBytes": 9875,
+      "dimensions": "350x350",
+      "sha256Short": "4da321f0c906",
+      "duplicateOf": "BTC-410",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-654",
+      "sourceFile": "forex.rr_4026113125686311959.jpg",
+      "format": "JPG",
+      "sizeBytes": 10091,
+      "dimensions": "350x350",
+      "sha256Short": "dfe7437c3566",
+      "duplicateOf": "BTC-404",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-655",
+      "sourceFile": "forex.rr_4026113125694697804.jpg",
+      "format": "JPG",
+      "sizeBytes": 9780,
+      "dimensions": "350x350",
+      "sha256Short": "11187d6a0601",
+      "duplicateOf": "BTC-409",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-656",
+      "sourceFile": "forex.rr_4055628919004799740.jpg",
+      "format": "JPG",
+      "sizeBytes": 10600,
+      "dimensions": "350x350",
+      "sha256Short": "a6a1e255e011",
+      "duplicateOf": "BTC-298",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-657",
+      "sourceFile": "forex.rr_4050595058729665759.jpg",
+      "format": "JPG",
+      "sizeBytes": 10600,
+      "dimensions": "350x350",
+      "sha256Short": "a6a1e255e011",
+      "duplicateOf": "BTC-298",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-658",
+      "sourceFile": "forex.rr_4046285501572365317.jpg",
+      "format": "JPG",
+      "sizeBytes": 10787,
+      "dimensions": "350x350",
+      "sha256Short": "386dfe10f23b",
+      "duplicateOf": "BTC-421",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-659",
+      "sourceFile": "forex.rr_4046283518387981896.jpg",
+      "format": "JPG",
+      "sizeBytes": 9769,
+      "dimensions": "350x350",
+      "sha256Short": "898e3c44b820",
+      "duplicateOf": "BTC-423",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-660",
+      "sourceFile": "forex.rr_4044204702060323486.jpg",
+      "format": "JPG",
+      "sizeBytes": 14475,
+      "dimensions": "350x350",
+      "sha256Short": "74d1b15a178e",
+      "duplicateOf": "BTC-303",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-661",
+      "sourceFile": "forex.rr_4044204711816462196.jpg",
+      "format": "JPG",
+      "sizeBytes": 15870,
+      "dimensions": "350x350",
+      "sha256Short": "df853383c42f",
+      "duplicateOf": "BTC-194",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-662",
+      "sourceFile": "forex.rr_4043512887095967792.jpg",
+      "format": "JPG",
+      "sizeBytes": 14022,
+      "dimensions": "350x350",
+      "sha256Short": "53e197baf07e",
+      "duplicateOf": "BTC-197",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-663",
+      "sourceFile": "forex.rr_4039878266819040490.jpg",
+      "format": "JPG",
+      "sizeBytes": 11388,
+      "dimensions": "350x350",
+      "sha256Short": "dfc4be4cac2b",
+      "duplicateOf": "BTC-379",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-664",
+      "sourceFile": "forex.rr_4038439569108056429.jpg",
+      "format": "JPG",
+      "sizeBytes": 10022,
+      "dimensions": "350x350",
+      "sha256Short": "11bf410a45aa",
+      "duplicateOf": "BTC-285",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-665",
+      "sourceFile": "forex.rr_4034069076464721202.jpg",
+      "format": "JPG",
+      "sizeBytes": 10255,
+      "dimensions": "350x350",
+      "sha256Short": "bb7f728fdb76",
+      "duplicateOf": "BTC-449",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-666",
+      "sourceFile": "forex.rr_4030079751037214209.jpg",
+      "format": "JPG",
+      "sizeBytes": 15043,
+      "dimensions": "350x350",
+      "sha256Short": "034b55f55e6c",
+      "duplicateOf": "BTC-385",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-667",
+      "sourceFile": "forex.rr_4027591498946122369.jpg",
+      "format": "JPG",
+      "sizeBytes": 10803,
+      "dimensions": "350x350",
+      "sha256Short": "a37d171b3bcf",
+      "duplicateOf": "BTC-044",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-668",
+      "sourceFile": "forex.rr_4055705612129466742.jpg",
+      "format": "JPG",
+      "sizeBytes": 16209,
+      "dimensions": "350x350",
+      "sha256Short": "ef667165d872",
+      "duplicateOf": "BTC-114",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-669",
+      "sourceFile": "forex.rr_4046285501664602153.jpg",
+      "format": "JPG",
+      "sizeBytes": 10969,
+      "dimensions": "350x350",
+      "sha256Short": "a8c930fa2e00",
+      "duplicateOf": "BTC-201",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-670",
+      "sourceFile": "forex.rr_4045735132576996209.jpg",
+      "format": "JPG",
+      "sizeBytes": 16246,
+      "dimensions": "350x350",
+      "sha256Short": "4232c8ffcef8",
+      "duplicateOf": "BTC-193",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-671",
+      "sourceFile": "forex.rr_4045735132451167825.jpg",
+      "format": "JPG",
+      "sizeBytes": 11783,
+      "dimensions": "350x350",
+      "sha256Short": "93226e7d0d94",
+      "duplicateOf": "BTC-297",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-672",
+      "sourceFile": "forex.rr_4039030765777930353.jpg",
+      "format": "JPG",
+      "sizeBytes": 11299,
+      "dimensions": "350x350",
+      "sha256Short": "cc557aa731ef",
+      "duplicateOf": "BTC-399",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-673",
+      "sourceFile": "forex.rr_4039029650638322895.jpg",
+      "format": "JPG",
+      "sizeBytes": 11770,
+      "dimensions": "350x350",
+      "sha256Short": "33309acf4700",
+      "duplicateOf": "BTC-505",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-674",
+      "sourceFile": "forex.rr_4035424998067883178.jpg",
+      "format": "JPG",
+      "sizeBytes": 9233,
+      "dimensions": "350x350",
+      "sha256Short": "efe5cdd598f8",
+      "duplicateOf": "BTC-380",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-675",
+      "sourceFile": "forex.rr_4034069076724793937.jpg",
+      "format": "JPG",
+      "sizeBytes": 10333,
+      "dimensions": "350x350",
+      "sha256Short": "c89e01b9786e",
+      "duplicateOf": "BTC-359",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-676",
+      "sourceFile": "forex.rr_4031097939237650697.jpg",
+      "format": "JPG",
+      "sizeBytes": 10300,
+      "dimensions": "350x350",
+      "sha256Short": "dcee13791911",
+      "duplicateOf": "BTC-454",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-677",
+      "sourceFile": "forex.rr_4028326065088887015.jpg",
+      "format": "JPG",
+      "sizeBytes": 9914,
+      "dimensions": "350x350",
+      "sha256Short": "c2a8d0d5e94e",
+      "duplicateOf": "BTC-416",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-678",
+      "sourceFile": "forex.rr_4026113125703040414.jpg",
+      "format": "JPG",
+      "sizeBytes": 13386,
+      "dimensions": "350x350",
+      "sha256Short": "6b0c9469db90",
+      "duplicateOf": "BTC-405",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-679",
+      "sourceFile": "manisha.fx_4059656471598050735 (1).webp",
+      "format": "WEBP",
+      "sizeBytes": 28625,
+      "dimensions": "479x350",
+      "sha256Short": "c884ef956763",
+      "duplicateOf": "BTC-580",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-680",
+      "sourceFile": "manisha.fx_4060989543975049241.webp",
+      "format": "WEBP",
+      "sizeBytes": 25495,
+      "dimensions": "486x350",
+      "sha256Short": "35bbc7faf8ab",
+      "duplicateOf": "BTC-586",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-681",
+      "sourceFile": "manisha.fx_4060398814307509044.webp",
+      "format": "WEBP",
+      "sizeBytes": 25860,
+      "dimensions": "485x350",
+      "sha256Short": "d9d50720317e",
+      "duplicateOf": "BTC-587",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-682",
+      "sourceFile": "manisha.fx_4059659058527303615.webp",
+      "format": "WEBP",
+      "sizeBytes": 23108,
+      "dimensions": "486x350",
+      "sha256Short": "40b9195d339e",
+      "duplicateOf": "BTC-592",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-683",
+      "sourceFile": "skylinetradersclub_4055097514631988568.jpg",
+      "format": "JPG",
+      "sizeBytes": 12369,
+      "dimensions": "368x350",
+      "sha256Short": "ba23929cb52a",
+      "duplicateOf": "BTC-607",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "imageId": "BTC-684",
+      "sourceFile": "xaurecon_4058764997163537262 (1).jpg",
+      "format": "JPG",
+      "sizeBytes": 11462,
+      "dimensions": "350x350",
+      "sha256Short": "b7f544e87af9",
+      "duplicateOf": "BTC-629",
+      "status": "NEEDS_REVIEW"
     }
   ]
 }

@@ -1,13 +1,19 @@
-<?xml version="1.0" encoding="utf-8"?><!--
-   Sample backup rules file; uncomment and customize as necessary.
-   See https://developer.android.com/guide/topics/data/autobackup
-   for details.
-   Note: This file is ignored for devices older than API 31
-   See https://developer.android.com/about/versions/12/backup-restore
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Explicit backup policy (replaces the stock sample file).
+
+    Decision: user-generated study data (reading progress, bookmarks, trade
+    journal, quiz history, custom strategies, chart annotations) is backed up
+    so it survives device changes and reinstalls. This data is personal but
+    non-sensitive: it contains no credentials or payment data.
+    If privacy requirements change, exclude the database domain instead:
+    <exclude domain="database" path="beyond_the_candles.db"/>
+    See https://developer.android.com/guide/topics/data/autobackup
+    for details.
+    Note: This file is ignored for devices older than API 31.
 -->
 <full-backup-content>
-    <!--
-   <include domain="sharedpref" path="."/>
-   <exclude domain="sharedpref" path="device.xml"/>
--->
+    <include domain="database" path="."/>
+    <include domain="sharedpref" path="."/>
+    <include domain="file" path="datastore"/>
 </full-backup-content>
