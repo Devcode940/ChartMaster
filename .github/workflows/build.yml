@@ -9,6 +9,9 @@ jobs:
   build:
     name: Lint, assemble, unit tests
     runs-on: ubuntu-latest
+    env:
+      ANDROID_HOME: ${{ runner.temp }}/android-sdk
+      ANDROID_SDK_ROOT: ${{ runner.temp }}/android-sdk
     steps:
       - uses: actions/checkout@v4
 
@@ -17,10 +20,43 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
+      - name: Set up Android SDK
+        run: |
+          set -euo pipefail
+          SDK_ROOT="$ANDROID_HOME"
+          mkdir -p "$SDK_ROOT/cmdline-tools"
+          # Official Android command-line tools (stable, well-known build).
+          CMDLINE_URL="https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip"
+          curl -fsSL "$CMDLINE_URL" -o /tmp/cmdline-tools.zip
+          unzip -q /tmp/cmdline-tools.zip -d /tmp/cmdline-tools
+          mv /tmp/cmdline-tools/cmdline-tools "$SDK_ROOT/cmdline-tools/latest"
+          export PATH="$SDK_ROOT/cmdline-tools/latest/bin:$PATH"
+          # Accept all SDK licenses so AGP can auto-fetch any missing component.
+          yes | sdkmanager --licenses > /dev/null
+          # Install the platform + build-tools the app compiles against (compileSdk 37).
+          sdkmanager "platform-tools" "platforms;android-37" "build-tools;37.0.0"
 
-      - name: Run lint, assemble debug, and unit tests
-        run: ./gradlew lint assembleDebug testDebugUnitTest --no-daemon
+      - name: Generate debug keystore
+        run: |
+          # app/build.gradle.kts points the debug signing config at ${rootDir}/debug.keystore.
+          # Create it with the standard debug credentials if it is not already present.
+          if [ ! -f debug.keystore ]; then
+            keytool -genkeypair -v \
+              -keystore debug.keystore \
+              -alias androiddebugkey \
+              -storepass android -keypass android \
+              -keyalg RSA -keysize 2048 -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+
+      - name: Run lint
+        run: ./gradlew lint --no-daemon --stacktrace
+
+      - name: Assemble debug
+        run: ./gradlew assembleDebug --no-daemon --stacktrace
+
+      - name: Run unit tests
+        run: ./gradlew testDebugUnitTest --no-daemon --stacktrace
 
       - name: Upload debug APK
         if: always()
