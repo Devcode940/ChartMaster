@@ -6,7 +6,7 @@ Generate the seed pipeline artifacts from an extraction report:
      Android resource name.
   2. Rewrite app/src/main/assets/source_manifest.json with the full collection
      (existing records + new extracted records, duplicates marked via duplicateOf).
-  3. Emit app/src/main/java/com/aistudio/chartmaster/data/TextbookSeedBatch3.kt
+  3. Emit app/src/main/java/com/devcode/chartmaster/data/TextbookSeedBatch3.kt
      with one TextbookLessonEntity per unique new image, initially NEEDS_REVIEW.
 
 Usage:
@@ -32,7 +32,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 MANIFEST_PATH = REPO_ROOT / "app" / "src" / "main" / "assets" / "source_manifest.json"
 DRAWABLE_DIR = REPO_ROOT / "app" / "src" / "main" / "res" / "drawable"
 SEED_BATCH_PATH = (
-    REPO_ROOT / "app" / "src" / "main" / "java" / "com" / "aistudio" / "chartmaster"
+    REPO_ROOT / "app" / "src" / "main" / "java" / "com" / "devcode" / "chartmaster"
     / "data" / "TextbookSeedBatch3.kt"
 )
 
@@ -173,11 +173,11 @@ def main() -> int:
 
     # 3. Emit the seed batch Kotlin file.
     lines = [
-        "package com.aistudio.chartmaster.data",
+        "package com.devcode.chartmaster.data",
         "",
-        "import com.aistudio.chartmaster.R",
-        "import com.aistudio.chartmaster.data.db.ReviewStatus",
-        "import com.aistudio.chartmaster.data.db.TextbookLessonEntity",
+        "import com.devcode.chartmaster.R",
+        "import com.devcode.chartmaster.data.db.ReviewStatus",
+        "import com.devcode.chartmaster.data.db.TextbookLessonEntity",
         "",
         "/**",
         " * Batch 3: charts auto-imported from the chart-library PDF extraction",

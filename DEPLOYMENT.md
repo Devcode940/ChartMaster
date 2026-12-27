@@ -23,7 +23,7 @@ until it is in place.
 ### 2.1 Create the app in the Firebase console
 
 1. In the [Firebase console](https://console.firebase.google.com/), open your project.
-2. Add an **Android** app with package name `com.aistudio.chartmaster.kqzmpw`
+2. Add an **Android** app with package name `com.devcode.chartmaster`
    (the `applicationId` in `app/build.gradle.kts`).
 3. Download `google-services.json` and place it at **`app/google-services.json`**.
    This file is per-project and per-app — do not copy it between projects.
@@ -45,7 +45,7 @@ until it is in place.
   `app/src/main/res/values/firebase_applet_config.xml`.
   - Create a reCAPTCHA v2 **site key** in the Firebase console (App Check > reCAPTCHA
     provider) and put it in that resource.
-  - Add the app's **package name** (`com.aistudio.chartmaster.kqzmpw`) to the site
+  - Add the app's **package name** (`com.devcode.chartmaster`) to the site
     key's allowed domains/list so attestation passes for your app.
 - **Debug builds** install the debug provider and accept a debug token passed via the
   launch-intent extra `FIREBASE_APPCHECK_DEBUG_TOKEN` (see `AppCheckInit.kt`). This is
@@ -159,7 +159,7 @@ versionName = "1.0"
 
 ### Other channels
 
-- For direct APK distribution (e.g. AI Studio preview), the signed
+- For direct APK distribution (e.g. local preview), the signed
   `app-release.apk` from §4 is the artifact to share. Users must allow installs from
   unknown sources.
 
@@ -186,7 +186,7 @@ before the Gradle step).
 - [ ] `./gradlew lint testDebugUnitTest` passes.
 - [ ] `google-services.json` matches the target Firebase project and applicationId.
 - [ ] reCAPTCHA site key is set in `firebase_applet_config.xml` and its allowed
-      domain/package list includes `com.aistudio.chartmaster.kqzmpw`.
+      domain/package list includes `com.devcode.chartmaster`.
 - [ ] AI Logic is enabled in the Firebase console and the model IDs in
       `app/build.gradle.kts` are current and available in the region.
 - [ ] Release keystore env vars are set (and keystore is not committed).

@@ -29,7 +29,7 @@ a trade journal, strategy builder, and a multimodal AI chart tutor.
 ## Architecture
 
 ```
-app/src/main/java/com/aistudio/chartmaster/
+app/src/main/java/com/devcode/chartmaster/
 ├── ai/                  Firebase AI + App Check wiring (ChartTutorViewModel, AppCheckInit)
 ├── data/
 │   ├── db/              Room entities, DAOs, repository, database + migrations
