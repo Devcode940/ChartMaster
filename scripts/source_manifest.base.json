@@ -1,0 +1,219 @@
+{
+  "project": "Beyond the Candles \u2014 Forex Learning Library",
+  "targetCollectionEstimate": 682,
+  "availableInWorkspace": 21,
+  "remainingAwaitingUpload": 661,
+  "duplicateCount": 0,
+  "records": [
+    {
+      "imageId": "BTC-001",
+      "sourceFile": "forex.rr_4058081456186048327_fa7d4014.jpg",
+      "format": "JPG",
+      "sizeBytes": 65038,
+      "dimensions": "1080x1080",
+      "sha256Short": "fa7d40146623",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-002",
+      "sourceFile": "forex.rr_4058081456194397856_864d3f4e.jpg",
+      "format": "JPG",
+      "sizeBytes": 88623,
+      "dimensions": "1080x1080",
+      "sha256Short": "864d3f4edcc0",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-003",
+      "sourceFile": "forex.rr_4058081456194425663_506eba4d.jpg",
+      "format": "JPG",
+      "sizeBytes": 78141,
+      "dimensions": "1080x1080",
+      "sha256Short": "506eba4d8b8b",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-004",
+      "sourceFile": "forex.rr_4058081456211165312_acf67442.jpg",
+      "format": "JPG",
+      "sizeBytes": 60299,
+      "dimensions": "1080x1080",
+      "sha256Short": "acf67442dae3",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-005",
+      "sourceFile": "forex.rr_4059528135246692294_de270d0b.jpg",
+      "format": "JPG",
+      "sizeBytes": 116841,
+      "dimensions": "2000x2000",
+      "sha256Short": "de270d0bca58",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-006",
+      "sourceFile": "forex.rr_4059528135246715179_394126ee.jpg",
+      "format": "JPG",
+      "sizeBytes": 109100,
+      "dimensions": "1819x1819",
+      "sha256Short": "394126ee6e64",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-007",
+      "sourceFile": "forex.rr_4059528135305441673_c9c87eff.jpg",
+      "format": "JPG",
+      "sizeBytes": 110607,
+      "dimensions": "2000x2000",
+      "sha256Short": "c9c87eff5b74",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-008",
+      "sourceFile": "forex.rr_4059528135322203339_a7f4c16c.jpg",
+      "format": "JPG",
+      "sizeBytes": 145549,
+      "dimensions": "2000x2000",
+      "sha256Short": "a7f4c16cfab2",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-009",
+      "sourceFile": "forex.rr_4060969812272186161_d169e909.jpg",
+      "format": "JPG",
+      "sizeBytes": 227487,
+      "dimensions": "3264x3264",
+      "sha256Short": "d169e9098417",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-010",
+      "sourceFile": "forex.rr_4060969812297325103_ca8048a8.jpg",
+      "format": "JPG",
+      "sizeBytes": 217060,
+      "dimensions": "3264x3264",
+      "sha256Short": "ca8048a8bc2c",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-011",
+      "sourceFile": "forex.rr_4060969812414789288_54319f33.jpg",
+      "format": "JPG",
+      "sizeBytes": 202844,
+      "dimensions": "3264x3264",
+      "sha256Short": "54319f3315c6",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-012",
+      "sourceFile": "forex.rr_4060969812439984387_1c783a69.jpg",
+      "format": "JPG",
+      "sizeBytes": 181077,
+      "dimensions": "3264x3264",
+      "sha256Short": "1c783a69b829",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-013",
+      "sourceFile": "forex.rr_4060969812557418096_f7bf16fe.jpg",
+      "format": "JPG",
+      "sizeBytes": 133200,
+      "dimensions": "2500x2500",
+      "sha256Short": "f7bf16fe8000",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-014",
+      "sourceFile": "manisha.fx_4050561495257650452_a3053805.mp4",
+      "format": "MP4",
+      "sizeBytes": 171725,
+      "dimensions": "720x1280x5.033333",
+      "sha256Short": "a3053805d12a",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-015",
+      "sourceFile": "manisha.fx_4051053572680690736_614a25b8.webp",
+      "format": "WEBP",
+      "sizeBytes": 148278,
+      "dimensions": "1440x1780",
+      "sha256Short": "614a25b876b0",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-016",
+      "sourceFile": "manisha.fx_4053383225042933091_c57676a0.webp",
+      "format": "WEBP",
+      "sizeBytes": 66874,
+      "dimensions": "1440x1298",
+      "sha256Short": "c57676a0fb0a",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-017",
+      "sourceFile": "manisha.fx_4056033937937825315_274715ad.webp",
+      "format": "WEBP",
+      "sizeBytes": 113504,
+      "dimensions": "1440x1795",
+      "sha256Short": "274715ada8a2",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-018",
+      "sourceFile": "manisha.fx_4056035325807856689_f470acbe.webp",
+      "format": "WEBP",
+      "sizeBytes": 136828,
+      "dimensions": "1440x1809",
+      "sha256Short": "f470acbe1fdf",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-019",
+      "sourceFile": "manisha.fx_4056037081291766459_43ae93f2.webp",
+      "format": "WEBP",
+      "sizeBytes": 181426,
+      "dimensions": "1440x1918",
+      "sha256Short": "43ae93f2e65f",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-020",
+      "sourceFile": "manisha.fx_4056842909405942369_32fc8785.mp4",
+      "format": "MP4",
+      "sizeBytes": 1152611,
+      "dimensions": "720x1280x9.733333",
+      "sha256Short": "32fc87852b62",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    },
+    {
+      "imageId": "BTC-021",
+      "sourceFile": "manisha.fx_4058184955513380798_cf370366.webp",
+      "format": "WEBP",
+      "sizeBytes": 107816,
+      "dimensions": "1440x1512",
+      "sha256Short": "cf370366f6c7",
+      "duplicateOf": null,
+      "status": "PROCESSED"
+    }
+  ]
+}
