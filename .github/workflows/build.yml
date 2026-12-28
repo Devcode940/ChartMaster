@@ -109,7 +109,16 @@ jobs:
             done
           } > /tmp/ci-diagnostics.md
 
-          gh issue create \
-            --title "CI build diagnostics (${{ github.sha }})" \
-            --body-file /tmp/ci-diagnostics.md \
-            --label ci-diagnostics
+          # Use the GitHub API directly with the GITHUB_TOKEN; the gh CLI is
+          # not guaranteed to be authenticated in this context.
+          curl -fsSL \
+            -X POST \
+            -H "Authorization: Bearer $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            -F "title=CI build diagnostics (${{ github.sha }})" \
+            -F "body@/tmp/ci-diagnostics.md" \
+            -F "labels[]=ci-diagnostics" \
+            "https://api.github.com/repos/${{ github.repository }}/issues" \
+            | /dev/null
+          echo "Diagnostics issue posted."
