@@ -9,11 +9,11 @@ plugins {
 }
 
 android {
-  namespace = "com.aistudio.chartmaster"
+  namespace = "com.devcode.chartmaster"
   compileSdk { version = release(37) { minorApiLevel = 0 } }
 
   defaultConfig {
-    applicationId = "com.aistudio.chartmaster.kqzmpw"
+    applicationId = "com.devcode.chartmaster"
     minSdk = 24
     targetSdk = 37
     versionCode = 1
@@ -27,8 +27,8 @@ android {
     buildConfigField("String", "FALLBACK_AI_MODEL", "\"gemini-3.5-flash-lite\"")
   }
 
-  // Do not remove or modify these signingConfigs. They are necessary for building, installing,
-  // and updating Android apps in AI Studio.
+  // Do not remove or modify these signingConfigs. They are necessary for building,
+  // installing, and updating the Android app.
   signingConfigs {
     create("release") {
       val keystorePath = System.getenv("KEYSTORE_PATH") ?: "${rootDir}/my-upload-key.jks"
@@ -51,13 +51,13 @@ android {
       isMinifyEnabled = true
       // Keep BuildConfig fields (e.g. AI model IDs) accessible to application code.
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-      // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
-      // AI Studio.
+      // Do not remove or modify this signingConfig assignment. It is necessary for the
+      // release build.
       signingConfig = signingConfigs.getByName("release")
     }
     debug {
-      // Do not remove or modify this signingConfig assignment. It is necessary for Android apps in
-      // AI Studio.
+      // Do not remove or modify this signingConfig assignment. It is necessary for the
+      // release build.
       signingConfig = signingConfigs.getByName("debugConfig")
     }
   }
