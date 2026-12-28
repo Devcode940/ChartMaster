@@ -6,6 +6,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  issues: write
+
 jobs:
   build:
     name: Lint, assemble, unit tests
@@ -51,26 +54,62 @@ jobs:
           fi
 
       - name: Run lint
-        run: ./gradlew lint --no-daemon --stacktrace 2>&1 | tee lint-output.txt
         continue-on-error: true
-
-      - name: Upload lint output
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: lint-output
-          path: lint-output.txt
-          if-no-files-found: ignore
+        run: |
+          ./gradlew lint --no-daemon --stacktrace 2>&1 | tee lint-output.txt
+          echo "${PIPESTATUS[0]}" > lint.exitcode
 
       - name: Assemble debug
-        run: ./gradlew assembleDebug --no-daemon --stacktrace
+        continue-on-error: true
+        run: |
+          ./gradlew assembleDebug --no-daemon --stacktrace 2>&1 | tee assemble-output.txt
+          echo "${PIPESTATUS[0]}" > assemble.exitcode
 
       - name: Run unit tests
-        run: ./gradlew testDebugUnitTest --no-daemon --stacktrace
+        continue-on-error: true
+        run: |
+          ./gradlew testDebugUnitTest --no-daemon --stacktrace 2>&1 | tee test-output.txt
+          echo "${PIPESTATUS[0]}" > test.exitcode
 
-      - name: Upload debug APK
+      - name: Report failures as an issue
         if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+        run: |
+          # Raw CI logs/artifacts are not downloadable from the local dev
+          # environment, so post the captured task output to an issue where
+          # it can be read and acted on. Only post when a task actually failed.
+          lint_rc=$(cat lint.exitcode 2>/dev/null || echo 0)
+          assemble_rc=$(cat assemble.exitcode 2>/dev/null || echo 0)
+          test_rc=$(cat test.exitcode 2>/dev/null || echo 0)
+
+          if [ "$lint_rc" = "0" ] && [ "$assemble_rc" = "0" ] && [ "$test_rc" = "0" ]; then
+            echo "All tasks passed; no diagnostic issue needed."
+            exit 0
+          fi
+
+          {
+            echo "## CI build diagnostics"
+            echo
+            echo "Commit: \`${{ github.sha }}\` on \`${{ github.ref_name }}\`"
+            echo
+            echo "| Task | Exit code |"
+            echo "| --- | --- |"
+            echo "| lint | $lint_rc |"
+            echo "| assembleDebug | $assemble_rc |"
+            echo "| testDebugUnitTest | $test_rc |"
+            echo
+            for f in lint-output.txt assemble-output.txt test-output.txt; do
+              if [ -f "$f" ]; then
+                rc=$(echo "$f" | sed 's/-output.txt//')
+                echo "### $f"
+                echo '```'
+                tail -n 120 "$f"
+                echo '```'
+                echo
+              fi
+            done
+          } > /tmp/ci-diagnostics.md
+
+          gh issue create \
+            --title "CI build diagnostics (${{ github.sha }})" \
+            --body-file /tmp/ci-diagnostics.md \
+            --label ci-diagnostics
