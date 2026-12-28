@@ -7,9 +7,12 @@ import com.google.firebase.ai.ai
 import com.google.firebase.ai.type.Content
 import com.google.firebase.ai.type.GenerationConfig
 import com.google.firebase.ai.type.ThinkingLevel
+import com.google.firebase.ai.type.role
+import com.google.firebase.ai.type.content
 import com.google.firebase.ai.type.generationConfig
 import com.google.firebase.ai.type.thinkingConfig
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -42,6 +45,16 @@ class AiAssistantViewModel : ViewModel() {
     val pendingText: StateFlow<String> = _pendingText.asStateFlow()
 
     /**
+     * A transient, user-friendly error message shown as a dismissible banner. Errors are
+     * never appended to [messages] so raw exception text cannot leak into future prompts.
+     */
+    private val _error = MutableStateFlow<String?>(null)
+    val error: StateFlow<String?> = _error.asStateFlow()
+
+    /** The in-flight generation job, if any; cancelled when the conversation is cleared. */
+    private var activeGenerationJob: Job? = null
+
+    /**
      * Sends a user message and streams an assistant reply.
      *
      * @param userText The user's message.
@@ -50,16 +63,17 @@ class AiAssistantViewModel : ViewModel() {
         val trimmed = userText.trim()
         if (trimmed.isEmpty() || _isStreaming.value) return
 
+        _error.value = null
         val conversation = _messages.value + Message.User(trimmed)
         _messages.value = conversation
         _isStreaming.value = true
         _pendingText.value = ""
 
-        viewModelScope.launch {
+        activeGenerationJob = viewModelScope.launch {
             try {
                 val prompt = buildPrompt(conversation)
                 val result = geminiAiClient.generateContentStream(
-                    contents = listOf(prompt),
+                    contents = prompt,
                     systemInstruction = createSystemInstruction(),
                     generationConfig = createGenerationConfig(),
                     onChunk = { accumulated ->
@@ -72,49 +86,54 @@ class AiAssistantViewModel : ViewModel() {
                 }
                 _messages.value = _messages.value + Message.Assistant(reply)
             } catch (e: TimeoutCancellationException) {
-                _messages.value = _messages.value + Message.Assistant(
-                    "The assistant timed out. Check your connection and try again."
-                )
+                // Surface failures as transient UI state only — never as assistant messages,
+                // so raw error text cannot leak into future prompts.
+                _error.value = friendlyAiError(e)
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
-                _messages.value = _messages.value + Message.Assistant(
-                    e.localizedMessage ?: "I couldn't respond right now. Please try again."
-                )
+                _error.value = friendlyAiError(e)
             } finally {
                 _isStreaming.value = false
                 _pendingText.value = ""
+                activeGenerationJob = null
             }
         }
     }
 
     /**
-     * Clears the conversation back to the initial greeting.
+     * Clears the conversation back to the initial greeting. Any in-flight generation is
+     * cancelled first so a stale response can never append itself to the cleared chat.
      */
     fun clearConversation() {
+        activeGenerationJob?.cancel()
+        activeGenerationJob = null
         _messages.value = listOf(Message.Assistant(ASSISTANT_GREETING))
         _pendingText.value = ""
         _isStreaming.value = false
+        _error.value = null
     }
 
     /**
-     * Builds the multi-turn prompt, preserving the most recent [MAX_CONTEXT_MESSAGES]
-     * messages so the model has conversational context without unbounded growth.
+     * Builds the multi-turn prompt as proper role-based turns (user/model alternation)
+     * rather than string-prefixed text flattened into a single turn. Only real user and
+     * assistant messages are included; the greeting is implicit in the system instruction.
      */
-    private fun buildPrompt(conversation: List<Message>): Content {
-        val history = conversation.takeLast(MAX_CONTEXT_MESSAGES)
-        val builder = Content.builder()
-        if (history.isEmpty()) {
-            builder.addText(ASSISTANT_GREETING)
-        } else {
-            history.forEach { message ->
-                when (message) {
-                    is Message.User -> builder.addText("User: ${message.text}")
-                    is Message.Assistant -> builder.addText("Assistant: ${message.text}")
+    internal fun buildPrompt(conversation: List<Message>): List<Content> {
+        return conversation
+            .takeLast(MAX_CONTEXT_MESSAGES)
+            .filterNot { it is Message.Assistant && it.text == ASSISTANT_GREETING }
+            .map { message ->
+                content {
+                    role = if (message is Message.User) "user" else "model"
+                    addText(message.text)
                 }
             }
-        }
-        return builder.build()
+    }
+
+    /** Dismisses the currently displayed [error] banner. */
+    fun dismissError() {
+        _error.value = null
     }
 
     private fun createSystemInstruction(): Content {

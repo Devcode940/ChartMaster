@@ -8,6 +8,8 @@ import com.google.firebase.ai.type.Content
 import com.google.firebase.ai.type.GenerationConfig
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.TimeoutCancellationException
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.withTimeout
 
 /**
@@ -81,80 +83,98 @@ class GeminiAiClient(
     }
 
     /**
-     * Runs [primaryCall] against the primary model, and on a transient failure or
+     * Runs [request] against the primary model, and on a transient failure or
      * timeout retries the identical call against the fallback model. Non-transient
-     * failures on the primary call propagate immediately.
+     * failures on the primary call are returned as a failed [Result].
+     *
+     * Cancellation semantics:
+     * - A [withTimeout] expiry inside [streamFrom] surfaces here as a
+     *   [TimeoutCancellationException]; that is treated as a transient failure and retried
+     *   against the fallback model.
+     * - Any other [CancellationException] — genuine coroutine cancellation of the caller's
+     *   job — is rethrown so structured concurrency is preserved. Callers never observe a
+     *   cancelled call reported as success or as a recoverable failure.
      */
-    private suspend fun <T> runWithFallback(
+    internal suspend fun <T> runWithFallback(
         request: suspend () -> T,
         fallback: suspend () -> T
     ): Result<T> = try {
         Result.success(request())
-    } catch (timeout: TimeoutCancellationException) {
-        try {
-            Result.success(fallback())
-        } catch (fallbackEx: Exception) {
-            Result.failure(fallbackEx)
-        }
-    } catch (cancellation: CancellationException) {
-        // Genuine coroutine cancellation (e.g. the screen left) — propagate untouched.
-        Result.failure(cancellation)
-    } catch (ex: Exception) {
-        if (isTransientFailure(ex)) {
-            try {
-                Result.success(fallback())
-            } catch (fallbackEx: Exception) {
-                Result.failure(fallbackEx)
+    } catch (ex: Throwable) {
+        when {
+            ex is TimeoutCancellationException -> {
+                // Local generation timeout — retry once against the fallback, but only if
+                // the caller's job has not been cancelled in the meantime.
+                currentCoroutineContext.ensureActive()
+                tryRun(fallback)
             }
-        } else {
-            Result.failure(ex)
+            ex is CancellationException -> {
+                // Genuine coroutine cancellation (e.g. ViewModel cleared): propagate untouched.
+                throw ex
+            }
+            ex is Exception && isTransientFailure(ex) -> {
+                currentCoroutineContext.ensureActive()
+                tryRun(fallback)
+            }
+            ex is Exception -> Result.failure(ex)
+            else -> throw ex
         }
+    }
+
+    private suspend fun <T> tryRun(call: suspend () -> T): Result<T> = try {
+        Result.success(call())
+    } catch (cancellation: CancellationException) {
+        // Never swallow cancellations raised inside the fallback attempt either.
+        throw cancellation
+    } catch (ex: Exception) {
+        Result.failure(ex)
     }
 
     private companion object {
         const val GENERATION_TIMEOUT_MS = 90_000L
-
-        // HTTP statuses that indicate a temporary condition a retry can resolve.
-        private val TRANSIENT_HTTP_STATUS_REGEX = Regex("""HTTP status code: (429|503|504)""")
-        // HTTP statuses that indicate a permanent, non-retryable failure.
-        private val NON_TRANSIENT_HTTP_STATUS_REGEX = Regex("""HTTP status code: (400|401|403)""")
-        private val TRANSIENT_SERVER_ERROR_PHRASES = listOf(
-            "unavailable",
-            "overloaded",
-            "high demand",
-            "resource exhausted",
-            "resource_exhausted",
-            "quota",
-            "rate limit",
-            "too many requests",
-            "deadline exceeded",
-            "internal error",
-            "backend error",
-            "try again",
-        )
-
-        /**
-         * Determines whether [ex] represents a transient failure that a retry against the
-         * fallback model can plausibly resolve.
-         */
-        fun isTransientFailure(ex: Exception): Boolean {
-            // Some failures are surfaced as plain exceptions without a helpful type.
-            if (ex is java.io.IOException) {
-                return true
-            }
-            val message = ex.message?.lowercase() ?: ""
-
-            // Firebase AI wraps API failures in a GoogleApiException-like type whose message
-            // contains the HTTP status code. A non-transient status means the request itself
-            // is wrong — retrying it against the fallback model will fail identically.
-            if (NON_TRANSIENT_HTTP_STATUS_REGEX.containsMatchIn(message)) {
-                return false
-            }
-            if (TRANSIENT_HTTP_STATUS_REGEX.containsMatchIn(message)) {
-                return true
-            }
-
-            return TRANSIENT_SERVER_ERROR_PHRASES.any { phrase -> message.contains(phrase) }
-        }
     }
 }
+
+/**
+ * Classifies whether an exception represents a transient failure that a retry against the
+ * fallback model can plausibly resolve. Top-level and internal so it can be unit-tested
+ * without instantiating [GeminiAiClient] (which needs a live Firebase app).
+ */
+internal fun isTransientFailure(ex: Exception): Boolean {
+    // Some failures are surfaced as plain exceptions without a helpful type.
+    if (ex is java.io.IOException) {
+        return true
+    }
+    val message = ex.message?.lowercase() ?: ""
+
+    // Firebase AI wraps API failures in a GoogleApiException-like type whose message
+    // contains the HTTP status code. A non-transient status means the request itself
+    // is wrong — retrying it against the fallback model will fail identically.
+    if (NON_TRANSIENT_HTTP_STATUS_REGEX.containsMatchIn(message)) {
+        return false
+    }
+    if (TRANSIENT_HTTP_STATUS_REGEX.containsMatchIn(message)) {
+        return true
+    }
+
+    return TRANSIENT_SERVER_ERROR_PHRASES.any { phrase -> message.contains(phrase) }
+}
+
+// HTTP statuses that indicate a temporary condition a retry can resolve.
+private val TRANSIENT_HTTP_STATUS_REGEX = Regex("""HTTP status code: (429|503|504)""")
+// HTTP statuses that indicate a permanent, non-retryable failure.
+private val NON_TRANSIENT_HTTP_STATUS_REGEX = Regex("""HTTP status code: (400|401|403)""")
+private val TRANSIENT_SERVER_ERROR_PHRASES = listOf(
+    "unavailable",
+    "overloaded",
+    "high demand",
+    "resource exhausted",
+    "resource_exhausted",
+    "quota",
+    "rate limit",
+    "too many requests",
+    "deadline exceeded",
+    "internal error",
+    "backend error",
+    "try again",
+)
