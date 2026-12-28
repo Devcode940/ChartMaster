@@ -49,6 +49,24 @@ private fun buildTutorSystemPrompt(): String {
     return TUTOR_SYSTEM_PROMPT_TEMPLATE.replace("%RECOMMENDED_LESSONS%", recommended)
 }
 
+/**
+ * Maps an AI failure to a short, user-safe message. Raw exception text (which can contain
+ * API keys, request payloads or stack details) is never surfaced in the UI; only concise,
+ * classified messages are shown. The original exception should still be logged by callers.
+ */
+internal fun friendlyAiError(e: Throwable): String = when {
+    e is TimeoutCancellationException ->
+        "The request timed out. Check your connection and try again."
+    e is java.io.IOException ->
+        "Network problem — check your connection and try again."
+    isTransientFailure(e as? Exception ?: Exception(e.message)) ->
+        "The AI service is temporarily unavailable. Please try again in a moment."
+    else ->
+        e.localizedMessage
+            ?.takeIf { it.isNotBlank() && it.length <= 200 && !it.contains("HTTP status code") }
+            ?: "Something went wrong. Please try again."
+}
+
 sealed interface ChartTutorUiState {
     data object Idle : ChartTutorUiState
     data object Loading : ChartTutorUiState
@@ -125,9 +143,9 @@ class ChartTutorViewModel : ViewModel() {
                 throw e
             } catch (e: Exception) {
                 Log.e(TAG, "Firebase AI chart analysis failed", e)
-                _uiState.value = ChartTutorUiState.Error(
-                    e.localizedMessage ?: "Unable to analyze screenshot right now."
-                )
+                // Show a friendly, classified message instead of the raw exception text so
+                // internal error details never surface in the UI.
+                _uiState.value = ChartTutorUiState.Error(friendlyAiError(e))
             }
         }
     }
