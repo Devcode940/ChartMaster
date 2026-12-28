@@ -68,7 +68,8 @@ jobs:
           rc=${PIPESTATUS[0]}
           if [ "$rc" -ne 0 ]; then
             echo "::error::ASSEMBLE FAILED (exit $rc)"
-            tail -n 50 assemble-output.txt | sed 's/^/::error::/'
+            # Surface the root-cause lines, not just the stack-trace tail.
+            grep -nE "FAILURE:|What went wrong|Caused by:|error:|e: file|> Task .* FAILED|Execution failed" assemble-output.txt | sed 's/^/::error::/' | head -n 40
           fi
           exit "$rc"
 
@@ -79,6 +80,6 @@ jobs:
           rc=${PIPESTATUS[0]}
           if [ "$rc" -ne 0 ]; then
             echo "::error::TESTS FAILED (exit $rc)"
-            tail -n 50 test-output.txt | sed 's/^/::error::/'
+            grep -nE "FAILURE:|What went wrong|Caused by:|error:|e: file|> Task .* FAILED|Execution failed|Tests|tests" test-output.txt | sed 's/^/::error::/' | head -n 40
           fi
           exit "$rc"
