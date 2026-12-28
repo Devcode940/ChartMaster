@@ -14,11 +14,13 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AutoAwesome
+import androidx.compose.material.icons.filled.Chat
 import androidx.compose.material.icons.filled.Draw
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.School
 import androidx.compose.material.icons.outlined.AutoAwesome
+import androidx.compose.material.icons.outlined.Chat
 import androidx.compose.material.icons.outlined.Draw
 import androidx.compose.material.icons.outlined.Home
 import androidx.compose.material.icons.outlined.MenuBook
@@ -50,6 +52,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.devcode.chartmaster.ai.AiAssistantViewModel
 import com.devcode.chartmaster.ai.ChartTutorViewModel
 import com.devcode.chartmaster.ai.configureAppCheck
 import com.devcode.chartmaster.data.TextbookSeedData
@@ -57,6 +60,7 @@ import com.devcode.chartmaster.ui.AcademyViewModel
 import com.devcode.chartmaster.ui.TextbookViewModel
 import com.devcode.chartmaster.ui.screens.AcademyHubScreen
 import com.devcode.chartmaster.ui.screens.AdvancedTaScreen
+import com.devcode.chartmaster.ui.screens.AiAssistantScreen
 import com.devcode.chartmaster.ui.screens.BookmarksScreen
 import com.devcode.chartmaster.ui.screens.CategoriesScreen
 import com.devcode.chartmaster.ui.screens.ChartLabScreen
@@ -90,6 +94,7 @@ private object Routes {
     const val CHART_LAB = "chart_lab"
     const val ACADEMY = "academy"
     const val AI_TUTOR = "ai_tutor"
+    const val AI_ASSISTANT = "ai_assistant"
 
     const val CATEGORIES = "categories"
     const val SEARCH = "search"
@@ -131,7 +136,8 @@ private val topNavItems = listOf(
     TopNavItem(Routes.LIBRARY, "Library", Icons.Filled.MenuBook, Icons.Outlined.MenuBook, "nav_library"),
     TopNavItem(Routes.CHART_LAB, "Lab", Icons.Filled.Draw, Icons.Outlined.Draw, "nav_chart_lab"),
     TopNavItem(Routes.ACADEMY, "Academy", Icons.Filled.School, Icons.Outlined.School, "nav_academy"),
-    TopNavItem(Routes.AI_TUTOR, "AI Tutor", Icons.Filled.AutoAwesome, Icons.Outlined.AutoAwesome, "nav_ai_tutor")
+    TopNavItem(Routes.AI_TUTOR, "AI Tutor", Icons.Filled.AutoAwesome, Icons.Outlined.AutoAwesome, "nav_ai_tutor"),
+    TopNavItem(Routes.AI_ASSISTANT, "Ask AI", Icons.Filled.Chat, Icons.Outlined.Chat, "nav_ai_assistant")
 )
 
 class MainActivity : ComponentActivity() {
@@ -145,6 +151,7 @@ class MainActivity : ComponentActivity() {
             val vm: TextbookViewModel = viewModel(factory = TextbookViewModel.Factory(context))
             val academyVm: AcademyViewModel = viewModel(factory = AcademyViewModel.Factory(context))
             val tutorVm: ChartTutorViewModel = viewModel()
+            val assistantVm: AiAssistantViewModel = viewModel()
 
             val themeMode by vm.themeMode.collectAsStateWithLifecycle()
             val useDark = when (themeMode) {
@@ -363,6 +370,10 @@ private fun BeyondTheCandlesApp(
 
                     composable(Routes.AI_TUTOR) {
                         ChartTutorScreen(tutorViewModel = tutorVm)
+                    }
+
+                    composable(Routes.AI_ASSISTANT) {
+                        AiAssistantScreen(assistantViewModel = assistantVm)
                     }
 
                     composable(Routes.BOOKMARKS) {
