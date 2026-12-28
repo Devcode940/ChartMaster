@@ -6,10 +6,6 @@ on:
   pull_request:
   workflow_dispatch:
 
-permissions:
-  contents: read
-  issues: write
-
 jobs:
   build:
     name: Lint, assemble, unit tests
@@ -58,68 +54,31 @@ jobs:
         continue-on-error: true
         run: |
           ./gradlew lint --no-daemon --stacktrace 2>&1 | tee lint-output.txt
-          echo "${PIPESTATUS[0]}" > lint.exitcode
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" -ne 0 ]; then
+            echo "::error::LINT FAILED (exit $rc)"
+            tail -n 50 lint-output.txt | sed 's/^/::error::/'
+          fi
+          exit "$rc"
 
       - name: Assemble debug
         continue-on-error: true
         run: |
           ./gradlew assembleDebug --no-daemon --stacktrace 2>&1 | tee assemble-output.txt
-          echo "${PIPESTATUS[0]}" > assemble.exitcode
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" -ne 0 ]; then
+            echo "::error::ASSEMBLE FAILED (exit $rc)"
+            tail -n 50 assemble-output.txt | sed 's/^/::error::/'
+          fi
+          exit "$rc"
 
       - name: Run unit tests
         continue-on-error: true
         run: |
           ./gradlew testDebugUnitTest --no-daemon --stacktrace 2>&1 | tee test-output.txt
-          echo "${PIPESTATUS[0]}" > test.exitcode
-
-      - name: Report failures as an issue
-        if: always()
-        run: |
-          # Raw CI logs/artifacts are not downloadable from the local dev
-          # environment, so post the captured task output to an issue where
-          # it can be read and acted on. Only post when a task actually failed.
-          lint_rc=$(cat lint.exitcode 2>/dev/null || echo 0)
-          assemble_rc=$(cat assemble.exitcode 2>/dev/null || echo 0)
-          test_rc=$(cat test.exitcode 2>/dev/null || echo 0)
-
-          if [ "$lint_rc" = "0" ] && [ "$assemble_rc" = "0" ] && [ "$test_rc" = "0" ]; then
-            echo "All tasks passed; no diagnostic issue needed."
-            exit 0
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" -ne 0 ]; then
+            echo "::error::TESTS FAILED (exit $rc)"
+            tail -n 50 test-output.txt | sed 's/^/::error::/'
           fi
-
-          {
-            echo "## CI build diagnostics"
-            echo
-            echo "Commit: \`${{ github.sha }}\` on \`${{ github.ref_name }}\`"
-            echo
-            echo "| Task | Exit code |"
-            echo "| --- | --- |"
-            echo "| lint | $lint_rc |"
-            echo "| assembleDebug | $assemble_rc |"
-            echo "| testDebugUnitTest | $test_rc |"
-            echo
-            for f in lint-output.txt assemble-output.txt test-output.txt; do
-              if [ -f "$f" ]; then
-                rc=$(echo "$f" | sed 's/-output.txt//')
-                echo "### $f"
-                echo '```'
-                tail -n 120 "$f"
-                echo '```'
-                echo
-              fi
-            done
-          } > /tmp/ci-diagnostics.md
-
-          # Use the GitHub API directly with the GITHUB_TOKEN; the gh CLI is
-          # not guaranteed to be authenticated in this context.
-          curl -fsSL \
-            -X POST \
-            -H "Authorization: Bearer $GITHUB_TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            -H "X-GitHub-Api-Version: 2022-11-28" \
-            -F "title=CI build diagnostics (${{ github.sha }})" \
-            -F "body@/tmp/ci-diagnostics.md" \
-            -F "labels[]=ci-diagnostics" \
-            "https://api.github.com/repos/${{ github.repository }}/issues" \
-            | /dev/null
-          echo "Diagnostics issue posted."
+          exit "$rc"
